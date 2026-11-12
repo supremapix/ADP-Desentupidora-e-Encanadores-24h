@@ -31,3 +31,13 @@
 @keyframes adp-share-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.adp-floating-share{left:calc(14px + env(safe-area-inset-left,0px))}.adp-floating-contact{right:calc(14px + env(safe-area-inset-right,0px))}.adp-floating-share,.adp-floating-contact{bottom:calc(14px + env(safe-area-inset-bottom,0px))}.adp-floating-button{width:52px;height:52px;padding:13px}.adp-share-toggle>span,.adp-call-button>span,.adp-whatsapp-button>span{display:none}.adp-back-top{width:44px;height:44px}.adp-share-panel{padding:14px;max-width:calc(100vw - 94px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px))}.adp-share-heading h2{font-size:15px}.adp-share-links{grid-template-columns:1fr}.adp-share-links a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.adp-floating-button,.adp-share-links a{transition:none}.adp-whatsapp-button,.adp-share-panel{animation:none}.adp-floating-button:hover{transform:none}}
+/* Padrão Carplus: painel compacto e compartilhamento acionado pela pessoa. */
+.adp-share-toggle{background:#171717;border-radius:16px}
+.adp-share-backdrop{position:fixed;inset:0;z-index:110;background:#0006;border:0;width:100%;height:100%;cursor:pointer}
+.adp-floating-share.is-open{z-index:120}
+.adp-share-panel{position:fixed;left:20px;top:50%;bottom:auto;transform:translateY(-50%);width:384px;max-width:calc(100vw - 32px);max-height:85dvh;background:#fff;border-radius:16px;padding:20px;animation:none}
+.adp-share-links a{min-height:48px;font-size:14px}
+.adp-share-copy{min-height:48px;background:#c4510b;color:#fff;font-size:14px}
+.adp-share-url{display:block;font-size:12px;margin-top:12px}.adp-share-url input{width:100%;border:1px solid #bbb;padding:10px;border-radius:8px;color:#333;background:#fff}
+.adp-share-image{margin-top:14px;font-size:14px}.adp-share-image summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700}.adp-share-image img{display:block;width:100%;height:auto;border-radius:8px}.adp-share-image a{display:flex;min-height:48px;align-items:center;text-decoration:underline}.adp-share-image p{font-size:13px;line-height:1.5}
+@media(max-width:600px){.adp-share-panel{left:16px;top:auto;bottom:calc(80px + env(safe-area-inset-bottom,0px));transform:none;max-height:75dvh;padding:20px;max-width:calc(100vw - 32px)}.adp-share-links{grid-template-columns:1fr 1fr}}

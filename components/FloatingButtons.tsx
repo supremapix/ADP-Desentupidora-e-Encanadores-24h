@@ -11,7 +11,7 @@ const intent = (endpoint: string, params: Record<string, string>) => `${endpoint
 const readPage = (): SharePage => {
   const title = document.title.trim() || 'ADP Desentupidora';
   const url = `${COMPANY_SITE.replace(/\/$/, '')}${window.location.pathname}`;
-  return { title, url, image: `${COMPANY_SITE.replace(/\/$/, '')}/og-adp.jpg`, message: `Estou indicando o melhor ADP Desentupidora: ${title} (${url})` };
+  return { title, url, image: `${COMPANY_SITE.replace(/\/$/, '')}/og-adp.jpg`, message: `Conheça a ADP Desentupidora: ${title} (${url})` };
 };
 
 const FloatingActions: React.FC = () => {
@@ -24,6 +24,7 @@ const FloatingActions: React.FC = () => {
   const [copying, setCopying] = useState(false);
   const shareRoot = useRef<HTMLDivElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLElement>(null);
   const firstLink = useRef<HTMLAnchorElement>(null);
   const copyVersion = useRef(0);
 
@@ -44,19 +45,24 @@ const FloatingActions: React.FC = () => {
   useEffect(() => {
     if (!open) return;
     firstLink.current?.focus();
-    const outside = (event: PointerEvent) => {
-      if (!shareRoot.current?.contains(event.target as Node)) setOpen(false);
-    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     const escape = (event: KeyboardEvent) => {
+      if (event.key === 'Tab') {
+        const items: HTMLElement[] = Array.from(panel.current?.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),input,textarea') || []);
+        const first = items[0], last = items[items.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      }
       if (event.key === 'Escape') {
         setOpen(false);
         toggle.current?.focus();
       }
     };
-    document.addEventListener('pointerdown', outside);
+
     document.addEventListener('keydown', escape);
     return () => {
-      document.removeEventListener('pointerdown', outside);
+      document.body.style.overflow = previousOverflow;
       document.removeEventListener('keydown', escape);
     };
   }, [open]);
@@ -102,14 +108,15 @@ const FloatingActions: React.FC = () => {
   const whatsapp = intent(`https://wa.me/${COMPANY_WHATSAPP}`, { text: 'Olá! Vim pelo site e preciso de atendimento para desentupimento.' });
 
   return <>
-    <div className="adp-floating-share" ref={shareRoot} onBlur={(event) => {
-      if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget as Node)) setOpen(false);
-    }}>
-      {open && page && <section id="adp-share-panel" className="adp-share-panel" aria-label="Compartilhar esta página">
-        <div className="adp-share-heading"><div><span>INDIQUE A ADP</span><h2>Compartilhar página</h2></div><button type="button" className="adp-share-close" aria-label="Fechar opções de compartilhamento" onClick={() => { setOpen(false); toggle.current?.focus(); }}><X size={18} aria-hidden="true" /></button></div>
+    {open && <button className="adp-share-backdrop" aria-label="Fechar compartilhamento" onClick={() => {setOpen(false); toggle.current?.focus();}} tabIndex={-1} />}
+    <div className={`adp-floating-share${open ? " is-open" : ""}`} ref={shareRoot}>
+      {open && page && <section ref={panel} id="adp-share-panel" className="adp-share-panel" role="dialog" aria-modal="true" aria-labelledby="adp-share-title">
+        <div className="adp-share-heading"><div><span>INDIQUE A ADP</span><h2 id="adp-share-title">Recomendar esta página</h2></div><button type="button" className="adp-share-close" aria-label="Fechar opções de compartilhamento" onClick={() => { setOpen(false); toggle.current?.focus(); }}><X size={18} aria-hidden="true" /></button></div>
         <p className="adp-share-description">Escolha onde compartilhar. Abre em uma nova aba.</p>
         <div className="adp-share-links">{links.map(({ name, icon: Icon, href }, index) => <a ref={index === 0 ? firstLink : undefined} key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Compartilhar no ${name} (nova aba)`}><Icon size={18} aria-hidden="true" /><span>{name}</span></a>)}</div>
-        <button className="adp-share-copy" type="button" disabled={copying} onClick={copyMessage}>{copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}{copying ? 'Copiando…' : 'Copiar mensagem'}</button>
+        <button className="adp-share-copy" type="button" disabled={copying} onClick={copyMessage}>{copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}{copying ? 'Copiando…' : 'Copiar texto e link'}</button>
+        <label className="adp-share-url">Link desta página<input value={page.url} readOnly onFocus={event => event.currentTarget.select()} /></label>
+        <details className="adp-share-image"><summary>Compartilhar imagem</summary><img src="/og-adp.jpg" alt="Apresentação da ADP Desentupidora" width={1200} height={630} /><a href="/og-adp.jpg" download="adp-desentupidora.jpg">Baixar imagem</a><p>Salve a imagem e envie no aplicativo de sua preferência.</p></details>
         <p className="adp-share-feedback" role="status" aria-live="polite">{feedback}</p>
         {feedback && !copied && !copying && <textarea className="adp-share-manual" aria-label="Mensagem para copiar manualmente" value={page.message} readOnly onFocus={event => event.currentTarget.select()} />}
       </section>}

@@ -5,17 +5,13 @@ import { COMPANY_PHONE, COMPANY_MOBILE, COMPANY_WHATSAPP, BAIRROS, COMPANY_EMAIL
 
 export function SupremaCredit() {
   return (
-    <div className="adp-credit">
-      <p className="adp-credit-badge">
-        <span>Desenvolvido com</span>
-        <Heart size={14} className="adp-credit-heart" role="img" aria-label="amor" />
-        <span>por</span>
-        <a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer">
-          <span>Suprema Sites Express</span>
-          <img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema" width={63} height={18} referrerPolicy="no-referrer" loading="lazy" />
-        </a>
-      </p>
-    </div>
+    <section className="adp-credit" aria-label="Criação do site">
+      <p>Site desenvolvido com <Heart size={20} className="adp-credit-heart" aria-label="amor" /> pela</p>
+      <a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer">
+        <img src="/images/suprema-logo.png" alt="Suprema Mídia" width={240} height={90} loading="lazy" />
+        <strong>Suprema Sites Express</strong><span>Conheça nosso site ↗</span>
+      </a>
+    </section>
   );
 }
 

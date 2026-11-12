@@ -151,6 +151,10 @@ const buildPage = (urlPath, seoData, bodyHtml) => {
     ${jsonLdScripts}
   `;
 
+  if (/^\/(bairro|cidade)\//.test(urlPath)) {
+    const locationName = seoData.structuredData?.[0]?.areaServed?.name || 'sua região';
+    bodyHtml = bodyHtml.replace(/(<main[^>]*>)/, `$1<section class="adp-local-card site-container"><img src="/images/adp-contato.svg" width="250" height="250" alt="ADP Desentupidora: (41) 3345-1194 e (41) 98517-1966"><div><h2>Precisa de desentupimento em ${escapeHtml(locationName)}?</h2><p>Informe o endereço e o tipo de problema para consultar atendimento e orçamento com a equipe ADP.</p><a href="https://wa.me/${COMPANY_WHATSAPP}">Consultar atendimento pelo WhatsApp</a></div></section>`);
+  }
   // Inject before </head>
   html = html.replace('</head>', `${seoHeadTags}\n</head>`);
 
@@ -222,7 +226,7 @@ const getFooterHtml = () => `
         <a href="/faq" class="hover:text-white transition-colors">FAQ</a>
       </div>
     </div>
-    <div class="adp-credit"><p class="adp-credit-badge"><span>Desenvolvido com</span><span class="adp-credit-heart" role="img" aria-label="amor">♥</span><span>por</span><a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer"><span>Suprema Sites Express</span><img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema" width="63" height="18" referrerpolicy="no-referrer" loading="lazy"></a></p></div>
+    <section class="adp-credit" aria-label="Criação do site"><p>Site desenvolvido com <span class="adp-credit-heart" aria-label="amor">♥</span> pela</p><a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer"><img src="/images/suprema-logo.png" alt="Suprema Mídia" width="240" height="90" loading="lazy"><strong>Suprema Sites Express</strong><span>Conheça nosso site ↗</span></a></section>
   </footer>
 `;
 
@@ -662,7 +666,8 @@ CIDADES_RMC.forEach(cidadeName => {
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": cidadeName,
+      "streetAddress": "Rua Luiz Maltaca, 36 - CIC",
+      "addressLocality": "Curitiba",
       "addressRegion": "PR",
       "addressCountry": "BR"
     },

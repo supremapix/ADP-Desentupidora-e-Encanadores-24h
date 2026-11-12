@@ -36,7 +36,8 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
     "image": localImage,
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": type === 'bairro' ? "Curitiba" : name,
+      "streetAddress": "Rua Luiz Maltaca, 36 - CIC",
+      "addressLocality": "Curitiba",
       "addressRegion": "PR",
       "addressCountry": "BR"
     },
@@ -58,6 +59,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
         structuredData={localStructuredData}
       />
 
+      <section className="adp-local-card site-container" aria-label={`Contato ADP em ${name}`}><img src="/images/adp-contato.svg" width={250} height={250} alt="ADP Desentupidora: (41) 3345-1194 e (41) 98517-1966" /><div><h2>Precisa de desentupimento em {name}?</h2><p>Informe o endereço e o tipo de problema para consultar atendimento e orçamento com a equipe ADP.</p><a href={`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(`Olá! Preciso de atendimento em ${name}.`)}`} target="_blank" rel="noopener noreferrer">Consultar atendimento pelo WhatsApp</a></div></section>
       {/* Hero Header */}
       <section className="bg-slate-50 border-b border-slate-200 py-10 lg:py-14">
         <div className="site-container">

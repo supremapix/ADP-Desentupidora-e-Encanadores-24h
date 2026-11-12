@@ -107,3 +107,10 @@
   .adp-mobile-contact > a:last-child { background: #9b111e; }
   .adp-mobile-contact > a > i { font-size: 17px; }
 }
+/* Crédito Suprema legível e com marca local, sem dependência externa. */
+.adp-credit{display:flex;flex-direction:column;align-items:center;gap:12px;padding:30px 20px;margin:28px 0 0;border:1px solid #626559;border-radius:20px;background:#fff;color:#242822;text-align:center}
+.adp-credit>p{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:0;font-size:16px}
+.adp-credit a{display:flex;flex-direction:column;gap:10px;color:#242822;border:0;min-height:48px}
+.adp-credit a:hover{color:#9b111e}.adp-credit img{width:240px;max-width:80vw;height:90px;object-fit:contain}.adp-credit strong{font-size:20px}.adp-credit a>span{font-size:15px;text-decoration:underline}
+.adp-header{z-index:100}
+.adp-local-card{display:flex;align-items:center;gap:28px;padding-top:32px;padding-bottom:32px}.adp-local-card>img{width:250px;height:250px;object-fit:contain;flex-shrink:0}.adp-local-card h2{font-size:clamp(24px,3vw,34px);line-height:1.2;font-weight:800}.adp-local-card p{font-size:18px;line-height:1.6;margin:16px 0;max-width:650px}.adp-local-card a{display:inline-flex;align-items:center;min-height:48px;background:#9b111e;color:white;padding:12px 18px;border-radius:10px;font-weight:700}.adp-local-card a:focus-visible{outline:3px solid #111;outline-offset:4px}@media(max-width:600px){.adp-local-card{flex-direction:column;align-items:flex-start}.adp-local-card>img{align-self:center}}
