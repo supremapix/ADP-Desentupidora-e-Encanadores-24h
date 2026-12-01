@@ -609,7 +609,7 @@ BAIRROS.forEach(bairroName => {
             <p class="text-lg text-gray-300 mb-8 max-w-xl font-light">Equipes estratégicas motorizadas equipadas prontas para sanar qualquer entupimento hidráulico em <strong>${bairroName}</strong> imediatamente.</p>
             <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
               <a href="tel:${COMPANY_PHONE.replace(/\D/g, '')}" class="bg-red-600 text-white font-black px-8 py-4 rounded-xl text-xs uppercase shadow-lg">Ligar Agora</a>
-              <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">Orçamento Grátis</a>
+              <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">${slug === "cidade-industrial-de-curitiba" ? "Consultar orçamento" : "Orçamento Grátis"}</a>
             </div>
           </div>
           <div class="hidden lg:block w-96 h-96">
@@ -624,7 +624,7 @@ BAIRROS.forEach(bairroName => {
           <div class="grid md:grid-cols-3 gap-8">
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
               <h3 class="font-bold text-xl mb-4">Emergência 24h em ${bairroName}</h3>
-              <p class="text-sm text-gray-500 font-light leading-relaxed">Permanecemos com viaturas posicionadas para deslocamento imediato em ${bairroName}, reduzindo o tempo de atendimento a apenas 30 minutos.</p>
+              <p class="text-sm text-gray-500 font-light leading-relaxed">${slug === "cidade-industrial-de-curitiba" ? "Informe o endereço e a urgência para a central confirmar a disponibilidade e a previsão de atendimento." : `Permanecemos com viaturas posicionadas para deslocamento imediato em ${bairroName}, reduzindo o tempo de atendimento a apenas 30 minutos.`}</p>
             </div>
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
               <h3 class="font-bold text-xl mb-4">Tecnologia Especializada</h3>
@@ -632,12 +632,15 @@ BAIRROS.forEach(bairroName => {
             </div>
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
               <h3 class="font-bold text-xl mb-4">Garantia por Escrito</h3>
-              <p class="text-sm text-gray-500 font-light leading-relaxed">Cada intervenção efetuada da ADP Saneamento no bairro ${bairroName} é emitida com certificado de garantia de 90 dias, proporcionando total apoio.</p>
+              <p class="text-sm text-gray-500 font-light leading-relaxed">${slug === "cidade-industrial-de-curitiba" ? "Antes de autorizar, confirme por escrito o que está incluído no orçamento e as condições do serviço." : `Cada intervenção efetuada da ADP Saneamento no bairro ${bairroName} é emitida com certificado de garantia de 90 dias, proporcionando total apoio.`}</p>
             </div>
           </div>
         </div>
       </section>
 
+      ${slug === "cidade-industrial-de-curitiba" ? `
+      <section id="orientacao-cic" class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">Antes de pedir atendimento no CIC</h2><p class="mb-3">Se o retorno de água aparece em dois ou mais pontos, como ralo e vaso, informe isso à equipe em vez de pedir apenas a desobstrução de uma peça. Em galpões e condomínios da Cidade Industrial de Curitiba (CIC), mande o endereço completo, o ponto de acesso para a equipe e diga se há caixa de inspeção acessível, sem abrir tampas pesadas.</p><p><a class="underline" href="/servicos/desentupimento-de-esgoto">Consulte o serviço de desentupimento de esgoto</a>.</p></div></section>
+      ` : ""}
       ${getContactFormHtml(bairroName)}
     </main>
     ${getFooterHtml()}
