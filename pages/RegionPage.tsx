@@ -117,6 +117,14 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
         </div>
       </section>
 
+      {type === 'bairro' && slug === 'cidade-industrial-de-curitiba' && (
+        <section id="orientacao-cic" className="site-container py-10" aria-labelledby="orientacao-cic-title">
+          <h2 id="orientacao-cic-title" className="font-display font-extrabold text-2xl text-slate-900 mb-3">Antes de pedir atendimento no CIC</h2>
+          <p className="text-slate-700 leading-relaxed mb-3">Se o retorno de água aparece em dois ou mais pontos, como ralo e vaso, informe isso à equipe em vez de pedir apenas a desobstrução de uma peça. Em galpões e condomínios da Cidade Industrial de Curitiba (CIC), mande o endereço completo, o ponto de acesso para a equipe e diga se há caixa de inspeção acessível, sem abrir tampas pesadas.</p>
+          <p><Link className="underline text-red-700" to="/servicos/desentupimento-de-esgoto">Consulte o serviço de desentupimento de esgoto</Link>.</p>
+        </section>
+      )}
+
       {/* Conteúdo Informativo Local */}
       <section className="py-12 lg:py-16">
         <div className="site-container">
