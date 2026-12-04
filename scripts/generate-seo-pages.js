@@ -393,6 +393,17 @@ SERVICES_DETAILED.forEach(service => {
         </div>
       </section>
       
+      ${service.id === 'desentupimento-de-esgoto' ? `
+      <div class="site-container py-8"><section id="esgoto-em-condominio" aria-labelledby="esgoto-em-condominio-titulo" class="scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7 space-y-3 text-slate-700 leading-relaxed">
+                  <h2 id="esgoto-em-condominio-titulo" class="font-display font-extrabold text-xl text-slate-900 sm:text-2xl">Esgoto voltando no apartamento: o que informar ao síndico?</h2>
+                  <p>Se a água volta em um único ralo ou vaso, diga qual ponto foi afetado. Se aparece em mais de um ponto, em outros apartamentos ou na área comum, avise a administração: pode haver um trecho compartilhado envolvido. Nenhum desses sinais confirma a causa sem avaliação.</p>
+                  <ol class="list-decimal pl-5 space-y-2">
+                    <li>Anote quando começou, em quais andares foi percebido e se acontece mesmo sem usar água na unidade.</li>
+                    <li>Evite usar os pontos afetados, mantenha pessoas e animais longe da água contaminada e não abra tampas de inspeção.</li>
+                    <li>Se o esgoto estiver extravasando de uma tampa na rua, avise a concessionária. Se a ocorrência estiver dentro do imóvel, informe o bairro e os pontos afetados no pedido de avaliação à equipe.</li>
+                  </ol>
+                </section></div>
+      ` : ''}
       ${getContactFormHtml(service.title)}
     </main>
     ${getFooterHtml()}
