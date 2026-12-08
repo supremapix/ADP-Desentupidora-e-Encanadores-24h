@@ -404,6 +404,16 @@ SERVICES_DETAILED.forEach(service => {
                   </ol>
                 </section></div>
       ` : ''}
+      ${service.id === 'limpeza-de-caixa-de-gordura' ? `
+      <div class="site-container py-8">
+                <section id="pia-ou-caixa-de-gordura" aria-labelledby="triagem-caixa-titulo" class="scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7 space-y-3 text-slate-700 leading-relaxed">
+                  <h2 id="triagem-caixa-titulo" class="font-display font-extrabold text-xl text-slate-900 sm:text-2xl">Pia lenta ou caixa de gordura cheia?</h2>
+                  <p>Se só a pia da cozinha demora a escoar, o problema pode estar no sifão, no ramal da pia ou na caixa de gordura. Se a água também volta em outros pontos ou a cozinha vizinha percebe o mesmo problema, informe isso no primeiro contato: pode ser um trecho compartilhado. Mau cheiro sozinho não identifica a causa.</p>
+                  <p>Se houver retorno de água, pause o uso dos pontos afetados. Não despeje óleo na pia nem tente abrir caixa compartilhada. Em restaurante ou condomínio de Curitiba, informe o bairro, por onde a equipe pode entrar e se o acesso à caixa depende de chave ou liberação da administração.</p>
+                  <p>Veja também: <a href="/servicos/desentupimento-de-pia" class="text-red-700 underline">desentupimento de pia</a>, <a href="/servicos/desentupimento-de-esgoto" class="text-red-700 underline">avaliação da rede de esgoto</a> e <a href="https://www.sanepar.com.br/informacoes-e-orientacoes" class="text-red-700 underline">orientações da Sanepar</a>.</p>
+                </section>
+      </div>
+      ` : ''}
       ${getContactFormHtml(service.title)}
     </main>
     ${getFooterHtml()}
@@ -758,7 +768,7 @@ let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 `;
 
 SERVICES_DETAILED.forEach(s => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/servicos/${s.id}</loc><priority>0.8</priority><lastmod>2026-06-06</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/servicos/${s.id}</loc><priority>0.8</priority><lastmod>${s.id === 'limpeza-de-caixa-de-gordura' ? '2026-12-08' : '2026-06-06'}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
