@@ -111,6 +111,15 @@ const ServiceDetail: React.FC = () => {
                 />
               </div>
 
+              {service.id === 'limpeza-de-caixa-de-gordura' && (
+                <section id="pia-ou-caixa-de-gordura" aria-labelledby="triagem-caixa-titulo" className="scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7 space-y-3 text-slate-700 leading-relaxed">
+                  <h2 id="triagem-caixa-titulo" className="font-display font-extrabold text-xl text-slate-900 sm:text-2xl">Pia lenta ou caixa de gordura cheia?</h2>
+                  <p>Se só a pia da cozinha demora a escoar, o problema pode estar no sifão, no ramal da pia ou na caixa de gordura. Se a água também volta em outros pontos ou a cozinha vizinha percebe o mesmo problema, informe isso no primeiro contato: pode ser um trecho compartilhado. Mau cheiro sozinho não identifica a causa.</p>
+                  <p>Se houver retorno de água, pause o uso dos pontos afetados. Não despeje óleo na pia nem tente abrir caixa compartilhada. Em restaurante ou condomínio de Curitiba, informe o bairro, por onde a equipe pode entrar e se o acesso à caixa depende de chave ou liberação da administração.</p>
+                  <p>Veja também: <a href="/servicos/desentupimento-de-pia" className="text-red-700 underline">desentupimento de pia</a>, <a href="/servicos/desentupimento-de-esgoto" className="text-red-700 underline">avaliação da rede de esgoto</a> e <a href="https://www.sanepar.com.br/informacoes-e-orientacoes" className="text-red-700 underline">orientações da Sanepar</a>.</p>
+                </section>
+              )}
+
               {service.id === 'desentupimento-de-esgoto' && (
                 <section id="esgoto-em-condominio" aria-labelledby="esgoto-em-condominio-titulo" className="scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7 space-y-3 text-slate-700 leading-relaxed">
                   <h2 id="esgoto-em-condominio-titulo" className="font-display font-extrabold text-xl text-slate-900 sm:text-2xl">Esgoto voltando no apartamento: o que informar ao síndico?</h2>
