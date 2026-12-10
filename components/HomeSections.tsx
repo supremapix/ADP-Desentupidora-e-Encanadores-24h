@@ -61,3 +61,31 @@ export const FAQSection = () => (
     ['Onde fica a sede da ADP Desentupidora?', 'Na Rua Luiz Maltaca, 36, no CIC (Cidade Industrial de Curitiba), Paraná.']
   ].map(([q, a]) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div></section>
 );
+
+export const HubSection = () => (
+  <section id="outras-pessoas-pesquisaram" className="adp-section" aria-labelledby="hub-desentupidora-titulo">
+    <div className="site-container">
+      <div className="adp-section-heading"><div><p className="adp-eyebrow">Outras pessoas pesquisaram</p><h2 id="hub-desentupidora-titulo">Desentupidora em Curitiba:<br />por onde começar?</h2></div><p>Quem procura desentupidora perto de mim, desentupidora 24 horas ou desentupidora urgente em Curitiba geralmente está com um destes problemas. Escolha o seu e veja como a ADP atende — sem inventar preço: o orçamento é avaliado no local, antes de executar.</p></div>
+      <figure>
+        <img src="/images/adp-local-caminhao-adp.webp" alt="Equipe ADP Desentupidora com caminhão de desentupimento e hidrojateamento em Curitiba" width="1200" height="800" loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '1rem' }} />
+        <figcaption>ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
+      </figure>
+      <div className="adp-service-list">{[
+        ['/servicos/desentupimento-de-esgoto', 'Desentupidora de esgoto em Curitiba', 'Esgoto voltando no ralo, na caixa de inspeção ou em vários pontos da casa ou do condomínio.'],
+        ['/servicos/desentupimento-de-vaso', 'Desentupidora de vaso sanitário', 'Vaso entupido ou transbordando, com desobstrução sem quebrar a louça.'],
+        ['/servicos/desentupimento-de-pia', 'Desentupidora de pia', 'Pia da cozinha lenta, com mau cheiro ou água parada por gordura acumulada.'],
+        ['/servicos/desentupimento-de-ralo', 'Desentupidora de ralo', 'Ralo do banheiro, da área de serviço ou do quintal entupido ou retornando.'],
+        ['/servicos/limpeza-de-caixa-de-gordura', 'Limpeza de caixa de gordura', 'Caixa de gordura cheia em casa, restaurante ou condomínio em Curitiba.'],
+        ['/servicos/hidrojateamento', 'Hidrojateamento em Curitiba', 'Obstrução pesada em rede, galeria ou coluna predial, com jato de alta pressão.'],
+        ['/bairro/cidade-industrial-de-curitiba', 'Desentupidora no CIC', 'Atendimento a partir da sede da ADP, na Rua Luiz Maltaca, 36, no CIC.'],
+        ['/mapa-do-site', 'Desentupidora perto de mim', 'Veja todos os bairros de Curitiba e cidades da Região Metropolitana atendidos.'],
+      ].map(([to, title, text]) => <Link className="adp-service-row" key={to + title} to={to}><span className="adp-index">→</span><h3>{title}</h3><p>{text}</p><ArrowUpRight size={24} aria-hidden="true" /></Link>)}</div>
+      <h3>Perguntas de quem procura desentupidora em Curitiba</h3>
+      {[
+        ['Preciso de desentupidora urgente: o que informo primeiro?', 'Informe o bairro, o que está entupido e se a água volta em mais de um ponto. Isso ajuda a central a orientar o atendimento e o equipamento. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+        ['A ADP é desentupidora 24 horas em Curitiba?', 'Sim, o atendimento funciona 24 horas, todos os dias, em Curitiba e na Região Metropolitana.'],
+        ['Quanto custa uma desentupidora em Curitiba?', 'Não publicamos preço fixo porque o valor depende do ponto entupido, do acesso e do equipamento. A equipe avalia no local e informa o orçamento antes da execução.'],
+      ].map(([q, a]) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}
+    </div>
+  </section>
+);

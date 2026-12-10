@@ -226,7 +226,7 @@ const getFooterHtml = () => `
         <a href="/faq" class="hover:text-white transition-colors">FAQ</a>
       </div>
     </div>
-    <section class="adp-credit" aria-label="Criação do site"><p>Site desenvolvido com <span class="adp-credit-heart" aria-label="amor">♥</span> pela</p><a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer"><img src="/images/suprema-logo.png" alt="Suprema Mídia" width="240" height="90" loading="lazy"><strong>Suprema Sites Express</strong><span>Conheça nosso site ↗</span></a></section>
+    <section class="adp-credit" aria-label="Criação do site"><p>Site desenvolvido com <span class="adp-credit-heart" aria-label="amor">♥</span> pela</p><a id="developer-suprema-link" href="https://supremasite.com.br" target="_blank" rel="noopener noreferrer"><img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema Mídia" width="240" height="90" loading="lazy"><strong>Suprema Sites Express</strong><span>Conheça nosso site ↗</span></a></section>
   </footer>
 `;
 
@@ -300,6 +300,15 @@ const homeSeo = {
         "latitude": -25.4851,
         "longitude": -49.3382
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Preciso de desentupidora urgente em Curitiba: o que informo primeiro?", "acceptedAnswer": { "@type": "Answer", "text": "Informe o bairro, o que está entupido e se a água volta em mais de um ponto. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966." } },
+        { "@type": "Question", "name": "A ADP é desentupidora 24 horas em Curitiba?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana." } },
+        { "@type": "Question", "name": "Quanto custa uma desentupidora em Curitiba?", "acceptedAnswer": { "@type": "Answer", "text": "Não há preço fixo publicado: depende do ponto entupido, do acesso e do equipamento. A equipe avalia no local e informa o orçamento antes da execução." } }
+      ]
     }
   ]
 };
@@ -338,6 +347,29 @@ const homeBodyHtml = `
       </div>
     </section>
     
+
+    <section id="outras-pessoas-pesquisaram" class="py-20 bg-white" aria-labelledby="hub-desentupidora-titulo">
+      <div class="container mx-auto px-4 max-w-6xl">
+        <p class="text-primary font-black text-[10px] uppercase tracking-widest mb-4">Outras pessoas pesquisaram</p>
+        <h2 id="hub-desentupidora-titulo" class="font-display text-4xl font-black mb-6">Desentupidora em Curitiba: por onde começar?</h2>
+        <p class="text-gray-600 mb-8 font-light leading-relaxed">Quem procura desentupidora perto de mim, desentupidora 24 horas ou desentupidora urgente em Curitiba geralmente está com um destes problemas. O orçamento é avaliado no local, antes de executar — sem preço fixo inventado.</p>
+        <figure class="mb-10"><img src="/images/adp-local-caminhao-adp.webp" alt="Equipe ADP Desentupidora com caminhão de desentupimento e hidrojateamento em Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
+        <ul class="space-y-3 text-left">
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto em Curitiba</a> — esgoto voltando no ralo, na caixa de inspeção ou em vários pontos.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — vaso entupido ou transbordando, sem quebrar a louça.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-pia">Desentupidora de pia</a> — pia lenta, mau cheiro ou água parada por gordura.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-ralo">Desentupidora de ralo</a> — ralo do banheiro, da área de serviço ou do quintal.</li>
+          <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
+          <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
+          <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
+          <li><a class="underline text-red-700" href="/mapa-do-site">Desentupidora perto de mim</a> — todos os bairros e cidades atendidos.</li>
+        </ul>
+        <h3 class="font-display text-2xl font-bold mt-10 mb-4">Perguntas de quem procura desentupidora em Curitiba</h3>
+        <p class="mb-3"><strong>Preciso de desentupidora urgente: o que informo primeiro?</strong> O bairro, o que está entupido e se a água volta em mais de um ponto. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.</p>
+        <p class="mb-3"><strong>A ADP é desentupidora 24 horas em Curitiba?</strong> Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana.</p>
+        <p><strong>Quanto custa uma desentupidora em Curitiba?</strong> Não publicamos preço fixo: depende do ponto, do acesso e do equipamento. A equipe avalia no local e informa o orçamento antes da execução.</p>
+      </div>
+    </section>
     ${getContactFormHtml('Curitiba')}
   </main>
   ${getFooterHtml()}
@@ -593,8 +625,8 @@ console.log(` - Cooperando com ${BAIRROS.length} bairros para geração de pági
 BAIRROS.forEach(bairroName => {
   const slug = slugify(bairroName);
   const path = `/bairro/${slug}`;
-  const title = `Desentupidora em ${bairroName} | ADP Desentupidora Curitiba`;
-  const desc = `Atendimento de desentupimento em ${bairroName}, Curitiba. Serviços de esgoto, pia, ralo, vaso sanitário e limpeza de fossa. Ligue (41) 3345-1194.`;
+  const title = `Desentupidora no ${bairroName} | ADP Desentupidora Curitiba 24h`;
+  const desc = `Desentupidora no ${bairroName}, Curitiba: desentupimento Serviços de esgoto, pia, ralo, vaso sanitário e limpeza de fossa. Ligue (41) 3345-1194.`;
 
   const structuredLocal = {
     "@context": "https://schema.org",
@@ -626,16 +658,14 @@ BAIRROS.forEach(bairroName => {
         <div class="container mx-auto px-4 relative z-10 text-center lg:text-left max-w-5xl flex flex-col lg:flex-row items-center gap-10">
           <div>
             <span class="bg-primary/20 text-primary border border-primary/30 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest inline-block mb-4">Saneamento Técnico em Curitiba</span>
-            <h1 class="text-4xl md:text-6xl font-display font-black tracking-tighter mb-4 uppercase">Desentupidora <br/><span class="text-primary">${bairroName}</span> 24h</h1>
+            <h1 class="text-4xl md:text-6xl font-display font-black tracking-tighter mb-4 uppercase">Desentupidora no <br/><span class="text-primary">${bairroName}</span> 24h</h1>
             <p class="text-lg text-gray-300 mb-8 max-w-xl font-light">Equipes estratégicas motorizadas equipadas prontas para sanar qualquer entupimento hidráulico em <strong>${bairroName}</strong> imediatamente.</p>
             <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
               <a href="tel:${COMPANY_PHONE.replace(/\D/g, '')}" class="bg-red-600 text-white font-black px-8 py-4 rounded-xl text-xs uppercase shadow-lg">Ligar Agora</a>
               <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">${slug === "cidade-industrial-de-curitiba" ? "Consultar orçamento" : "Orçamento Grátis"}</a>
             </div>
           </div>
-          <div class="hidden lg:block w-96 h-96">
-            <img src="https://img.desentopeadp.com.br/hero-adp.webp" alt="Encanador Profissional" class="w-full h-full object-cover rounded-2xl shadow-xl rotate-3" />
-          </div>
+          <figure class="w-full max-w-md"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" class="w-full h-auto object-cover rounded-2xl shadow-xl" /><figcaption class="text-xs text-gray-300 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
         </div>
       </section>
 
@@ -717,9 +747,7 @@ CIDADES_RMC.forEach(cidadeName => {
               <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">Orçamento Sem Taxas</a>
             </div>
           </div>
-          <div class="hidden lg:block w-96 h-96">
-            <img src="https://img.desentopeadp.com.br/hero-adp.webp" alt="Encanador Profissional" class="w-full h-full object-cover rounded-2xl shadow-xl -rotate-3" />
-          </div>
+          <figure class="w-full max-w-md"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Desentupidora ADP atendendo em ${cidadeName}" width="1200" height="800" loading="lazy" class="w-full h-auto object-cover rounded-2xl shadow-xl" /><figcaption class="text-xs text-gray-300 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
         </div>
       </section>
 
@@ -756,29 +784,27 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-06-06</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-06-06</lastmod></url>
-  <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-06-06</lastmod></url>
-  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-06-06</lastmod></url>
-  <url><loc>${COMPANY_SITE}/galeria-ia</loc><priority>0.7</priority><lastmod>2026-06-06</lastmod></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>${COMPANY_SITE}/galeria-ia</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
 
   <!-- Paginas de Servicos -->
-  <url><loc>${COMPANY_SITE}/servicos/hidrojateamento</loc><priority>0.9</priority><lastmod>2026-06-06</lastmod></url>
-  <url><loc>${COMPANY_SITE}/servicos/limpeza-de-fossa</loc><priority>0.9</priority><lastmod>2026-06-06</lastmod></url>
 `;
 
 SERVICES_DETAILED.forEach(s => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/servicos/${s.id}</loc><priority>0.8</priority><lastmod>${s.id === 'limpeza-de-caixa-de-gordura' ? '2026-12-08' : '2026-06-06'}</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/servicos/${s.id}</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>2026-06-06</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
 CIDADES_RMC.forEach(c => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>2026-06-06</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;
