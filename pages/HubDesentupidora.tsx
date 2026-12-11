@@ -195,9 +195,9 @@ const HubDesentupidora: React.FC = () => {
             ))}
           </div>
           <h2 className="mt-12">Perguntas frequentes</h2>
-          {hub.faq.map(([q, a]) => (
+          <div className="adp-faq">{hub.faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
-          ))}
+          ))}</div>
         </div>
       </section>
       <ContactForm />
