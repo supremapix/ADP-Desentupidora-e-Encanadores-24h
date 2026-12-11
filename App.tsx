@@ -16,6 +16,7 @@ import NotFound from './pages/NotFound';
 import LegacyDesentupidora from './pages/LegacyDesentupidora';
 import Glossario from './pages/Glossario';
 import SitemapPage from './pages/SitemapPage';
+import HubDesentupidora from './pages/HubDesentupidora';
 
 const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
@@ -62,6 +63,9 @@ const App: React.FC = () => {
               <Route path="/bairro/:slug" element={<RegionPage type="bairro" />} />
               <Route path="/cidade/:slug" element={<RegionPage type="cidade" />} />
               
+              <Route path="/desentupidora-24-horas-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-urgente-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-perto-de-mim-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/glossario" element={<Glossario />} />
               <Route path="/mapa-do-site" element={<SitemapPage />} />

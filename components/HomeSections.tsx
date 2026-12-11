@@ -71,6 +71,9 @@ export const HubSection = () => (
         <figcaption>ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
       </figure>
       <div className="adp-service-list">{[
+        ['/desentupidora-24-horas-em-curitiba', 'Desentupidora 24 horas em Curitiba', 'Plantão todos os dias, incluindo madrugada, domingo e feriado.'],
+        ['/desentupidora-urgente-em-curitiba', 'Desentupidora urgente em Curitiba', 'Esgoto voltando ou vaso transbordando: o que fazer agora e como chamar.'],
+        ['/desentupidora-perto-de-mim-em-curitiba', 'Desentupidora perto de mim', 'Sede no CIC e atendimento em todos os bairros de Curitiba e na RMC.'],
         ['/servicos/desentupimento-de-esgoto', 'Desentupidora de esgoto em Curitiba', 'Esgoto voltando no ralo, na caixa de inspeção ou em vários pontos da casa ou do condomínio.'],
         ['/servicos/desentupimento-de-vaso', 'Desentupidora de vaso sanitário', 'Vaso entupido ou transbordando, com desobstrução sem quebrar a louça.'],
         ['/servicos/desentupimento-de-pia', 'Desentupidora de pia', 'Pia da cozinha lenta, com mau cheiro ou água parada por gordura acumulada.'],
@@ -78,7 +81,7 @@ export const HubSection = () => (
         ['/servicos/limpeza-de-caixa-de-gordura', 'Limpeza de caixa de gordura', 'Caixa de gordura cheia em casa, restaurante ou condomínio em Curitiba.'],
         ['/servicos/hidrojateamento', 'Hidrojateamento em Curitiba', 'Obstrução pesada em rede, galeria ou coluna predial, com jato de alta pressão.'],
         ['/bairro/cidade-industrial-de-curitiba', 'Desentupidora no CIC', 'Atendimento a partir da sede da ADP, na Rua Luiz Maltaca, 36, no CIC.'],
-        ['/mapa-do-site', 'Desentupidora perto de mim', 'Veja todos os bairros de Curitiba e cidades da Região Metropolitana atendidos.'],
+        ['/mapa-do-site', 'Todos os bairros e cidades atendidos', 'Veja todas as localidades de Curitiba e da Região Metropolitana atendidas.'],
       ].map(([to, title, text]) => <Link className="adp-service-row" key={to + title} to={to}><span className="adp-index">→</span><h3>{title}</h3><p>{text}</p><ArrowUpRight size={24} aria-hidden="true" /></Link>)}</div>
       <h3>Perguntas de quem procura desentupidora em Curitiba</h3>
       {[

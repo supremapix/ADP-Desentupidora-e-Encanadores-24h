@@ -5,6 +5,46 @@ import ContactForm from '../components/ContactForm';
 import EnhancedSEO from '../components/EnhancedSEO';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
+
+const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
+  portao: {
+    titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
+    paragrafos: [
+      'O Portão concentra comércio forte ao longo da Avenida República Argentina, o Terminal do Portão e muitos condomínios residenciais. Na prática, isso mistura dois tipos de chamado: cozinha e banheiro de loja ou restaurante que não podem parar, e coluna predial de condomínio com retorno em mais de um apartamento.',
+      'Em comércio no Portão, informe no primeiro contato o horário de funcionamento e por onde a equipe entra com o equipamento. Em condomínio, diga se o retorno aparece em um único apartamento ou também na área comum e se o acesso à caixa de inspeção depende de liberação da administração — isso evita deslocamento sem acesso.',
+      'Pia de cozinha lenta com mau cheiro costuma envolver gordura no ramal ou na caixa de gordura; já retorno em ralo e vaso ao mesmo tempo pede avaliação da rede. A ADP avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Portão 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Portão e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['Meu restaurante no Portão está com a pia entupida. O que informo?', 'Informe o endereço, o horário de funcionamento, se só a pia está afetada ou se a água volta em outros pontos e onde fica a caixa de gordura, se souber.'],
+    ],
+  },
+  boqueirao: {
+    titulo: 'Desentupidora no Boqueirão: casas, comércio e rede de esgoto',
+    paragrafos: [
+      'O Boqueirão é um dos bairros mais populosos da zona sul de Curitiba, com o Terminal do Boqueirão, comércio ao longo da Avenida Marechal Floriano Peixoto e muitas casas e sobrados. Chamados frequentes aqui envolvem ralo de quintal e área de serviço, caixa de gordura de casa e retorno de esgoto em dias de chuva forte.',
+      'Se a água volta pelo ralo do quintal mesmo sem usar a casa, informe isso no primeiro contato: pode ser obstrução na rede interna ou na caixa de passagem, e a equipe já leva o equipamento adequado. Não abra tampas pesadas de inspeção por conta própria.',
+      'Em casas no Boqueirão com fossa ou caixa de gordura, diga quando foi a última limpeza, se lembrar. A ADP atende 24 horas, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Boqueirão 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Boqueirão e em toda Curitiba e Região Metropolitana. Ligue (41) 3345-1194.'],
+      ['O ralo do quintal no Boqueirão está voltando. É urgente?', 'Se o retorno acontece mesmo sem uso de água na casa, trate como prioridade e evite usar os pontos afetados até a avaliação da equipe.'],
+    ],
+  },
+  'sitio-cercado': {
+    titulo: 'Desentupidora no Sítio Cercado: conjuntos, casas e condomínios',
+    paragrafos: [
+      'O Sítio Cercado, na zona sul de Curitiba, reúne conjuntos habitacionais, casas e condomínios em torno do Terminal Sítio Cercado e da Avenida Izaac Ferreira da Cruz. Os chamados mais comuns são vaso sanitário entupido, ralo de banheiro retornando e caixa de gordura compartilhada em condomínio.',
+      'Em conjunto ou condomínio no Sítio Cercado, avise se vizinhos perceberam o mesmo problema: retorno em várias unidades aponta para trecho compartilhado e muda o equipamento necessário. Informe também como a equipe acessa a caixa de inspeção ou de gordura.',
+      'Evite produto químico forte e não force a obstrução com arame ou mangueira. A ADP atende 24 horas no Sítio Cercado, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Sítio Cercado 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Sítio Cercado e nos demais bairros de Curitiba. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Sítio Cercado estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum, para avaliação do trecho compartilhado.'],
+    ],
+  },
+};
+
 const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
   const { slug } = useParams<{ slug: string }>();
 
@@ -117,6 +157,21 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
           </div>
         </div>
       </section>
+
+      {type === 'bairro' && slug && BAIRRO_GUIA[slug] && (
+        <section className="site-container py-10" aria-label={BAIRRO_GUIA[slug].titulo}>
+          <h2 className="font-display font-extrabold text-2xl text-slate-900 mb-3">{BAIRRO_GUIA[slug].titulo}</h2>
+          {BAIRRO_GUIA[slug].paragrafos.map(p => <p key={p.slice(0, 40)} className="text-slate-700 leading-relaxed mb-3">{p}</p>)}
+          <figure className="my-6">
+            <img src={localImage} alt={`Foto de desentupidora ADP atendendo no ${name}, Curitiba`} width={1200} height={800} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '1rem' }} />
+            <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
+          </figure>
+          <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-urgente-em-curitiba">desentupidora urgente</Link> e <Link className="underline text-red-700" to="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</Link>.</p>
+          {BAIRRO_GUIA[slug].faq.map(([q, a]) => (
+            <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
+          ))}
+        </section>
+      )}
 
       {type === 'bairro' && slug === 'cidade-industrial-de-curitiba' && (
         <section id="orientacao-cic" className="site-container py-10" aria-labelledby="orientacao-cic-title">

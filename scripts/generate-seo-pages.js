@@ -355,6 +355,9 @@ const homeBodyHtml = `
         <p class="text-gray-600 mb-8 font-light leading-relaxed">Quem procura desentupidora perto de mim, desentupidora 24 horas ou desentupidora urgente em Curitiba geralmente está com um destes problemas. O orçamento é avaliado no local, antes de executar — sem preço fixo inventado.</p>
         <figure class="mb-10"><img src="/images/adp-local-caminhao-adp.webp" alt="Equipe ADP Desentupidora com caminhão de desentupimento e hidrojateamento em Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
         <ul class="space-y-3 text-left">
+          <li><a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">Desentupidora 24 horas em Curitiba</a> — plantão todos os dias, incluindo madrugada, domingo e feriado.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">Desentupidora urgente em Curitiba</a> — esgoto voltando ou vaso transbordando: o que fazer agora.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">Desentupidora perto de mim</a> — sede no CIC e atendimento em todos os bairros e na RMC.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto em Curitiba</a> — esgoto voltando no ralo, na caixa de inspeção ou em vários pontos.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — vaso entupido ou transbordando, sem quebrar a louça.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-pia">Desentupidora de pia</a> — pia lenta, mau cheiro ou água parada por gordura.</li>
@@ -362,7 +365,7 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
-          <li><a class="underline text-red-700" href="/mapa-do-site">Desentupidora perto de mim</a> — todos os bairros e cidades atendidos.</li>
+          <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
         </ul>
         <h3 class="font-display text-2xl font-bold mt-10 mb-4">Perguntas de quem procura desentupidora em Curitiba</h3>
         <p class="mb-3"><strong>Preciso de desentupidora urgente: o que informo primeiro?</strong> O bairro, o que está entupido e se a água volta em mais de um ponto. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.</p>
@@ -620,6 +623,52 @@ fs.writeFileSync(path.join(DIST_DIR, 'desentupidora.html'), buildPage('/desentup
 saveFile('galeria-ia', buildPage('/galeria-ia', { title: 'Galeria ADP | ADP Desentupidora Curitiba', description: 'Galeria da ADP Desentupidora Curitiba. Atendimento 24h em Curitiba e Região Metropolitana.' }, `${getHeaderHtml()}<main class="py-24 site-container"><h1>Galeria ADP</h1><p>ADP Desentupidora Curitiba e Região Metropolitana.</p></main>${getFooterHtml()}`));
 
 
+
+// Guias únicos por bairro (rotação 2026-12-11: Portão, Boqueirão, Sítio Cercado)
+const BAIRRO_GUIA = {
+  portao: {
+    titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
+    paragrafos: [
+      'O Portão concentra comércio forte ao longo da Avenida República Argentina, o Terminal do Portão e muitos condomínios residenciais. Na prática, isso mistura dois tipos de chamado: cozinha e banheiro de loja ou restaurante que não podem parar, e coluna predial de condomínio com retorno em mais de um apartamento.',
+      'Em comércio no Portão, informe no primeiro contato o horário de funcionamento e por onde a equipe entra com o equipamento. Em condomínio, diga se o retorno aparece em um único apartamento ou também na área comum e se o acesso à caixa de inspeção depende de liberação da administração — isso evita deslocamento sem acesso.',
+      'Pia de cozinha lenta com mau cheiro costuma envolver gordura no ramal ou na caixa de gordura; já retorno em ralo e vaso ao mesmo tempo pede avaliação da rede. A ADP avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Portão 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Portão e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['Meu restaurante no Portão está com a pia entupida. O que informo?', 'Informe o endereço, o horário de funcionamento, se só a pia está afetada ou se a água volta em outros pontos e onde fica a caixa de gordura, se souber.'],
+    ],
+  },
+  boqueirao: {
+    titulo: 'Desentupidora no Boqueirão: casas, comércio e rede de esgoto',
+    paragrafos: [
+      'O Boqueirão é um dos bairros mais populosos da zona sul de Curitiba, com o Terminal do Boqueirão, comércio ao longo da Avenida Marechal Floriano Peixoto e muitas casas e sobrados. Chamados frequentes aqui envolvem ralo de quintal e área de serviço, caixa de gordura de casa e retorno de esgoto em dias de chuva forte.',
+      'Se a água volta pelo ralo do quintal mesmo sem usar a casa, informe isso no primeiro contato: pode ser obstrução na rede interna ou na caixa de passagem, e a equipe já leva o equipamento adequado. Não abra tampas pesadas de inspeção por conta própria.',
+      'Em casas no Boqueirão com fossa ou caixa de gordura, diga quando foi a última limpeza, se lembrar. A ADP atende 24 horas, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Boqueirão 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Boqueirão e em toda Curitiba e Região Metropolitana. Ligue (41) 3345-1194.'],
+      ['O ralo do quintal no Boqueirão está voltando. É urgente?', 'Se o retorno acontece mesmo sem uso de água na casa, trate como prioridade e evite usar os pontos afetados até a avaliação da equipe.'],
+    ],
+  },
+  'sitio-cercado': {
+    titulo: 'Desentupidora no Sítio Cercado: conjuntos, casas e condomínios',
+    paragrafos: [
+      'O Sítio Cercado, na zona sul de Curitiba, reúne conjuntos habitacionais, casas e condomínios em torno do Terminal Sítio Cercado e da Avenida Izaac Ferreira da Cruz. Os chamados mais comuns são vaso sanitário entupido, ralo de banheiro retornando e caixa de gordura compartilhada em condomínio.',
+      'Em conjunto ou condomínio no Sítio Cercado, avise se vizinhos perceberam o mesmo problema: retorno em várias unidades aponta para trecho compartilhado e muda o equipamento necessário. Informe também como a equipe acessa a caixa de inspeção ou de gordura.',
+      'Evite produto químico forte e não force a obstrução com arame ou mangueira. A ADP atende 24 horas no Sítio Cercado, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Sítio Cercado 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Sítio Cercado e nos demais bairros de Curitiba. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Sítio Cercado estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum, para avaliação do trecho compartilhado.'],
+    ],
+  },
+};
+const bairroGuiaHtml = (slug, bairroName, img) => {
+  const g = BAIRRO_GUIA[slug];
+  if (!g) return '';
+  return `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${g.titulo}</h2>${g.paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${img}" alt="Foto de desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">desentupidora urgente</a> e <a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</a>.</p>${g.faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>`;
+};
+
 // ==================== GENERATE ALL BAIRROS (/bairro/:slug) ====================
 console.log(` - Cooperando com ${BAIRROS.length} bairros para geração de páginas de SEO Local...`);
 BAIRROS.forEach(bairroName => {
@@ -689,6 +738,7 @@ BAIRROS.forEach(bairroName => {
         </div>
       </section>
 
+      ${bairroGuiaHtml(slug, bairroName, ['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6])}
       ${slug === "cidade-industrial-de-curitiba" ? `
       <section id="orientacao-cic" class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">Antes de pedir atendimento no CIC</h2><p class="mb-3">Se o retorno de água aparece em dois ou mais pontos, como ralo e vaso, informe isso à equipe em vez de pedir apenas a desobstrução de uma peça. Em galpões e condomínios da Cidade Industrial de Curitiba (CIC), mande o endereço completo, o ponto de acesso para a equipe e diga se há caixa de inspeção acessível, sem abrir tampas pesadas.</p><p><a class="underline" href="/servicos/desentupimento-de-esgoto">Consulte o serviço de desentupimento de esgoto</a>.</p></div></section>
       ` : ""}
@@ -697,7 +747,7 @@ BAIRROS.forEach(bairroName => {
     ${getFooterHtml()}
   `;
 
-  saveFile(`bairro/${slug}`, buildPage(path, { title, description: desc, structuredData: [structuredLocal] }, bodyHtml));
+  saveFile(`bairro/${slug}`, buildPage(path, { title, description: desc, structuredData: BAIRRO_GUIA[slug] ? [structuredLocal, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: BAIRRO_GUIA[slug].faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [structuredLocal] }, bodyHtml));
 });
 
 
@@ -779,12 +829,164 @@ CIDADES_RMC.forEach(cidadeName => {
   saveFile(`cidade/${slug}`, buildPage(path, { title, description: desc, structuredData: [structuredLocal] }, bodyHtml));
 });
 
+
+// ==================== GENERATE HUBS DESENTUPIDORA ====================
+console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim)...');
+const HUBS_DESENTUPIDORA = [
+  {
+    slug: 'desentupidora-24-horas-em-curitiba',
+    title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
+    description: 'Desentupidora 24 horas em Curitiba e Região Metropolitana: esgoto, pia, ralo, vaso sanitário e caixa de gordura. Ligue (41) 3345-1194 ou WhatsApp (41) 98517-1966.',
+    h1: 'Desentupidora 24 horas em Curitiba',
+    intro: [
+      'Entupimento não escolhe horário: o vaso transborda de madrugada, a pia da cozinha para no domingo e o ralo retorna justamente no feriado. Por isso a ADP Desentupidora mantém atendimento 24 horas em Curitiba e na Região Metropolitana, todos os dias, para residências, condomínios, comércios e indústrias.',
+      'A sede fica na Rua Luiz Maltaca, 36, no CIC (Cidade Industrial de Curitiba). Ao ligar para (41) 3345-1194 ou chamar no WhatsApp (41) 98517-1966, informe o bairro, o que está entupido e se a água volta em mais de um ponto — é isso que orienta a equipe e o equipamento que vai ao local.',
+    ],
+    image: '/images/adp-local-caminhao-adp.webp',
+    imageAlt: 'Equipe ADP Desentupidora 24 horas com caminhão de desentupimento e hidrojateamento em Curitiba',
+    sinaisTitulo: 'Quando chamar a desentupidora 24 horas sem esperar',
+    sinais: [
+      ['Esgoto voltando', 'Água retornando no ralo, na caixa de inspeção ou em vários pontos ao mesmo tempo pede avaliação da rede, não só de uma peça.'],
+      ['Vaso transbordando', 'Vaso sanitário entupido que ameaça transbordar deve ter o uso interrompido até a desobstrução, para não espalhar água contaminada.'],
+      ['Comércio parado', 'Cozinha de restaurante, banheiro de loja ou área comum de condomínio fora de uso afeta clientes e moradores — o plantão existe para esses casos.'],
+      ['Mau cheiro e retorno juntos', 'Cheiro forte de esgoto somado a retorno de água costuma indicar obstrução na rede ou caixa de gordura cheia, e não se resolve com produto químico.'],
+    ],
+    passosTitulo: 'Como funciona o atendimento de madrugada, domingo e feriado',
+    passos: [
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 e informe bairro, ponto entupido e se há retorno em outros pontos.',
+      'Se puder, envie uma foto do ponto afetado pelo WhatsApp: ajuda a diferenciar problema de ramal (só a pia, só o vaso) de problema de rede.',
+      'A equipe avalia no local e informa o orçamento antes da execução. Não publicamos preço fixo porque o valor depende do ponto, do acesso e do equipamento.',
+      'Com o orçamento aprovado, o serviço é feito com o equipamento adequado: máquina rotativa, hidrojateamento, caminhão auto vácuo ou vídeo inspeção.',
+    ],
+    faq: [
+      ['A ADP é desentupidora 24 horas mesmo em feriado?', 'Sim. O atendimento funciona 24 horas, todos os dias, incluindo madrugada, domingo e feriado, em Curitiba e na Região Metropolitana.'],
+      ['Desentupidora 24 horas atende quais bairros de Curitiba?', 'Todos os bairros de Curitiba e municípios da Região Metropolitana, como São José dos Pinhais, Araucária, Colombo, Pinhais e Fazenda Rio Grande. Informe seu bairro no primeiro contato.'],
+      ['Quanto custa chamar desentupidora de madrugada?', 'Não há preço fixo publicado, nem de dia nem de madrugada: o orçamento é avaliado no local, antes da execução, conforme o ponto entupido, o acesso e o equipamento necessário.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-urgente-em-curitiba',
+    title: 'Desentupidora Urgente em Curitiba | ADP Desentupidora 24h',
+    description: 'Desentupidora urgente em Curitiba: esgoto voltando, vaso transbordando, pia ou ralo entupido. Ligue (41) 3345-1194 ou WhatsApp (41) 98517-1966.',
+    h1: 'Desentupidora urgente em Curitiba',
+    intro: [
+      'Se o esgoto está voltando, o vaso ameaçando transbordar ou a água subindo pelo ralo, você precisa de desentupidora urgente em Curitiba — e das primeiras medidas certas enquanto a equipe não chega. A ADP atende 24 horas, todos os dias, pelo (41) 3345-1194 e pelo WhatsApp (41) 98517-1966.',
+      'A informação mais importante no primeiro contato é simples: qual é o bairro, o que está entupido e se a água volta em mais de um ponto. Retorno em um único ponto costuma ser problema daquele ramal; retorno em ralo, vaso e pia ao mesmo tempo aponta para a rede de esgoto ou para um trecho compartilhado do condomínio.',
+    ],
+    image: '/images/adp-local-equipe-sabara.webp',
+    imageAlt: 'Técnicos da ADP Desentupidora urgente em Curitiba com vídeo inspeção e máquina rotativa de desentupimento',
+    sinaisTitulo: 'Sinais de que a urgência não pode esperar',
+    sinais: [
+      ['Água subindo pelo ralo', 'Retorno pelo ralo do banheiro ou da área de serviço, mesmo sem usar água, indica rede obstruída ou caixa cheia.'],
+      ['Vaso que não desce', 'Descarga que sobe e demora a baixar, com borbulha no ralo ao lado, sugere obstrução além do vaso.'],
+      ['Vários pontos ao mesmo tempo', 'Pia, ralo e vaso afetados juntos pedem avaliação da rede coletora ou da coluna predial, não desentupimento peça a peça.'],
+      ['Extravasamento na área comum', 'Esgoto saindo por tampa de inspeção dentro do imóvel ou do condomínio deve ser contido e avaliado pela equipe; na rua, avise a concessionária.'],
+    ],
+    passosTitulo: 'O que fazer enquanto a desentupidora urgente não chega',
+    passos: [
+      'Pare de usar os pontos afetados e, se houver registro acessível, feche a água do banheiro ou da cozinha atingida.',
+      'Não despeje soda cáustica nem produto químico forte: além do risco para quem aplica, pode danificar a tubulação e atrapalhar o trabalho da equipe.',
+      'Não abra tampas pesadas de inspeção nem tente forçar a obstrução com arame ou mangueira, o que pode empurrar o bloqueio para um trecho pior.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando bairro, ponto entupido e se o retorno acontece em mais de um lugar.',
+    ],
+    faq: [
+      ['Preciso de desentupidora urgente: o que informo primeiro?', 'O bairro, o que está entupido e se a água volta em mais de um ponto. Se for condomínio, informe também se outros apartamentos perceberam o mesmo problema.'],
+      ['Posso usar produto químico antes da equipe chegar?', 'Não recomendamos: produto químico forte oferece risco de queimadura, pode danificar a tubulação e raramente resolve obstrução de rede ou de caixa de gordura.'],
+      ['A desentupidora urgente cobra preço fixo?', 'Não publicamos preço fixo: a equipe avalia no local e informa o orçamento antes da execução, conforme o ponto, o acesso e o equipamento necessário.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-perto-de-mim-em-curitiba',
+    title: 'Desentupidora Perto de Mim em Curitiba | ADP Desentupidora',
+    description: 'Procurando desentupidora perto de mim em Curitiba? A ADP, no CIC, atende todos os bairros e a Região Metropolitana 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora perto de mim em Curitiba',
+    intro: [
+      'Quem pesquisa "desentupidora perto de mim" quer, na prática, uma empresa com endereço conhecido, telefone que atende e cobertura no próprio bairro. A ADP Desentupidora tem sede na Rua Luiz Maltaca, 36, no CIC, e atende todos os bairros de Curitiba e os municípios da Região Metropolitana, 24 horas, todos os dias.',
+      'Nesta página você encontra os atalhos por bairro e por cidade atendidos. Se o seu bairro não aparecer nos destaques, ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando a localização: a central confirma o atendimento e orienta o próximo passo.',
+    ],
+    image: '/images/adp-local-atendimento-regional.webp',
+    imageAlt: 'Equipe ADP Desentupidora perto de você em bairro de Curitiba desentupindo rede com máquina rotativa',
+    sinaisTitulo: 'Desentupidora perto de você, por região de Curitiba',
+    sinais: [
+      ['Zona sul e sudeste', 'Desentupidora no Pinheirinho, no Boqueirão, no Sítio Cercado, no Xaxim, no Alto Boqueirão e no Tatuquara, entre outros bairros da região.'],
+      ['Zona oeste e CIC', 'Desentupidora no CIC, no Campo Comprido, no Santa Felicidade, no Portão, no Água Verde e no Fazendinha, a partir da sede na Rua Luiz Maltaca, 36.'],
+      ['Centro e zona norte', 'Desentupidora no Centro, no Batel, no Cabral, no Bacacheri, no Santa Cândida, no Cajuru e nos demais bairros da capital.'],
+      ['Região Metropolitana', 'Desentupidora em São José dos Pinhais, em Araucária, em Colombo, em Pinhais, em Campo Largo e em Fazenda Rio Grande, entre outras cidades da RMC.'],
+    ],
+    passosTitulo: 'Como encontrar a desentupidora mais perto do seu endereço',
+    passos: [
+      'Escolha abaixo a página do seu bairro ou da sua cidade para ver os serviços e o contato direto da ADP naquela região.',
+      'Informe o endereço completo e o que está entupido: pia, ralo, vaso sanitário, rede de esgoto ou caixa de gordura.',
+      'Diga se a água volta em mais de um ponto e, em condomínio, se o acesso à caixa de inspeção depende de liberação da administração.',
+      'A equipe avalia no local e informa o orçamento antes da execução — sem preço fixo inventado.',
+    ],
+    faq: [
+      ['Onde fica a sede da ADP Desentupidora?', 'Na Rua Luiz Maltaca, 36, no CIC (Cidade Industrial de Curitiba), Curitiba-PR. Telefone 24h (41) 3345-1194 e WhatsApp (41) 98517-1966.'],
+      ['A desentupidora perto de mim atende meu bairro?', 'A ADP atende todos os bairros de Curitiba e municípios da Região Metropolitana. Veja as páginas por bairro abaixo ou informe sua localização pelo telefone ou WhatsApp.'],
+      ['Vocês atendem fora de Curitiba?', 'Sim, na Região Metropolitana de Curitiba, incluindo São José dos Pinhais, Araucária, Colombo, Pinhais, Campo Largo e Fazenda Rio Grande, entre outras cidades.'],
+    ],
+  },
+];
+HUBS_DESENTUPIDORA.forEach(hub => {
+  const hubPath = `/${hub.slug}`;
+  const bodyHtml = `
+    ${getHeaderHtml()}
+    <main class="overflow-x-hidden pt-24 bg-white">
+      <section class="py-20 bg-white"><div class="container mx-auto px-4 max-w-5xl">
+        <p class="text-primary font-black text-[10px] uppercase tracking-widest mb-4">Outras pessoas pesquisaram</p>
+        <h1 class="font-display text-4xl md:text-6xl font-black tracking-tighter mb-6">${hub.h1}</h1>
+        ${hub.intro.map(p => `<p class="text-gray-700 leading-relaxed mb-4 font-light">${p}</p>`).join('')}
+        <div class="flex flex-wrap gap-4 my-8">
+          <a href="tel:${COMPANY_PHONE.replace(/\D/g, '')}" class="bg-red-600 text-white font-black px-8 py-4 rounded-xl uppercase text-sm">Ligar ${COMPANY_PHONE}</a>
+          <a href="https://wa.me/${COMPANY_WHATSAPP}" class="bg-green-500 text-white font-black px-8 py-4 rounded-xl uppercase text-sm">WhatsApp 24h</a>
+        </div>
+        <figure class="mb-10"><img src="${hub.image}" alt="${hub.imageAlt}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
+        <h2 class="font-display text-3xl font-black mb-6">${hub.sinaisTitulo}</h2>
+        ${hub.sinais.map(([t2, d]) => `<h3 class="font-display text-xl font-bold mt-6 mb-2">${t2}</h3><p class="text-gray-700 leading-relaxed font-light">${d}</p>`).join('')}
+        <h2 class="font-display text-3xl font-black mt-12 mb-6">${hub.passosTitulo}</h2>
+        <ol class="list-decimal pl-6 space-y-3 text-gray-700 leading-relaxed font-light">${hub.passos.map(p => `<li>${p}</li>`).join('')}</ol>
+        <h2 class="font-display text-3xl font-black mt-12 mb-6">Serviços de desentupidora em Curitiba</h2>
+        <ul class="space-y-3">
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto</a> — retorno no ralo, na caixa de inspeção ou em vários pontos.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — sem quebrar a louça.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-pia">Desentupidora de pia</a> — gordura e restos de alimentos.</li>
+          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-ralo">Desentupidora de ralo</a> — banheiro, área de serviço ou quintal.</li>
+          <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
+          <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento</a> — obstrução pesada em rede ou coluna predial.</li>
+        </ul>
+        <h2 class="font-display text-3xl font-black mt-12 mb-6">Outras pessoas pesquisaram</h2>
+        <ul class="space-y-3">
+          ${HUBS_DESENTUPIDORA.filter(h => h.slug !== hub.slug).map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${h.h1}</a></li>`).join('')}
+          <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a></li>
+          <li><a class="underline text-red-700" href="/bairro/portao">Desentupidora no Portão</a></li>
+          <li><a class="underline text-red-700" href="/bairro/boqueirao">Desentupidora no Boqueirão</a></li>
+          <li><a class="underline text-red-700" href="/bairro/sitio-cercado">Desentupidora no Sítio Cercado</a></li>
+          <li><a class="underline text-red-700" href="/bairro/pinheirinho">Desentupidora no Pinheirinho</a></li>
+          <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
+          <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
+        </ul>
+        <h2 class="font-display text-3xl font-black mt-12 mb-6">Perguntas frequentes</h2>
+        ${hub.faq.map(([q, a]) => `<p class="mb-4"><strong>${q}</strong> ${a}</p>`).join('')}
+      </div></section>
+      ${getContactFormHtml('Curitiba')}
+    </main>
+    ${getFooterHtml()}
+  `;
+  saveFile(hub.slug, buildPage(hubPath, {
+    title: hub.title, description: hub.description,
+    structuredData: [
+      { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: `${COMPANY_SITE}${hubPath}`, telephone: COMPANY_PHONE, address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' }, openingHours: 'Mo-Su 00:00-23:59' },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hub.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    ],
+  }, bodyHtml));
+});
+
 // ==================== GENERATE SITEMAP.XML ====================
 console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -797,9 +999,15 @@ SERVICES_DETAILED.forEach(s => {
   sitemapXml += `  <url><loc>${COMPANY_SITE}/servicos/${s.id}</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>\n`;
 });
 
+sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
+HUBS_DESENTUPIDORA.forEach(h => {
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>2026-12-11</lastmod></url>\n`;
+});
+
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>\n`;
+  const lm = BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10';
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
@@ -811,6 +1019,6 @@ sitemapXml += `</urlset>\n`;
 
 fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.join(ROOT_DIR, 'public', 'sitemap.xml'), sitemapXml, 'utf-8');
-console.log(` ✅ sitemap.xml gerado com sucesso contendo ${BAIRROS.length + CIDADES_RMC.length + SERVICES_DETAILED.length + 7} URLs!`);
+console.log(` ✅ sitemap.xml gerado com sucesso contendo ${BAIRROS.length + CIDADES_RMC.length + SERVICES_DETAILED.length + HUBS_DESENTUPIDORA.length + 5} URLs!`);
 
 console.log('✅ Pré-renderização e geração de páginas concluídas com absoluto sucesso!');
