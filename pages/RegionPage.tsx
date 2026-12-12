@@ -43,6 +43,42 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
       ['Vários apartamentos no Sítio Cercado estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum, para avaliação do trecho compartilhado.'],
     ],
   },
+  pinheirinho: {
+    titulo: 'Desentupidora no Pinheirinho: casas, comércio e terminal',
+    paragrafos: [
+      'O Pinheirinho, na zona sul de Curitiba, reúne o Terminal do Pinheirinho, comércio movimentado e muitas casas e sobrados. Os chamados frequentes aqui são ralo de quintal e área de serviço retornando, vaso sanitário entupido e caixa de gordura de casa e de comércio de alimentação.',
+      'Em casa no Pinheirinho, informe se a água volta só em um ponto ou também no ralo do quintal: retorno em vários pontos pede avaliação da rede interna e da caixa de passagem. Em comércio, diga o horário de funcionamento e onde fica a caixa de gordura, se souber, para a equipe entrar com o equipamento certo.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Pinheirinho, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Pinheirinho 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Pinheirinho e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O ralo do quintal no Pinheirinho está voltando. O que informo?', 'Informe se o retorno acontece mesmo sem usar água na casa e se outros pontos, como vaso e pia, também foram afetados.'],
+    ],
+  },
+  cajuru: {
+    titulo: 'Desentupidora no Cajuru: condomínios, casas e comércio',
+    paragrafos: [
+      'O Cajuru, na zona leste de Curitiba, mistura condomínios residenciais, casas e comércio ao longo de vias movimentadas como a Avenida Presidente Affonso Camargo. Os chamados mais comuns são coluna predial com retorno em mais de um apartamento, vaso entupido e pia de cozinha lenta por gordura.',
+      'Em condomínio no Cajuru, avise se vizinhos perceberam o mesmo problema e como a equipe acessa a caixa de inspeção: retorno em várias unidades aponta para trecho compartilhado e muda o equipamento necessário. Em casa, diga se só um ponto está afetado ou se ralo, vaso e pia retornam juntos.',
+      'Não despeje soda cáustica nem force a obstrução com arame ou mangueira. A ADP atende 24 horas no Cajuru, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Cajuru 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Cajuru e em toda Curitiba e Região Metropolitana. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Cajuru estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum.'],
+    ],
+  },
+  'campo-comprido': {
+    titulo: 'Desentupidora no Campo Comprido: condomínios e casas',
+    paragrafos: [
+      'O Campo Comprido, na zona oeste de Curitiba, próximo ao CIC, reúne condomínios, casas e comércio. Por ficar perto da sede da ADP, na Rua Luiz Maltaca, 36, no CIC, é uma das regiões atendidas a partir da base da empresa — sem que isso signifique promessa de tempo: a central confirma a disponibilidade no primeiro contato.',
+      'Os chamados frequentes no Campo Comprido envolvem esgoto retornando em área comum de condomínio, caixa de gordura compartilhada e ralo de área de serviço transbordando com a máquina de lavar. Informe se o problema é só da sua unidade ou também de vizinhos e como a equipe acessa a caixa de inspeção ou de gordura.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção. A ADP atende 24 horas no Campo Comprido, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Campo Comprido 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Campo Comprido e nos demais bairros de Curitiba. Ligue (41) 3345-1194.'],
+      ['A caixa de gordura do condomínio no Campo Comprido está cheia. O que informo?', 'Informe o endereço, se há retorno em alguma unidade e como a equipe acessa a caixa de gordura, com liberação da administração se necessário.'],
+    ],
+  },
 };
 
 const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {

@@ -358,10 +358,10 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">Desentupidora 24 horas em Curitiba</a> — plantão todos os dias, incluindo madrugada, domingo e feriado.</li>
           <li><a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">Desentupidora urgente em Curitiba</a> — esgoto voltando ou vaso transbordando: o que fazer agora.</li>
           <li><a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">Desentupidora perto de mim</a> — sede no CIC e atendimento em todos os bairros e na RMC.</li>
-          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto em Curitiba</a> — esgoto voltando no ralo, na caixa de inspeção ou em vários pontos.</li>
-          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — vaso entupido ou transbordando, sem quebrar a louça.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-de-esgoto-em-curitiba">Desentupidora de esgoto em Curitiba</a> — esgoto voltando no ralo, na caixa de inspeção ou em vários pontos.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-de-vaso-sanitario-em-curitiba">Desentupidora de vaso sanitário em Curitiba</a> — vaso entupido ou transbordando, sem quebrar a louça.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-pia">Desentupidora de pia</a> — pia lenta, mau cheiro ou água parada por gordura.</li>
-          <li><a class="underline text-red-700" href="/servicos/desentupimento-de-ralo">Desentupidora de ralo</a> — ralo do banheiro, da área de serviço ou do quintal.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">Desentupidora de ralo em Curitiba</a> — ralo do banheiro, da área de serviço ou do quintal.</li>
           <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
@@ -624,7 +624,7 @@ saveFile('galeria-ia', buildPage('/galeria-ia', { title: 'Galeria ADP | ADP Dese
 
 
 
-// Guias únicos por bairro (rotação 2026-12-11: Portão, Boqueirão, Sítio Cercado)
+// Guias únicos por bairro (rotação: Portão, Boqueirão, Sítio Cercado 11/12; Pinheirinho, Cajuru, Campo Comprido 12/12)
 const BAIRRO_GUIA = {
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
@@ -662,11 +662,47 @@ const BAIRRO_GUIA = {
       ['Vários apartamentos no Sítio Cercado estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum, para avaliação do trecho compartilhado.'],
     ],
   },
+  pinheirinho: {
+    titulo: 'Desentupidora no Pinheirinho: casas, comércio e terminal',
+    paragrafos: [
+      'O Pinheirinho, na zona sul de Curitiba, reúne o Terminal do Pinheirinho, comércio movimentado e muitas casas e sobrados. Os chamados frequentes aqui são ralo de quintal e área de serviço retornando, vaso sanitário entupido e caixa de gordura de casa e de comércio de alimentação.',
+      'Em casa no Pinheirinho, informe se a água volta só em um ponto ou também no ralo do quintal: retorno em vários pontos pede avaliação da rede interna e da caixa de passagem. Em comércio, diga o horário de funcionamento e onde fica a caixa de gordura, se souber, para a equipe entrar com o equipamento certo.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Pinheirinho, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Pinheirinho 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Pinheirinho e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O ralo do quintal no Pinheirinho está voltando. O que informo?', 'Informe se o retorno acontece mesmo sem usar água na casa e se outros pontos, como vaso e pia, também foram afetados.'],
+    ],
+  },
+  cajuru: {
+    titulo: 'Desentupidora no Cajuru: condomínios, casas e comércio',
+    paragrafos: [
+      'O Cajuru, na zona leste de Curitiba, mistura condomínios residenciais, casas e comércio ao longo de vias movimentadas como a Avenida Presidente Affonso Camargo. Os chamados mais comuns são coluna predial com retorno em mais de um apartamento, vaso entupido e pia de cozinha lenta por gordura.',
+      'Em condomínio no Cajuru, avise se vizinhos perceberam o mesmo problema e como a equipe acessa a caixa de inspeção: retorno em várias unidades aponta para trecho compartilhado e muda o equipamento necessário. Em casa, diga se só um ponto está afetado ou se ralo, vaso e pia retornam juntos.',
+      'Não despeje soda cáustica nem force a obstrução com arame ou mangueira. A ADP atende 24 horas no Cajuru, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Cajuru 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Cajuru e em toda Curitiba e Região Metropolitana. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Cajuru estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum.'],
+    ],
+  },
+  'campo-comprido': {
+    titulo: 'Desentupidora no Campo Comprido: condomínios e casas',
+    paragrafos: [
+      'O Campo Comprido, na zona oeste de Curitiba, próximo ao CIC, reúne condomínios, casas e comércio. Por ficar perto da sede da ADP, na Rua Luiz Maltaca, 36, no CIC, é uma das regiões atendidas a partir da base da empresa — sem que isso signifique promessa de tempo: a central confirma a disponibilidade no primeiro contato.',
+      'Os chamados frequentes no Campo Comprido envolvem esgoto retornando em área comum de condomínio, caixa de gordura compartilhada e ralo de área de serviço transbordando com a máquina de lavar. Informe se o problema é só da sua unidade ou também de vizinhos e como a equipe acessa a caixa de inspeção ou de gordura.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção. A ADP atende 24 horas no Campo Comprido, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Campo Comprido 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Campo Comprido e nos demais bairros de Curitiba. Ligue (41) 3345-1194.'],
+      ['A caixa de gordura do condomínio no Campo Comprido está cheia. O que informo?', 'Informe o endereço, se há retorno em alguma unidade e como a equipe acessa a caixa de gordura, com liberação da administração se necessário.'],
+    ],
+  },
 };
 const bairroGuiaHtml = (slug, bairroName, img) => {
   const g = BAIRRO_GUIA[slug];
   if (!g) return '';
-  return `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${g.titulo}</h2>${g.paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${img}" alt="Foto de desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">desentupidora urgente</a> e <a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</a>.</p>${g.faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>`;
+  return `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${g.titulo}</h2>${g.paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${img}" alt="Foto de desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">desentupidora urgente</a> e <a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</a>, <a class="underline text-red-700" href="/desentupidora-de-esgoto-em-curitiba">desentupidora de esgoto</a>, <a class="underline text-red-700" href="/desentupidora-de-vaso-sanitario-em-curitiba">desentupidora de vaso sanitário</a> e <a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">desentupidora de ralo</a>.</p>${g.faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>`;
 };
 
 // ==================== GENERATE ALL BAIRROS (/bairro/:slug) ====================
@@ -831,7 +867,7 @@ CIDADES_RMC.forEach(cidadeName => {
 
 
 // ==================== GENERATE HUBS DESENTUPIDORA ====================
-console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim)...');
+console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo)...');
 const HUBS_DESENTUPIDORA = [
   {
     slug: 'desentupidora-24-horas-em-curitiba',
@@ -926,7 +962,104 @@ const HUBS_DESENTUPIDORA = [
       ['Vocês atendem fora de Curitiba?', 'Sim, na Região Metropolitana de Curitiba, incluindo São José dos Pinhais, Araucária, Colombo, Pinhais, Campo Largo e Fazenda Rio Grande, entre outras cidades.'],
     ],
   },
+  {
+    slug: 'desentupidora-de-esgoto-em-curitiba',
+    title: 'Desentupidora de Esgoto em Curitiba | ADP Desentupidora 24h',
+    description: 'Desentupidora de esgoto em Curitiba e RMC: retorno no ralo, caixa de inspeção e rede coletora, 24 horas. Ligue (41) 3345-1194 ou WhatsApp (41) 98517-1966.',
+    h1: 'Desentupidora de esgoto em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · esgoto voltando',
+    intro: [
+      'Esgoto voltando pelo ralo, borbulhando no vaso ou extravasando pela caixa de inspeção é o chamado mais urgente de desentupidora em Curitiba. A ADP Desentupidora atende 24 horas, todos os dias, em Curitiba e na Região Metropolitana, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'O primeiro diagnóstico é simples e você pode ajudar: o retorno acontece em um único ponto ou em vários ao mesmo tempo? Um ponto só costuma indicar o ramal daquele ambiente; ralo, vaso e pia afetados juntos apontam para a rede interna, a coluna predial ou o trecho compartilhado do condomínio — e isso muda o equipamento, de máquina rotativa a hidrojateamento e vídeo inspeção.',
+    ],
+    image: '/images/adp-local-rede-cic.webp',
+    imageAlt: 'Equipe ADP Desentupidora de esgoto em Curitiba com hidrojateamento em caixa de inspeção da rede',
+    sinaisTitulo: 'Sinais de esgoto entupido que pedem desentupidora',
+    sinais: [
+      ['Retorno mesmo sem usar água', 'Água subindo pelo ralo ou pela caixa de inspeção sem ninguém usar a casa indica obstrução na rede ou caixa cheia.'],
+      ['Borbulha no vaso e no ralo', 'Ao dar descarga, o ralo do banheiro borbulha: sinal clássico de obstrução além do vaso, no ramal ou na coluna.'],
+      ['Mau cheiro persistente', 'Cheiro forte de esgoto que não sai com limpeza comum costuma acompanhar retorno e acúmulo na rede.'],
+      ['Vários imóveis afetados', 'Em condomínio, retorno em mais de uma unidade ou na área comum pede avaliação do trecho compartilhado com a administração.'],
+    ],
+    passosTitulo: 'O que fazer quando o esgoto está voltando',
+    passos: [
+      'Pare de usar os pontos afetados e não despeje produto químico forte na rede: pode danificar a tubulação e oferece risco a quem aplica.',
+      'Não abra tampas pesadas de inspeção nem force a obstrução com arame ou mangueira, o que pode empurrar o bloqueio para um trecho pior.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, onde o esgoto volta e se acontece em mais de um ponto.',
+      'A equipe avalia no local e informa o orçamento antes da execução, sem preço fixo inventado: o valor depende do trecho, do acesso e do equipamento.',
+    ],
+    faq: [
+      ['Esgoto voltando na rua é com a desentupidora ou com a concessionária?', 'Extravasamento na via pública, fora do imóvel, deve ser comunicado à concessionária de saneamento. Dentro do imóvel ou do condomínio, a avaliação é da desentupidora.'],
+      ['Desentupidora de esgoto atende condomínio em Curitiba?', 'Sim. Informe se outras unidades foram afetadas e como a equipe acessa a caixa de inspeção, para avaliar o trecho compartilhado.'],
+      ['Quanto custa desentupir esgoto em Curitiba?', 'Não publicamos preço fixo: depende do trecho obstruído, do acesso e do equipamento (máquina rotativa, hidrojateamento ou vídeo inspeção). O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-de-vaso-sanitario-em-curitiba',
+    title: 'Desentupidora de Vaso Sanitário em Curitiba | ADP 24h',
+    description: 'Desentupidora de vaso sanitário em Curitiba: vaso entupido ou transbordando, desobstrução sem quebrar a louça, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de vaso sanitário em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · vaso entupido',
+    intro: [
+      'Vaso sanitário entupido, com a água subindo a cada descarga, é emergência doméstica clássica em Curitiba — e a ADP Desentupidora atende 24 horas, todos os dias, em todos os bairros da capital e na Região Metropolitana, com desobstrução sem quebrar a louça.',
+      'Nem todo vaso entupido é só o vaso: se o ralo do banheiro borbulha junto ou a pia também demora a descer, a obstrução pode estar no ramal ou na coluna predial. Conte isso no primeiro contato pelo (41) 3345-1194 ou pelo WhatsApp (41) 98517-1966, junto com o bairro, para a equipe levar o equipamento certo.',
+    ],
+    image: '/images/adp-local-vaso.webp',
+    imageAlt: 'Técnico ADP Desentupidora de vaso sanitário em Curitiba desobstruindo vaso com máquina rotativa',
+    sinaisTitulo: 'Quando o vaso sanitário pede desentupidora',
+    sinais: [
+      ['Água subindo na descarga', 'O nível sobe e demora a baixar, ou ameaça transbordar: interrompa o uso até a desobstrução.'],
+      ['Borbulha no ralo ao lado', 'Descarga que faz o ralo borbulhar indica obstrução além do vaso, no ramal ou na coluna.'],
+      ['Objeto caído no vaso', 'Brinquedo, escova ou outro objeto pode travar na saída do vaso; não force com arame, que pode riscar e trincar a louça.'],
+      ['Entupimento que sempre volta', 'Vaso que entope toda semana pede investigação da causa, e não só desobstrução repetida.'],
+    ],
+    passosTitulo: 'O que fazer com o vaso entupido antes da equipe chegar',
+    passos: [
+      'Não dê novas descargas e, se houver registro do banheiro, feche a água para evitar transbordamento.',
+      'Não despeje soda cáustica nem produto químico forte no vaso: risco de queimadura e de dano à tubulação.',
+      'Se caiu algum objeto, informe o que foi: isso orienta a técnica de retirada sem quebrar a louça.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 com o bairro e se outros pontos do banheiro também estão afetados.',
+    ],
+    faq: [
+      ['Desentupir vaso sanitário precisa quebrar a louça?', 'Na desobstrução comum, não: a equipe trabalha com equipamento próprio para desobstruir sem quebrar o vaso.'],
+      ['A ADP atende vaso entupido de madrugada em Curitiba?', 'Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana.'],
+      ['Quanto custa desentupir um vaso sanitário?', 'Não há preço fixo publicado: o orçamento é avaliado no local, antes da execução, conforme a causa e o acesso.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-de-ralo-em-curitiba',
+    title: 'Desentupidora de Ralo em Curitiba | ADP Desentupidora 24h',
+    description: 'Desentupidora de ralo em Curitiba: ralo de banheiro, área de serviço e quintal entupido ou retornando, 24 horas. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de ralo em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · ralo entupido',
+    intro: [
+      'Ralo entupido no banheiro, na área de serviço ou no quintal transforma banho e lavanderia em alagamento. A ADP Desentupidora atende ralos em Curitiba e na Região Metropolitana 24 horas, todos os dias, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'A pergunta que separa os casos é: só esse ralo está lento, ou a água também volta em outros pontos? Ralo único lento costuma ser cabelo, sabão e sujeira no próprio ramal; retorno em ralo, vaso e pia ao mesmo tempo aponta para a rede de esgoto. Informe o bairro e esse detalhe pelo (41) 3345-1194 ou pelo WhatsApp (41) 98517-1966.',
+    ],
+    image: '/images/adp-local-ralo-sabara.webp',
+    imageAlt: 'Máquina rotativa da ADP Desentupidora de ralo em Curitiba desentupindo ralo de quintal',
+    sinaisTitulo: 'Sinais de ralo entupido ou retornando',
+    sinais: [
+      ['Água empoçada no box', 'Banho com água subindo no box indica ralo do banheiro obstruído por cabelo e resíduos de sabão.'],
+      ['Máquina de lavar transbordando', 'Água da lavanderia voltando pelo ralo da área de serviço durante a centrifugação.'],
+      ['Ralo do quintal retornando', 'Retorno no quintal mesmo sem usar a casa, principalmente em chuva forte, pede avaliação da rede e da caixa de passagem.'],
+      ['Mau cheiro no ralo', 'Cheiro de esgoto vindo do ralo, somado a escoamento lento, acompanha acúmulo na tubulação.'],
+    ],
+    passosTitulo: 'Como chamar desentupidora de ralo em Curitiba',
+    passos: [
+      'Evite produto químico forte no ralo: pode danificar a tubulação e oferece risco a quem aplica.',
+      'Não force arame ou mangueira ralo adentro, o que pode empurrar a obstrução para um trecho pior.',
+      'Informe o bairro, qual ralo está afetado (banheiro, área de serviço ou quintal) e se há retorno em outros pontos.',
+      'A equipe avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['Ralo do banheiro entupido toda semana: o que pode ser?', 'Acúmulo recorrente de cabelo e sabão no ramal ou trecho de tubulação com pouca queda. A equipe avalia a causa no local, em vez de só desobstruir.'],
+      ['A ADP desentope ralo de quintal em Curitiba?', 'Sim, ralos de quintal, área de serviço e banheiro, em Curitiba e na Região Metropolitana, 24 horas.'],
+      ['Quanto custa desentupir um ralo?', 'Não publicamos preço fixo: depende do ralo, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
 ];
+
 HUBS_DESENTUPIDORA.forEach(hub => {
   const hubPath = `/${hub.slug}`;
   const bodyHtml = `
@@ -962,6 +1095,8 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/bairro/boqueirao">Desentupidora no Boqueirão</a></li>
           <li><a class="underline text-red-700" href="/bairro/sitio-cercado">Desentupidora no Sítio Cercado</a></li>
           <li><a class="underline text-red-700" href="/bairro/pinheirinho">Desentupidora no Pinheirinho</a></li>
+          <li><a class="underline text-red-700" href="/bairro/cajuru">Desentupidora no Cajuru</a></li>
+          <li><a class="underline text-red-700" href="/bairro/campo-comprido">Desentupidora no Campo Comprido</a></li>
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
@@ -986,7 +1121,7 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -1001,12 +1136,13 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>2026-12-11</lastmod></url>\n`;
+  const hlm = ['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11';
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10';
+  const lm = ['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10');
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
