@@ -250,16 +250,16 @@ const HubDesentupidora: React.FC = () => {
     },
   ];
   return (
-    <main className="bg-white">
+    <main>
       <EnhancedSEO title={hub.title} description={hub.description} path={path} type="business" structuredData={structuredData} />
       <section className="adp-section">
         <div className="site-container">
           <p className="adp-eyebrow">{hub.eyebrow}</p>
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-slate-900 uppercase leading-tight mb-6">{hub.h1}</h1>
+          <h1 className="font-display font-extrabold text-4xl sm:text-5xl uppercase leading-tight mb-6">{hub.h1}</h1>
           {hub.intro.map(p => <p key={p.slice(0, 40)} className="text-slate-700 leading-relaxed mb-4 max-w-4xl">{p}</p>)}
           <div className="flex flex-wrap gap-3 my-6">
-            <a href={`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(`Olá! Preciso de ${hub.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs uppercase px-6 py-3.5 rounded-xl shadow">WhatsApp (41) 98517-1966</a>
-            <a href={`tel:${COMPANY_PHONE.replace(/\D/g, '')}`} className="bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs uppercase px-6 py-3.5 rounded-xl shadow inline-flex items-center gap-2"><Phone size={15} /> Ligar {COMPANY_PHONE}</a>
+            <a href={`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(`Olá! Preciso de ${hub.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="adp-button">Pedir atendimento pelo WhatsApp (41) 98517-1966</a>
+            <a href={`tel:${COMPANY_PHONE.replace(/\D/g, '')}`} className="adp-button inline-flex items-center gap-2" style={{ background: 'var(--adp-ink, #111)' }}><Phone size={15} /> Ligar {COMPANY_PHONE}</a>
           </div>
           <figure>
             <img src={hub.image} alt={hub.imageAlt} width={1200} height={800} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '1rem' }} />
