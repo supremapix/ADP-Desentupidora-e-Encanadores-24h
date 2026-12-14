@@ -80,6 +80,8 @@ export const HubSection = () => (
         ['/desentupidora-de-ralo-em-curitiba', 'Desentupidora de ralo em Curitiba', 'Ralo do banheiro, da área de serviço ou do quintal entupido ou retornando.'],
         ['/desentupidora-de-caixa-de-gordura-em-curitiba', 'Desentupidora de caixa de gordura em Curitiba', 'Caixa de gordura cheia, mau cheiro e retorno na pia, em casa, restaurante ou condomínio.'],
         ['/quanto-custa-desentupidora-em-curitiba', 'Quanto custa desentupidora em Curitiba?', 'O que forma o orçamento, sem preço fixo inventado: avaliação no local antes da execução.'],
+        ['/desentupidora-de-coluna-predial-em-curitiba', 'Desentupidora de coluna predial em Curitiba', 'Retorno em vários apartamentos, ralo e vaso voltando juntos no prédio.'],
+        ['/desentupidora-para-condominio-em-curitiba', 'Desentupidora para condomínio em Curitiba', 'Coluna predial, caixa de gordura compartilhada e esgoto da área comum.'],
         ['/servicos/hidrojateamento', 'Hidrojateamento em Curitiba', 'Obstrução pesada em rede, galeria ou coluna predial, com jato de alta pressão.'],
         ['/bairro/cidade-industrial-de-curitiba', 'Desentupidora no CIC', 'Atendimento a partir da sede da ADP, na Rua Luiz Maltaca, 36, no CIC.'],
         ['/mapa-do-site', 'Todos os bairros e cidades atendidos', 'Veja todas as localidades de Curitiba e da Região Metropolitana atendidas.'],

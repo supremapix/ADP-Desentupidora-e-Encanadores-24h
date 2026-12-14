@@ -364,6 +364,8 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">Desentupidora de ralo em Curitiba</a> — ralo do banheiro, da área de serviço ou do quintal.</li>
           <li><a class="underline text-red-700" href="/desentupidora-de-caixa-de-gordura-em-curitiba">Desentupidora de caixa de gordura em Curitiba</a> — casa, restaurante ou condomínio.</li>
           <li><a class="underline text-red-700" href="/quanto-custa-desentupidora-em-curitiba">Quanto custa desentupidora em Curitiba?</a> — o que forma o orçamento, sem preço fixo inventado.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-de-coluna-predial-em-curitiba">Desentupidora de coluna predial em Curitiba</a> — retorno em vários apartamentos do prédio.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-para-condominio-em-curitiba">Desentupidora para condomínio em Curitiba</a> — área comum, coluna e caixa de gordura compartilhada.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
@@ -735,7 +737,46 @@ const BAIRRO_GUIA = {
       ['O esgoto da loja no Centro está voltando. O que informo?', 'Informe o endereço, se outras lojas ou unidades foram afetadas e como a equipe acessa a caixa de inspeção do prédio ou da galeria.'],
     ],
   },
+  'santa-felicidade': {
+    titulo: 'Desentupidora no Santa Felicidade: restaurantes, casas e condomínios',
+    paragrafos: [
+      'O Santa Felicidade é conhecido pelos restaurantes e pelo comércio gastronômico de Curitiba, além de muitas casas e condomínios. Os chamados frequentes aqui são caixa de gordura de cozinha comercial cheia, pia lenta em restaurante e esgoto retornando em área comum de condomínio.',
+      'Em restaurante no Santa Felicidade, informe o horário de funcionamento, o momento de menor movimento e onde fica a caixa de gordura, para a equipe planejar o acesso sem atrapalhar a operação. Em casa ou condomínio, diga se o retorno aparece em um ponto só ou também no ralo do quintal e na área comum.',
+      'Não jogue água fervendo nem produto químico forte na pia para dissolver gordura: ela pode solidificar mais adiante. A ADP atende 24 horas no Santa Felicidade, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Santa Felicidade 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Santa Felicidade e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A caixa de gordura do restaurante no Santa Felicidade está cheia. O que informo?', 'Informe o endereço, o horário de funcionamento e onde fica a caixa de gordura, além de se há retorno na pia ou no ralo.'],
+    ],
+  },
+  'cidade-industrial-de-curitiba': {
+    titulo: 'Desentupidora no CIC: sede da ADP, indústrias e condomínios',
+    paragrafos: [
+      'O CIC (Cidade Industrial de Curitiba) é onde fica a sede da ADP Desentupidora, na Rua Luiz Maltaca, 36 — e também reúne indústrias, galpões, condomínios e muitos bairros residenciais. Os chamados frequentes aqui são rede de esgoto retornando em galpão, caixa de gordura de refeitório e coluna predial de condomínio.',
+      'Em galpão ou indústria no CIC, informe o endereço completo, o ponto de acesso para a equipe e o equipamento e se há caixa de inspeção acessível, sem abrir tampas pesadas por conta própria. Em condomínio, diga quantas unidades foram afetadas e se há retorno na área comum.',
+      'Se a água volta em dois ou mais pontos, como ralo e vaso, conte isso no primeiro contato em vez de pedir só a desobstrução de uma peça. A ADP atende 24 horas no CIC, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no CIC 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no CIC e em toda Curitiba e Região Metropolitana. A sede fica na Rua Luiz Maltaca, 36, no CIC. Ligue (41) 3345-1194.'],
+      ['O esgoto do galpão no CIC está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e se o retorno acontece em mais de um ponto.'],
+    ],
+  },
 };
+const CIDADE_GUIA = {
+  'sao-jose-dos-pinhais': {
+    titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
+    paragrafos: [
+      'São José dos Pinhais, na Região Metropolitana de Curitiba, reúne bairros residenciais, condomínios, comércio e um grande polo industrial e logístico. Os chamados frequentes aqui são esgoto retornando em casa e condomínio, caixa de gordura de comércio e restaurante e ralo de quintal transbordando em dias de chuva forte.',
+      'Informe o bairro de São José dos Pinhais, se o retorno aparece em um ponto só ou em vários e, em condomínio ou empresa, como a equipe acessa a caixa de inspeção ou de gordura. Isso orienta o equipamento levado ao local — máquina rotativa, hidrojateamento ou vídeo inspeção.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas em São José dos Pinhais, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora em São José dos Pinhais 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em São José dos Pinhais e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O esgoto da empresa em São José dos Pinhais está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe e se há caixa de inspeção acessível, além de em quais pontos o retorno aparece.'],
+    ],
+  },
+};
+
 const bairroGuiaHtml = (slug, bairroName, img) => {
   const g = BAIRRO_GUIA[slug];
   if (!g) return '';
@@ -894,17 +935,18 @@ CIDADES_RMC.forEach(cidadeName => {
         </div>
       </section>
 
+      ${CIDADE_GUIA[slug] ? `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${CIDADE_GUIA[slug].titulo}</h2>${CIDADE_GUIA[slug].paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Foto de desentupidora ADP atendendo em ${cidadeName}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</a> e <a class="underline text-red-700" href="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</a>.</p>${CIDADE_GUIA[slug].faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>` : ''}
       ${getContactFormHtml(cidadeName)}
     </main>
     ${getFooterHtml()}
   `;
 
-  saveFile(`cidade/${slug}`, buildPage(path, { title, description: desc, structuredData: [structuredLocal] }, bodyHtml));
+  saveFile(`cidade/${slug}`, buildPage(path, { title, description: desc, structuredData: CIDADE_GUIA[slug] ? [structuredLocal, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: CIDADE_GUIA[slug].faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [structuredLocal] }, bodyHtml));
 });
 
 
 // ==================== GENERATE HUBS DESENTUPIDORA ====================
-console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo, caixa de gordura, preço/orçamento)...');
+console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo, caixa de gordura, preço/orçamento, coluna predial, condomínio)...');
 const HUBS_DESENTUPIDORA = [
   {
     slug: 'desentupidora-24-horas-em-curitiba',
@@ -1159,6 +1201,70 @@ const HUBS_DESENTUPIDORA = [
       ['O orçamento é informado antes do serviço?', 'Sim. A equipe avalia a situação no local e informa o orçamento antes da execução, para aprovação do cliente.'],
     ],
   },
+  {
+    slug: 'desentupidora-de-coluna-predial-em-curitiba',
+    title: 'Desentupidora de Coluna Predial em Curitiba | ADP 24h',
+    description: 'Desentupidora de coluna predial em Curitiba: retorno em vários apartamentos, ralo e vaso voltando juntos, prédio e condomínio 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de coluna predial em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · coluna predial entupida',
+    intro: [
+      'Quando o ralo do banheiro volta ao mesmo tempo em vários apartamentos, ou o vaso do térreo transborda quando os andares de cima usam água, o problema costuma estar na coluna predial — a tubulação vertical compartilhada do prédio. A ADP Desentupidora atende 24 horas, todos os dias, em Curitiba e na Região Metropolitana, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Coluna predial não se resolve desentupindo um apartamento só: é preciso identificar em que trecho está a obstrução, com acesso pela caixa de inspeção, pela área comum ou por unidade liberada pela administração. Informe quantas unidades foram afetadas e em quais andares o retorno aparece — isso orienta o equipamento, máquina rotativa, hidrojateamento ou vídeo inspeção.',
+    ],
+    image: '/images/adp-local-equipe-sabara.webp',
+    imageAlt: 'Equipe ADP Desentupidora de coluna predial em Curitiba inspecionando caixa de inspeção de prédio com vídeo inspeção e máquina rotativa',
+    sinaisTitulo: 'Sinais de coluna predial entupida',
+    sinais: [
+      ['Retorno em vários apartamentos', 'Ralo ou vaso voltando em mais de uma unidade, principalmente nos andares baixos, indica trecho compartilhado.'],
+      ['Borbulha no vaso e no ralo', 'Ar e água subindo pelo vaso ou pelo ralo quando outro ponto é usado acompanha obstrução na coluna.'],
+      ['Mau cheiro na área comum', 'Cheiro de esgoto em garagem, hall ou caixa de inspeção pode indicar retorno ou vazamento no trecho predial.'],
+      ['Problema que sempre volta', 'Desentupimento que resolve por poucos dias e retorna pede avaliação da coluna, não só do ramal do apartamento.'],
+    ],
+    passosTitulo: 'O que fazer com a coluna predial entupida',
+    passos: [
+      'Avise a administração ou o síndico e registre quais unidades e andares perceberam retorno, para a equipe entender o trecho afetado.',
+      'Evite usar os pontos que retornam e não despeje produto químico forte na rede do prédio: ele pode danificar a tubulação e não resolve a coluna.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o número de unidades afetadas e como a equipe acessa a caixa de inspeção.',
+      'A equipe avalia a coluna no local e informa o orçamento antes da execução, sem preço fixo inventado: depende do trecho, do acesso e do equipamento.',
+    ],
+    faq: [
+      ['Desentupidora de coluna predial atende condomínio em Curitiba?', 'Sim. Informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção, com liberação da administração quando necessário.'],
+      ['Retorno só no térreo é coluna predial?', 'Pode ser: os andares baixos costumam sentir primeiro a obstrução da coluna. A avaliação no local confirma se é ramal da unidade ou trecho compartilhado.'],
+      ['Quanto custa desentupir coluna predial em Curitiba?', 'Não publicamos preço fixo: depende do trecho obstruído, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-para-condominio-em-curitiba',
+    title: 'Desentupidora para Condomínio em Curitiba | ADP 24h',
+    description: 'Desentupidora para condomínio em Curitiba: coluna predial, caixa de gordura compartilhada e esgoto da área comum, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora para condomínio em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · condomínio e área comum',
+    intro: [
+      'Em condomínio, entupimento raramente é problema de uma unidade só: coluna predial, caixa de gordura compartilhada, rede da área comum e caixa de inspeção atendem todo o prédio. A ADP Desentupidora atende condomínios residenciais e comerciais em Curitiba e na Região Metropolitana, 24 horas, todos os dias, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Para o atendimento render, síndico ou administração informam no primeiro contato onde o retorno aparece, quantas unidades foram afetadas e como a equipe acessa caixa de inspeção e caixa de gordura. Com isso, a central orienta o equipamento — máquina rotativa, hidrojateamento ou vídeo inspeção — e a equipe avalia no local antes de informar o orçamento.',
+    ],
+    image: '/images/adp-local-atendimento-regional.webp',
+    imageAlt: 'Equipe ADP Desentupidora para condomínio em Curitiba avaliando caixa de inspeção da área comum com equipamento de desentupimento',
+    sinaisTitulo: 'Chamados frequentes de desentupidora em condomínio',
+    sinais: [
+      ['Coluna predial com retorno', 'Vários apartamentos com ralo ou vaso voltando, principalmente nos andares baixos.'],
+      ['Caixa de gordura compartilhada cheia', 'Pia lenta e mau cheiro em várias unidades ou na área comum indicam caixa de gordura do condomínio.'],
+      ['Esgoto retornando na garagem', 'Água suja em ralo de garagem ou área comum pede avaliação da rede e da caixa de inspeção.'],
+      ['Ralo da área comum transbordando', 'Retorno em salão, academia ou área de serviço compartilhada pode indicar obstrução depois do ramal.'],
+    ],
+    passosTitulo: 'Como chamar desentupidora para o condomínio',
+    passos: [
+      'Registre quais unidades foram afetadas e se há retorno na área comum, para diferenciar ramal de unidade e rede compartilhada.',
+      'Libere o acesso à caixa de inspeção e à caixa de gordura e, se possível, acompanhe a equipe na área comum durante a avaliação.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o tipo de condomínio e o ponto do retorno.',
+      'A equipe avalia no local e informa o orçamento antes da execução, sem preço fixo inventado, para aprovação da administração.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora para condomínio 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['Quem chama a desentupidora: morador ou síndico?', 'Quando o retorno atinge várias unidades ou a área comum, o ideal é a administração chamar, liberando o acesso às caixas. Se é só na sua unidade, informe isso no contato.'],
+      ['Quanto custa desentupidora para condomínio em Curitiba?', 'Não publicamos preço fixo: depende do ponto entupido, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
 ];
 
 HUBS_DESENTUPIDORA.forEach(hub => {
@@ -1201,6 +1307,9 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/bairro/agua-verde">Desentupidora no Água Verde</a></li>
           <li><a class="underline text-red-700" href="/bairro/batel">Desentupidora no Batel</a></li>
           <li><a class="underline text-red-700" href="/bairro/centro">Desentupidora no Centro</a></li>
+          <li><a class="underline text-red-700" href="/bairro/santa-felicidade">Desentupidora no Santa Felicidade</a></li>
+          <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a></li>
+          <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
@@ -1225,7 +1334,7 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -1240,19 +1349,19 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = ['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11');
+  const hlm = ['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11'));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = ['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'));
+  const lm = ['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10')));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
 CIDADES_RMC.forEach(c => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10'}</lastmod></url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;

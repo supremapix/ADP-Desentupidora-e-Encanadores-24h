@@ -270,6 +270,70 @@ export const HUBS: Hub[] = [
       ['O orçamento é informado antes do serviço?', 'Sim. A equipe avalia a situação no local e informa o orçamento antes da execução, para aprovação do cliente.'],
     ],
   },
+  {
+    slug: 'desentupidora-de-coluna-predial-em-curitiba',
+    title: 'Desentupidora de Coluna Predial em Curitiba | ADP 24h',
+    description: 'Desentupidora de coluna predial em Curitiba: retorno em vários apartamentos, ralo e vaso voltando juntos, prédio e condomínio 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de coluna predial em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · coluna predial entupida',
+    intro: [
+      'Quando o ralo do banheiro volta ao mesmo tempo em vários apartamentos, ou o vaso do térreo transborda quando os andares de cima usam água, o problema costuma estar na coluna predial — a tubulação vertical compartilhada do prédio. A ADP Desentupidora atende 24 horas, todos os dias, em Curitiba e na Região Metropolitana, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Coluna predial não se resolve desentupindo um apartamento só: é preciso identificar em que trecho está a obstrução, com acesso pela caixa de inspeção, pela área comum ou por unidade liberada pela administração. Informe quantas unidades foram afetadas e em quais andares o retorno aparece — isso orienta o equipamento, máquina rotativa, hidrojateamento ou vídeo inspeção.',
+    ],
+    image: '/images/adp-local-equipe-sabara.webp',
+    imageAlt: 'Equipe ADP Desentupidora de coluna predial em Curitiba inspecionando caixa de inspeção de prédio com vídeo inspeção e máquina rotativa',
+    sinaisTitulo: 'Sinais de coluna predial entupida',
+    sinais: [
+      ['Retorno em vários apartamentos', 'Ralo ou vaso voltando em mais de uma unidade, principalmente nos andares baixos, indica trecho compartilhado.'],
+      ['Borbulha no vaso e no ralo', 'Ar e água subindo pelo vaso ou pelo ralo quando outro ponto é usado acompanha obstrução na coluna.'],
+      ['Mau cheiro na área comum', 'Cheiro de esgoto em garagem, hall ou caixa de inspeção pode indicar retorno ou vazamento no trecho predial.'],
+      ['Problema que sempre volta', 'Desentupimento que resolve por poucos dias e retorna pede avaliação da coluna, não só do ramal do apartamento.'],
+    ],
+    passosTitulo: 'O que fazer com a coluna predial entupida',
+    passos: [
+      'Avise a administração ou o síndico e registre quais unidades e andares perceberam retorno, para a equipe entender o trecho afetado.',
+      'Evite usar os pontos que retornam e não despeje produto químico forte na rede do prédio: ele pode danificar a tubulação e não resolve a coluna.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o número de unidades afetadas e como a equipe acessa a caixa de inspeção.',
+      'A equipe avalia a coluna no local e informa o orçamento antes da execução, sem preço fixo inventado: depende do trecho, do acesso e do equipamento.',
+    ],
+    faq: [
+      ['Desentupidora de coluna predial atende condomínio em Curitiba?', 'Sim. Informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção, com liberação da administração quando necessário.'],
+      ['Retorno só no térreo é coluna predial?', 'Pode ser: os andares baixos costumam sentir primeiro a obstrução da coluna. A avaliação no local confirma se é ramal da unidade ou trecho compartilhado.'],
+      ['Quanto custa desentupir coluna predial em Curitiba?', 'Não publicamos preço fixo: depende do trecho obstruído, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-para-condominio-em-curitiba',
+    title: 'Desentupidora para Condomínio em Curitiba | ADP 24h',
+    description: 'Desentupidora para condomínio em Curitiba: coluna predial, caixa de gordura compartilhada e esgoto da área comum, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora para condomínio em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · condomínio e área comum',
+    intro: [
+      'Em condomínio, entupimento raramente é problema de uma unidade só: coluna predial, caixa de gordura compartilhada, rede da área comum e caixa de inspeção atendem todo o prédio. A ADP Desentupidora atende condomínios residenciais e comerciais em Curitiba e na Região Metropolitana, 24 horas, todos os dias, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Para o atendimento render, síndico ou administração informam no primeiro contato onde o retorno aparece, quantas unidades foram afetadas e como a equipe acessa caixa de inspeção e caixa de gordura. Com isso, a central orienta o equipamento — máquina rotativa, hidrojateamento ou vídeo inspeção — e a equipe avalia no local antes de informar o orçamento.',
+    ],
+    image: '/images/adp-local-atendimento-regional.webp',
+    imageAlt: 'Equipe ADP Desentupidora para condomínio em Curitiba avaliando caixa de inspeção da área comum com equipamento de desentupimento',
+    sinaisTitulo: 'Chamados frequentes de desentupidora em condomínio',
+    sinais: [
+      ['Coluna predial com retorno', 'Vários apartamentos com ralo ou vaso voltando, principalmente nos andares baixos.'],
+      ['Caixa de gordura compartilhada cheia', 'Pia lenta e mau cheiro em várias unidades ou na área comum indicam caixa de gordura do condomínio.'],
+      ['Esgoto retornando na garagem', 'Água suja em ralo de garagem ou área comum pede avaliação da rede e da caixa de inspeção.'],
+      ['Ralo da área comum transbordando', 'Retorno em salão, academia ou área de serviço compartilhada pode indicar obstrução depois do ramal.'],
+    ],
+    passosTitulo: 'Como chamar desentupidora para o condomínio',
+    passos: [
+      'Registre quais unidades foram afetadas e se há retorno na área comum, para diferenciar ramal de unidade e rede compartilhada.',
+      'Libere o acesso à caixa de inspeção e à caixa de gordura e, se possível, acompanhe a equipe na área comum durante a avaliação.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o tipo de condomínio e o ponto do retorno.',
+      'A equipe avalia no local e informa o orçamento antes da execução, sem preço fixo inventado, para aprovação da administração.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora para condomínio 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['Quem chama a desentupidora: morador ou síndico?', 'Quando o retorno atinge várias unidades ou a área comum, o ideal é a administração chamar, liberando o acesso às caixas. Se é só na sua unidade, informe isso no contato.'],
+      ['Quanto custa desentupidora para condomínio em Curitiba?', 'Não publicamos preço fixo: depende do ponto entupido, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
 ];
 
 const SERVICOS: [string, string, string][] = [

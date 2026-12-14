@@ -115,6 +115,45 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
       ['O esgoto da loja no Centro está voltando. O que informo?', 'Informe o endereço, se outras lojas ou unidades foram afetadas e como a equipe acessa a caixa de inspeção do prédio ou da galeria.'],
     ],
   },
+  'santa-felicidade': {
+    titulo: 'Desentupidora no Santa Felicidade: restaurantes, casas e condomínios',
+    paragrafos: [
+      'O Santa Felicidade é conhecido pelos restaurantes e pelo comércio gastronômico de Curitiba, além de muitas casas e condomínios. Os chamados frequentes aqui são caixa de gordura de cozinha comercial cheia, pia lenta em restaurante e esgoto retornando em área comum de condomínio.',
+      'Em restaurante no Santa Felicidade, informe o horário de funcionamento, o momento de menor movimento e onde fica a caixa de gordura, para a equipe planejar o acesso sem atrapalhar a operação. Em casa ou condomínio, diga se o retorno aparece em um ponto só ou também no ralo do quintal e na área comum.',
+      'Não jogue água fervendo nem produto químico forte na pia para dissolver gordura: ela pode solidificar mais adiante. A ADP atende 24 horas no Santa Felicidade, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Santa Felicidade 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Santa Felicidade e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A caixa de gordura do restaurante no Santa Felicidade está cheia. O que informo?', 'Informe o endereço, o horário de funcionamento e onde fica a caixa de gordura, além de se há retorno na pia ou no ralo.'],
+    ],
+  },
+  'cidade-industrial-de-curitiba': {
+    titulo: 'Desentupidora no CIC: sede da ADP, indústrias e condomínios',
+    paragrafos: [
+      'O CIC (Cidade Industrial de Curitiba) é onde fica a sede da ADP Desentupidora, na Rua Luiz Maltaca, 36 — e também reúne indústrias, galpões, condomínios e muitos bairros residenciais. Os chamados frequentes aqui são rede de esgoto retornando em galpão, caixa de gordura de refeitório e coluna predial de condomínio.',
+      'Em galpão ou indústria no CIC, informe o endereço completo, o ponto de acesso para a equipe e o equipamento e se há caixa de inspeção acessível, sem abrir tampas pesadas por conta própria. Em condomínio, diga quantas unidades foram afetadas e se há retorno na área comum.',
+      'Se a água volta em dois ou mais pontos, como ralo e vaso, conte isso no primeiro contato em vez de pedir só a desobstrução de uma peça. A ADP atende 24 horas no CIC, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no CIC 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no CIC e em toda Curitiba e Região Metropolitana. A sede fica na Rua Luiz Maltaca, 36, no CIC. Ligue (41) 3345-1194.'],
+      ['O esgoto do galpão no CIC está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e se o retorno acontece em mais de um ponto.'],
+    ],
+  },
+};
+
+const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
+  'sao-jose-dos-pinhais': {
+    titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
+    paragrafos: [
+      'São José dos Pinhais, na Região Metropolitana de Curitiba, reúne bairros residenciais, condomínios, comércio e um grande polo industrial e logístico. Os chamados frequentes aqui são esgoto retornando em casa e condomínio, caixa de gordura de comércio e restaurante e ralo de quintal transbordando em dias de chuva forte.',
+      'Informe o bairro de São José dos Pinhais, se o retorno aparece em um ponto só ou em vários e, em condomínio ou empresa, como a equipe acessa a caixa de inspeção ou de gordura. Isso orienta o equipamento levado ao local — máquina rotativa, hidrojateamento ou vídeo inspeção.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas em São José dos Pinhais, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora em São José dos Pinhais 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em São José dos Pinhais e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O esgoto da empresa em São José dos Pinhais está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe e se há caixa de inspeção acessível, além de em quais pontos o retorno aparece.'],
+    ],
+  },
 };
 
 const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
@@ -240,6 +279,21 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
           </figure>
           <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-urgente-em-curitiba">desentupidora urgente</Link> e <Link className="underline text-red-700" to="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</Link>.</p>
           <div className="adp-faq">{BAIRRO_GUIA[slug].faq.map(([q, a]) => (
+            <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
+          ))}</div>
+        </section>
+      )}
+
+      {type === 'cidade' && slug && CIDADE_GUIA[slug] && (
+        <section className="site-container py-10" aria-label={CIDADE_GUIA[slug].titulo}>
+          <h2 className="font-display font-extrabold text-2xl text-slate-900 mb-3">{CIDADE_GUIA[slug].titulo}</h2>
+          {CIDADE_GUIA[slug].paragrafos.map(p => <p key={p.slice(0, 40)} className="text-slate-700 leading-relaxed mb-3">{p}</p>)}
+          <figure className="my-6">
+            <img src={localImage} alt={`Foto de desentupidora ADP atendendo em ${name}`} width={1200} height={800} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '1rem' }} />
+            <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
+          </figure>
+          <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</Link> e <Link className="underline text-red-700" to="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</Link>.</p>
+          <div className="adp-faq">{CIDADE_GUIA[slug].faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
           ))}</div>
         </section>
