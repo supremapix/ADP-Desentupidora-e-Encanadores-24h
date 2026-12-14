@@ -1175,11 +1175,11 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <a href="https://wa.me/${COMPANY_WHATSAPP}" class="bg-green-500 text-white font-black px-8 py-4 rounded-xl uppercase text-sm">WhatsApp 24h</a>
         </div>
         <figure class="mb-10"><img src="${hub.image}" alt="${hub.imageAlt}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
-        <h2 class="font-display text-3xl font-black mb-6">${hub.sinaisTitulo}</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6">${hub.sinaisTitulo}</h2>
         ${hub.sinais.map(([t2, d]) => `<h3 class="font-display text-xl font-bold mt-6 mb-2">${t2}</h3><p class="text-gray-700 leading-relaxed font-light">${d}</p>`).join('')}
-        <h2 class="font-display text-3xl font-black mt-12 mb-6">${hub.passosTitulo}</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6">${hub.passosTitulo}</h2>
         <ol class="list-decimal pl-6 space-y-3 text-gray-700 leading-relaxed font-light">${hub.passos.map(p => `<li>${p}</li>`).join('')}</ol>
-        <h2 class="font-display text-3xl font-black mt-12 mb-6">Serviços de desentupidora em Curitiba</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6">Serviços de desentupidora em Curitiba</h2>
         <ul class="space-y-3">
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto</a> — retorno no ralo, na caixa de inspeção ou em vários pontos.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — sem quebrar a louça.</li>
@@ -1188,7 +1188,7 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento</a> — obstrução pesada em rede ou coluna predial.</li>
         </ul>
-        <h2 class="font-display text-3xl font-black mt-12 mb-6">Outras pessoas pesquisaram</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6">Outras pessoas pesquisaram</h2>
         <ul class="space-y-3">
           ${HUBS_DESENTUPIDORA.filter(h => h.slug !== hub.slug).map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${h.h1}</a></li>`).join('')}
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a></li>
@@ -1204,7 +1204,7 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
-        <h2 class="font-display text-3xl font-black mt-12 mb-6">Perguntas frequentes</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6">Perguntas frequentes</h2>
         ${hub.faq.map(([q, a]) => `<p class="mb-4"><strong>${q}</strong> ${a}</p>`).join('')}
       </div></section>
       ${getContactFormHtml('Curitiba')}
