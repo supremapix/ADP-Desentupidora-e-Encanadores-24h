@@ -362,7 +362,8 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/desentupidora-de-vaso-sanitario-em-curitiba">Desentupidora de vaso sanitário em Curitiba</a> — vaso entupido ou transbordando, sem quebrar a louça.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-pia">Desentupidora de pia</a> — pia lenta, mau cheiro ou água parada por gordura.</li>
           <li><a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">Desentupidora de ralo em Curitiba</a> — ralo do banheiro, da área de serviço ou do quintal.</li>
-          <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-de-caixa-de-gordura-em-curitiba">Desentupidora de caixa de gordura em Curitiba</a> — casa, restaurante ou condomínio.</li>
+          <li><a class="underline text-red-700" href="/quanto-custa-desentupidora-em-curitiba">Quanto custa desentupidora em Curitiba?</a> — o que forma o orçamento, sem preço fixo inventado.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
@@ -698,6 +699,42 @@ const BAIRRO_GUIA = {
       ['A caixa de gordura do condomínio no Campo Comprido está cheia. O que informo?', 'Informe o endereço, se há retorno em alguma unidade e como a equipe acessa a caixa de gordura, com liberação da administração se necessário.'],
     ],
   },
+  'agua-verde': {
+    titulo: 'Desentupidora no Água Verde: prédios, casas e comércio',
+    paragrafos: [
+      'O Água Verde, próximo ao Centro de Curitiba, mistura prédios residenciais, casas e comércio movimentado. Os chamados frequentes aqui são coluna predial com retorno em mais de um apartamento, caixa de gordura de restaurantes e pia de cozinha lenta por gordura acumulada.',
+      'Em prédio no Água Verde, avise se vizinhos perceberam o mesmo retorno e como a equipe acessa a caixa de inspeção: problema em várias unidades aponta para trecho compartilhado e muda o equipamento. Em comércio de alimentação, informe o horário de funcionamento e onde fica a caixa de gordura.',
+      'Evite produto químico forte e não force a obstrução com arame ou mangueira. A ADP atende 24 horas no Água Verde, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Água Verde 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Água Verde e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A caixa de gordura do restaurante no Água Verde está cheia. O que informo?', 'Informe o endereço, o horário de funcionamento, onde fica a caixa e se há retorno na pia ou no ralo, para a equipe avaliar o acesso.'],
+    ],
+  },
+  batel: {
+    titulo: 'Desentupidora no Batel: prédios, restaurantes e comércio',
+    paragrafos: [
+      'O Batel é um dos bairros mais movimentados de Curitiba, com prédios residenciais, restaurantes, bares e comércio. Os chamados típicos são caixa de gordura de cozinha comercial, coluna predial com retorno e vaso sanitário entupido em apartamento.',
+      'Em condomínio no Batel, informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção ou de gordura, com liberação da administração quando necessário. Em restaurante, diga o horário de menor movimento e onde fica a caixa, para planejar o atendimento sem atrapalhar a operação.',
+      'Não despeje soda cáustica nem produto químico forte na rede. A ADP atende 24 horas no Batel, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Batel 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Batel e em toda Curitiba e Região Metropolitana. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Batel estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum.'],
+    ],
+  },
+  centro: {
+    titulo: 'Desentupidora no Centro: prédios antigos, comércio e galerias',
+    paragrafos: [
+      'O Centro de Curitiba concentra prédios residenciais e comerciais, galerias, restaurantes e imóveis mais antigos, onde a tubulação já sofreu décadas de uso. Os chamados frequentes são esgoto retornando em loja ou subsolo, caixa de gordura de cozinha comercial e coluna predial obstruída.',
+      'Em imóvel no Centro, informe o tipo de prédio, o andar, se há retorno em outras unidades ou lojas e como a equipe acessa a caixa de inspeção — em galeria ou condomínio comercial, a liberação da administração agiliza o atendimento. Conte também se o problema voltou depois de desentupimentos anteriores, sinal de causa na rede.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Centro, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Centro 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Centro e nos demais bairros de Curitiba. Ligue (41) 3345-1194.'],
+      ['O esgoto da loja no Centro está voltando. O que informo?', 'Informe o endereço, se outras lojas ou unidades foram afetadas e como a equipe acessa a caixa de inspeção do prédio ou da galeria.'],
+    ],
+  },
 };
 const bairroGuiaHtml = (slug, bairroName, img) => {
   const g = BAIRRO_GUIA[slug];
@@ -867,7 +904,7 @@ CIDADES_RMC.forEach(cidadeName => {
 
 
 // ==================== GENERATE HUBS DESENTUPIDORA ====================
-console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo)...');
+console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo, caixa de gordura, preço/orçamento)...');
 const HUBS_DESENTUPIDORA = [
   {
     slug: 'desentupidora-24-horas-em-curitiba',
@@ -1058,6 +1095,70 @@ const HUBS_DESENTUPIDORA = [
       ['Quanto custa desentupir um ralo?', 'Não publicamos preço fixo: depende do ralo, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
     ],
   },
+  {
+    slug: 'desentupidora-de-caixa-de-gordura-em-curitiba',
+    title: 'Desentupidora de Caixa de Gordura em Curitiba | ADP 24h',
+    description: 'Desentupidora de caixa de gordura em Curitiba: caixa cheia, mau cheiro e retorno na pia, em casa, restaurante e condomínio, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de caixa de gordura em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · caixa de gordura cheia',
+    intro: [
+      'Caixa de gordura cheia é uma das causas mais comuns de pia lenta, mau cheiro na cozinha e retorno de água suja em Curitiba — em casa, em restaurante e em condomínio. A ADP Desentupidora atende 24 horas, todos os dias, em Curitiba e na Região Metropolitana, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'A caixa de gordura retém a gordura da pia antes que ela chegue à rede de esgoto. Quando enche, a gordura passa adiante, solidifica na tubulação e o entupimento aparece na pia, no ralo da área de serviço ou na caixa de inspeção. Por isso, desentupir só a pia sem olhar a caixa costuma fazer o problema voltar em poucas semanas.',
+    ],
+    image: '/images/adp-local-equipe-sabara.webp',
+    imageAlt: 'Equipe ADP Desentupidora de caixa de gordura em Curitiba inspecionando caixa no quintal com vídeo inspeção e máquina rotativa',
+    sinaisTitulo: 'Sinais de caixa de gordura cheia ou entupida',
+    sinais: [
+      ['Pia da cozinha lenta', 'Água da pia demorando a descer, mesmo com o sifão limpo, indica gordura acumulada na caixa ou no ramal.'],
+      ['Mau cheiro na cozinha', 'Cheiro forte vindo do ralo ou da tampa da caixa, principalmente em dias quentes, acompanha caixa cheia.'],
+      ['Retorno no ralo da área de serviço', 'Água suja voltando pelo ralo quando a pia ou a máquina de lavar é usada aponta para obstrução depois da caixa.'],
+      ['Gordura visível na tampa', 'Ao abrir a tampa de inspeção, camada grossa de gordura ou transbordamento pede limpeza e avaliação do ramal.'],
+    ],
+    passosTitulo: 'O que fazer com a caixa de gordura cheia',
+    passos: [
+      'Não jogue água fervendo nem produto químico forte na pia para tentar dissolver a gordura: ela pode solidificar mais adiante e piorar a obstrução.',
+      'Evite abrir tampas pesadas ou lacradas da caixa por conta própria, principalmente em condomínio, onde o acesso deve ser liberado pela administração.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, se é casa, restaurante ou condomínio e se há retorno em outros pontos.',
+      'A equipe avalia a caixa e o ramal no local e informa o orçamento antes da execução, sem preço fixo inventado: o valor depende do tamanho da caixa, do acesso e do equipamento.',
+    ],
+    faq: [
+      ['Desentupidora de caixa de gordura atende restaurante em Curitiba?', 'Sim. Informe o horário de funcionamento e onde fica a caixa de gordura, para a equipe avaliar o acesso e o melhor momento do atendimento.'],
+      ['Limpar a caixa de gordura resolve a pia entupida?', 'Quando a causa é a caixa cheia, sim. Se a gordura já obstruiu o ramal, a equipe avalia a tubulação no local e orienta o serviço completo.'],
+      ['Quanto custa limpar caixa de gordura em Curitiba?', 'Não publicamos preço fixo: depende do tamanho da caixa, do acesso e de haver ou não obstrução no ramal. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'quanto-custa-desentupidora-em-curitiba',
+    title: 'Quanto Custa Desentupidora em Curitiba? Orçamento ADP 24h',
+    description: 'Quanto custa desentupidora em Curitiba: o que forma o orçamento, sem preço fixo inventado, avaliação no local antes da execução. Ligue (41) 3345-1194.',
+    h1: 'Quanto custa desentupidora em Curitiba?',
+    eyebrow: 'Outras pessoas pesquisaram · preço e orçamento',
+    intro: [
+      'Quem pesquisa preço de desentupidora em Curitiba quer uma resposta direta — e a resposta honesta é: não existe preço fixo sério sem ver o problema. A ADP Desentupidora não publica valor tabelado inventado; a equipe avalia no local e informa o orçamento antes da execução, para você aprovar sabendo o que será feito.',
+      'O que muda o orçamento é o ponto entupido (pia, vaso, ralo, esgoto ou caixa de gordura), o acesso à tubulação, se o retorno acontece em um ponto só ou em vários, e o equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Informar esses detalhes no primeiro contato, pelo (41) 3345-1194 ou pelo WhatsApp (41) 98517-1966, ajuda a central a orientar o atendimento.',
+    ],
+    image: '/images/adp-local-atendimento-regional.webp',
+    imageAlt: 'Equipe ADP Desentupidora em Curitiba avaliando obstrução em caixa de inspeção na calçada para orçamento no local',
+    sinaisTitulo: 'O que forma o orçamento de desentupidora',
+    sinais: [
+      ['Ponto entupido', 'Pia, vaso sanitário, ralo, rede de esgoto e caixa de gordura têm técnicas e equipamentos diferentes.'],
+      ['Um ponto ou vários', 'Retorno em ralo, vaso e pia ao mesmo tempo indica rede ou coluna predial, serviço maior que um ramal único.'],
+      ['Acesso à tubulação', 'Caixa de inspeção acessível, altura do prédio e necessidade de liberar área comum de condomínio influenciam o trabalho.'],
+      ['Equipamento necessário', 'Máquina rotativa, hidrojateamento de alta pressão e vídeo inspeção são indicados conforme a obstrução encontrada.'],
+    ],
+    passosTitulo: 'Como pedir orçamento de desentupidora em Curitiba',
+    passos: [
+      'Informe o bairro ou a cidade e o que está entupido: pia, vaso, ralo, esgoto ou caixa de gordura.',
+      'Conte se a água volta em mais de um ponto e se vizinhos ou outras unidades do condomínio perceberam o mesmo problema.',
+      'Descreva o acesso: onde fica a caixa de inspeção ou de gordura, se souber, e se é casa, apartamento, comércio ou condomínio.',
+      'A equipe avalia no local e informa o orçamento antes da execução. Desconfie de preço fechado por telefone sem diagnóstico: o valor certo depende do que for encontrado.',
+    ],
+    faq: [
+      ['A ADP passa preço de desentupidora por telefone?', 'A central orienta pelo telefone (41) 3345-1194 e pelo WhatsApp (41) 98517-1966, mas o orçamento é confirmado na avaliação no local, antes da execução, sem preço fixo inventado.'],
+      ['Desentupidora de madrugada custa o mesmo?', 'O atendimento é 24 horas, todos os dias. O orçamento segue os mesmos critérios: ponto entupido, acesso e equipamento, informado no local antes de executar.'],
+      ['O orçamento é informado antes do serviço?', 'Sim. A equipe avalia a situação no local e informa o orçamento antes da execução, para aprovação do cliente.'],
+    ],
+  },
 ];
 
 HUBS_DESENTUPIDORA.forEach(hub => {
@@ -1097,6 +1198,9 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/bairro/pinheirinho">Desentupidora no Pinheirinho</a></li>
           <li><a class="underline text-red-700" href="/bairro/cajuru">Desentupidora no Cajuru</a></li>
           <li><a class="underline text-red-700" href="/bairro/campo-comprido">Desentupidora no Campo Comprido</a></li>
+          <li><a class="underline text-red-700" href="/bairro/agua-verde">Desentupidora no Água Verde</a></li>
+          <li><a class="underline text-red-700" href="/bairro/batel">Desentupidora no Batel</a></li>
+          <li><a class="underline text-red-700" href="/bairro/centro">Desentupidora no Centro</a></li>
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
@@ -1121,7 +1225,7 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -1136,13 +1240,13 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = ['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11';
+  const hlm = ['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11');
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = ['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10');
+  const lm = ['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 

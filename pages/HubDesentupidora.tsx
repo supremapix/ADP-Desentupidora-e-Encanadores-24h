@@ -206,6 +206,70 @@ export const HUBS: Hub[] = [
       ['Quanto custa desentupir um ralo?', 'Não publicamos preço fixo: depende do ralo, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
     ],
   },
+  {
+    slug: 'desentupidora-de-caixa-de-gordura-em-curitiba',
+    title: 'Desentupidora de Caixa de Gordura em Curitiba | ADP 24h',
+    description: 'Desentupidora de caixa de gordura em Curitiba: caixa cheia, mau cheiro e retorno na pia, em casa, restaurante e condomínio, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora de caixa de gordura em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · caixa de gordura cheia',
+    intro: [
+      'Caixa de gordura cheia é uma das causas mais comuns de pia lenta, mau cheiro na cozinha e retorno de água suja em Curitiba — em casa, em restaurante e em condomínio. A ADP Desentupidora atende 24 horas, todos os dias, em Curitiba e na Região Metropolitana, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'A caixa de gordura retém a gordura da pia antes que ela chegue à rede de esgoto. Quando enche, a gordura passa adiante, solidifica na tubulação e o entupimento aparece na pia, no ralo da área de serviço ou na caixa de inspeção. Por isso, desentupir só a pia sem olhar a caixa costuma fazer o problema voltar em poucas semanas.',
+    ],
+    image: '/images/adp-local-equipe-sabara.webp',
+    imageAlt: 'Equipe ADP Desentupidora de caixa de gordura em Curitiba inspecionando caixa no quintal com vídeo inspeção e máquina rotativa',
+    sinaisTitulo: 'Sinais de caixa de gordura cheia ou entupida',
+    sinais: [
+      ['Pia da cozinha lenta', 'Água da pia demorando a descer, mesmo com o sifão limpo, indica gordura acumulada na caixa ou no ramal.'],
+      ['Mau cheiro na cozinha', 'Cheiro forte vindo do ralo ou da tampa da caixa, principalmente em dias quentes, acompanha caixa cheia.'],
+      ['Retorno no ralo da área de serviço', 'Água suja voltando pelo ralo quando a pia ou a máquina de lavar é usada aponta para obstrução depois da caixa.'],
+      ['Gordura visível na tampa', 'Ao abrir a tampa de inspeção, camada grossa de gordura ou transbordamento pede limpeza e avaliação do ramal.'],
+    ],
+    passosTitulo: 'O que fazer com a caixa de gordura cheia',
+    passos: [
+      'Não jogue água fervendo nem produto químico forte na pia para tentar dissolver a gordura: ela pode solidificar mais adiante e piorar a obstrução.',
+      'Evite abrir tampas pesadas ou lacradas da caixa por conta própria, principalmente em condomínio, onde o acesso deve ser liberado pela administração.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, se é casa, restaurante ou condomínio e se há retorno em outros pontos.',
+      'A equipe avalia a caixa e o ramal no local e informa o orçamento antes da execução, sem preço fixo inventado: o valor depende do tamanho da caixa, do acesso e do equipamento.',
+    ],
+    faq: [
+      ['Desentupidora de caixa de gordura atende restaurante em Curitiba?', 'Sim. Informe o horário de funcionamento e onde fica a caixa de gordura, para a equipe avaliar o acesso e o melhor momento do atendimento.'],
+      ['Limpar a caixa de gordura resolve a pia entupida?', 'Quando a causa é a caixa cheia, sim. Se a gordura já obstruiu o ramal, a equipe avalia a tubulação no local e orienta o serviço completo.'],
+      ['Quanto custa limpar caixa de gordura em Curitiba?', 'Não publicamos preço fixo: depende do tamanho da caixa, do acesso e de haver ou não obstrução no ramal. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'quanto-custa-desentupidora-em-curitiba',
+    title: 'Quanto Custa Desentupidora em Curitiba? Orçamento ADP 24h',
+    description: 'Quanto custa desentupidora em Curitiba: o que forma o orçamento, sem preço fixo inventado, avaliação no local antes da execução. Ligue (41) 3345-1194.',
+    h1: 'Quanto custa desentupidora em Curitiba?',
+    eyebrow: 'Outras pessoas pesquisaram · preço e orçamento',
+    intro: [
+      'Quem pesquisa preço de desentupidora em Curitiba quer uma resposta direta — e a resposta honesta é: não existe preço fixo sério sem ver o problema. A ADP Desentupidora não publica valor tabelado inventado; a equipe avalia no local e informa o orçamento antes da execução, para você aprovar sabendo o que será feito.',
+      'O que muda o orçamento é o ponto entupido (pia, vaso, ralo, esgoto ou caixa de gordura), o acesso à tubulação, se o retorno acontece em um ponto só ou em vários, e o equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Informar esses detalhes no primeiro contato, pelo (41) 3345-1194 ou pelo WhatsApp (41) 98517-1966, ajuda a central a orientar o atendimento.',
+    ],
+    image: '/images/adp-local-atendimento-regional.webp',
+    imageAlt: 'Equipe ADP Desentupidora em Curitiba avaliando obstrução em caixa de inspeção na calçada para orçamento no local',
+    sinaisTitulo: 'O que forma o orçamento de desentupidora',
+    sinais: [
+      ['Ponto entupido', 'Pia, vaso sanitário, ralo, rede de esgoto e caixa de gordura têm técnicas e equipamentos diferentes.'],
+      ['Um ponto ou vários', 'Retorno em ralo, vaso e pia ao mesmo tempo indica rede ou coluna predial, serviço maior que um ramal único.'],
+      ['Acesso à tubulação', 'Caixa de inspeção acessível, altura do prédio e necessidade de liberar área comum de condomínio influenciam o trabalho.'],
+      ['Equipamento necessário', 'Máquina rotativa, hidrojateamento de alta pressão e vídeo inspeção são indicados conforme a obstrução encontrada.'],
+    ],
+    passosTitulo: 'Como pedir orçamento de desentupidora em Curitiba',
+    passos: [
+      'Informe o bairro ou a cidade e o que está entupido: pia, vaso, ralo, esgoto ou caixa de gordura.',
+      'Conte se a água volta em mais de um ponto e se vizinhos ou outras unidades do condomínio perceberam o mesmo problema.',
+      'Descreva o acesso: onde fica a caixa de inspeção ou de gordura, se souber, e se é casa, apartamento, comércio ou condomínio.',
+      'A equipe avalia no local e informa o orçamento antes da execução. Desconfie de preço fechado por telefone sem diagnóstico: o valor certo depende do que for encontrado.',
+    ],
+    faq: [
+      ['A ADP passa preço de desentupidora por telefone?', 'A central orienta pelo telefone (41) 3345-1194 e pelo WhatsApp (41) 98517-1966, mas o orçamento é confirmado na avaliação no local, antes da execução, sem preço fixo inventado.'],
+      ['Desentupidora de madrugada custa o mesmo?', 'O atendimento é 24 horas, todos os dias. O orçamento segue os mesmos critérios: ponto entupido, acesso e equipamento, informado no local antes de executar.'],
+      ['O orçamento é informado antes do serviço?', 'Sim. A equipe avalia a situação no local e informa o orçamento antes da execução, para aprovação do cliente.'],
+    ],
+  },
 ];
 
 const SERVICOS: [string, string, string][] = [

@@ -79,6 +79,42 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
       ['A caixa de gordura do condomínio no Campo Comprido está cheia. O que informo?', 'Informe o endereço, se há retorno em alguma unidade e como a equipe acessa a caixa de gordura, com liberação da administração se necessário.'],
     ],
   },
+  'agua-verde': {
+    titulo: 'Desentupidora no Água Verde: prédios, casas e comércio',
+    paragrafos: [
+      'O Água Verde, próximo ao Centro de Curitiba, mistura prédios residenciais, casas e comércio movimentado. Os chamados frequentes aqui são coluna predial com retorno em mais de um apartamento, caixa de gordura de restaurantes e pia de cozinha lenta por gordura acumulada.',
+      'Em prédio no Água Verde, avise se vizinhos perceberam o mesmo retorno e como a equipe acessa a caixa de inspeção: problema em várias unidades aponta para trecho compartilhado e muda o equipamento. Em comércio de alimentação, informe o horário de funcionamento e onde fica a caixa de gordura.',
+      'Evite produto químico forte e não force a obstrução com arame ou mangueira. A ADP atende 24 horas no Água Verde, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Água Verde 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Água Verde e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A caixa de gordura do restaurante no Água Verde está cheia. O que informo?', 'Informe o endereço, o horário de funcionamento, onde fica a caixa e se há retorno na pia ou no ralo, para a equipe avaliar o acesso.'],
+    ],
+  },
+  batel: {
+    titulo: 'Desentupidora no Batel: prédios, restaurantes e comércio',
+    paragrafos: [
+      'O Batel é um dos bairros mais movimentados de Curitiba, com prédios residenciais, restaurantes, bares e comércio. Os chamados típicos são caixa de gordura de cozinha comercial, coluna predial com retorno e vaso sanitário entupido em apartamento.',
+      'Em condomínio no Batel, informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção ou de gordura, com liberação da administração quando necessário. Em restaurante, diga o horário de menor movimento e onde fica a caixa, para planejar o atendimento sem atrapalhar a operação.',
+      'Não despeje soda cáustica nem produto químico forte na rede. A ADP atende 24 horas no Batel, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Batel 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Batel e em toda Curitiba e Região Metropolitana. WhatsApp (41) 98517-1966.'],
+      ['Vários apartamentos no Batel estão com retorno. O que fazer?', 'Avise a administração do condomínio e informe à ADP quantas unidades foram afetadas e se há retorno na área comum.'],
+    ],
+  },
+  centro: {
+    titulo: 'Desentupidora no Centro: prédios antigos, comércio e galerias',
+    paragrafos: [
+      'O Centro de Curitiba concentra prédios residenciais e comerciais, galerias, restaurantes e imóveis mais antigos, onde a tubulação já sofreu décadas de uso. Os chamados frequentes são esgoto retornando em loja ou subsolo, caixa de gordura de cozinha comercial e coluna predial obstruída.',
+      'Em imóvel no Centro, informe o tipo de prédio, o andar, se há retorno em outras unidades ou lojas e como a equipe acessa a caixa de inspeção — em galeria ou condomínio comercial, a liberação da administração agiliza o atendimento. Conte também se o problema voltou depois de desentupimentos anteriores, sinal de causa na rede.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Centro, avalia no local e informa o orçamento antes da execução.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Centro 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Centro e nos demais bairros de Curitiba. Ligue (41) 3345-1194.'],
+      ['O esgoto da loja no Centro está voltando. O que informo?', 'Informe o endereço, se outras lojas ou unidades foram afetadas e como a equipe acessa a caixa de inspeção do prédio ou da galeria.'],
+    ],
+  },
 };
 
 const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
