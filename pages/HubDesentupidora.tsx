@@ -382,9 +382,9 @@ const HubDesentupidora: React.FC = () => {
       <EnhancedSEO title={hub.title} description={hub.description} path={path} type="business" structuredData={structuredData} />
       <section className="adp-section">
         <div className="site-container">
-          <p className="adp-eyebrow">{hub.eyebrow}</p>
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl uppercase leading-tight mb-6">{hub.h1}</h1>
-          {hub.intro.map(p => <p key={p.slice(0, 40)} className="text-slate-700 leading-relaxed mb-4 max-w-4xl">{p}</p>)}
+          <p className="adp-eyebrow"><span className="adp-status-dot" /> {hub.eyebrow}</p>
+          <h1 className="font-display font-extrabold text-4xl sm:text-5xl uppercase leading-tight mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>{hub.h1}</h1>
+          {hub.intro.map(p => <p key={p.slice(0, 40)} className="leading-relaxed mb-4 max-w-4xl" style={{ color: 'var(--adp-ink, #242822)' }}>{p}</p>)}
           <div className="flex flex-wrap gap-3 my-6">
             <a href={`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(`Olá! Preciso de ${hub.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="adp-button">Pedir atendimento pelo WhatsApp (41) 98517-1966</a>
             <a href={`tel:${COMPANY_PHONE.replace(/\D/g, '')}`} className="adp-button inline-flex items-center gap-2" style={{ background: 'var(--adp-ink, #111)' }}><Phone size={15} /> Ligar {COMPANY_PHONE}</a>
@@ -393,23 +393,23 @@ const HubDesentupidora: React.FC = () => {
             <img src={hub.image} alt={hub.imageAlt} width={1200} height={800} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '1rem' }} />
             <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
           </figure>
-          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6">{hub.sinaisTitulo}</h2>
+          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>{hub.sinaisTitulo}</h2>
           <div className="adp-service-list">
             {hub.sinais.map(([t, d]) => (
               <div className="adp-service-row" key={t}><span className="adp-index">→</span><h3>{t}</h3><p>{d}</p><span /></div>
             ))}
           </div>
-          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6">{hub.passosTitulo}</h2>
-          <ol className="list-decimal pl-6 space-y-3 text-slate-700 leading-relaxed max-w-4xl">
+          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>{hub.passosTitulo}</h2>
+          <ol className="list-decimal pl-6 space-y-3 leading-relaxed max-w-4xl" style={{ color: 'var(--adp-ink, #242822)' }}>
             {hub.passos.map(p => <li key={p.slice(0, 40)}>{p}</li>)}
           </ol>
-          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6">Serviços de desentupidora em Curitiba</h2>
+          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>Serviços de desentupidora em Curitiba</h2>
           <div className="adp-service-list">
             {SERVICOS.map(([to, t, d]) => (
               <Link className="adp-service-row" key={to} to={to}><span className="adp-index">→</span><h3>{t}</h3><p>{d}</p><ArrowUpRight size={24} aria-hidden="true" /></Link>
             ))}
           </div>
-          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6">Outras pessoas pesquisaram</h2>
+          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>Outras pessoas pesquisaram</h2>
           <div className="adp-service-list">
             {HUBS.filter(h => h.slug !== hub.slug).map(h => (
               <Link className="adp-service-row" key={h.slug} to={`/${h.slug}`}><span className="adp-index">→</span><h3>{h.h1}</h3><p>{h.description}</p><ArrowUpRight size={24} aria-hidden="true" /></Link>
@@ -418,7 +418,7 @@ const HubDesentupidora: React.FC = () => {
               <Link className="adp-service-row" key={to} to={to}><span className="adp-index">→</span><h3>{t}</h3><p>Atendimento 24 horas pela ADP Desentupidora.</p><ArrowUpRight size={24} aria-hidden="true" /></Link>
             ))}
           </div>
-          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6">Perguntas frequentes</h2>
+          <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>Perguntas frequentes</h2>
           <div className="adp-faq">{hub.faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
           ))}</div>

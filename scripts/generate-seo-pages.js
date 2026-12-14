@@ -1274,18 +1274,18 @@ HUBS_DESENTUPIDORA.forEach(hub => {
     <main class="overflow-x-hidden pt-24 bg-white">
       <section class="py-20 bg-white"><div class="container mx-auto px-4 max-w-5xl">
         <p class="text-primary font-black text-[10px] uppercase tracking-widest mb-4">Outras pessoas pesquisaram</p>
-        <h1 class="font-display text-4xl md:text-6xl font-black tracking-tighter mb-6">${hub.h1}</h1>
+        <h1 class="font-display text-4xl md:text-6xl font-black tracking-tighter mb-6" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">${hub.h1}</h1>
         ${hub.intro.map(p => `<p class="text-gray-700 leading-relaxed mb-4 font-light">${p}</p>`).join('')}
         <div class="flex flex-wrap gap-4 my-8">
           <a href="tel:${COMPANY_PHONE.replace(/\D/g, '')}" class="bg-red-600 text-white font-black px-8 py-4 rounded-xl uppercase text-sm">Ligar ${COMPANY_PHONE}</a>
           <a href="https://wa.me/${COMPANY_WHATSAPP}" class="bg-green-500 text-white font-black px-8 py-4 rounded-xl uppercase text-sm">WhatsApp 24h</a>
         </div>
         <figure class="mb-10"><img src="${hub.image}" alt="${hub.imageAlt}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
-        <h2 class="font-display text-3xl font-black mt-14 mb-6">${hub.sinaisTitulo}</h2>
-        ${hub.sinais.map(([t2, d]) => `<h3 class="font-display text-xl font-bold mt-6 mb-2">${t2}</h3><p class="text-gray-700 leading-relaxed font-light">${d}</p>`).join('')}
-        <h2 class="font-display text-3xl font-black mt-14 mb-6">${hub.passosTitulo}</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">${hub.sinaisTitulo}</h2>
+        ${hub.sinais.map(([t2, d]) => `<h3 class="font-display text-xl font-bold mt-6 mb-2" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">${t2}</h3><p class="text-gray-700 leading-relaxed font-light">${d}</p>`).join('')}
+        <h2 class="font-display text-3xl font-black mt-14 mb-6" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">${hub.passosTitulo}</h2>
         <ol class="list-decimal pl-6 space-y-3 text-gray-700 leading-relaxed font-light">${hub.passos.map(p => `<li>${p}</li>`).join('')}</ol>
-        <h2 class="font-display text-3xl font-black mt-14 mb-6">Serviços de desentupidora em Curitiba</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">Serviços de desentupidora em Curitiba</h2>
         <ul class="space-y-3">
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-esgoto">Desentupidora de esgoto</a> — retorno no ralo, na caixa de inspeção ou em vários pontos.</li>
           <li><a class="underline text-red-700" href="/servicos/desentupimento-de-vaso">Desentupidora de vaso sanitário</a> — sem quebrar a louça.</li>
@@ -1294,7 +1294,7 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/servicos/limpeza-de-caixa-de-gordura">Limpeza de caixa de gordura</a> — casa, restaurante ou condomínio.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento</a> — obstrução pesada em rede ou coluna predial.</li>
         </ul>
-        <h2 class="font-display text-3xl font-black mt-14 mb-6">Outras pessoas pesquisaram</h2>
+        <h2 class="font-display text-3xl font-black mt-14 mb-6" style="color:var(--adp-ink,#242822);font-family:'Barlow Condensed',sans-serif">Outras pessoas pesquisaram</h2>
         <ul class="space-y-3">
           ${HUBS_DESENTUPIDORA.filter(h => h.slug !== hub.slug).map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${h.h1}</a></li>`).join('')}
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a></li>
