@@ -73,6 +73,8 @@ const App: React.FC = () => {
               <Route path="/quanto-custa-desentupidora-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/desentupidora-de-coluna-predial-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/desentupidora-para-condominio-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-limpa-fossa-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-com-hidrojateamento-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/glossario" element={<Glossario />} />
               <Route path="/mapa-do-site" element={<SitemapPage />} />

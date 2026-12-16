@@ -139,6 +139,30 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
       ['O esgoto do galpão no CIC está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e se o retorno acontece em mais de um ponto.'],
     ],
   },
+  'tatuquara': {
+    titulo: 'Desentupidora no Tatuquara: casas, condomínios e fossa',
+    paragrafos: [
+      'O Tatuquara, na zona sul de Curitiba, reúne muitos condomínios residenciais, casas e comércio de bairro. Os chamados frequentes aqui são coluna predial com retorno em vários apartamentos, fossa cheia em casa e ralo de quintal voltando em dia de chuva forte.',
+      'Em condomínio no Tatuquara, informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção. Em casa com fossa, diga onde fica a tampa, se o caminhão auto vácuo chega perto e quando foi a última limpeza, se lembrar — sem abrir a tampa por conta própria.',
+      'Se o retorno aparece em dois ou mais pontos, como ralo e vaso, conte isso no primeiro contato em vez de pedir só a desobstrução de uma peça. A ADP atende 24 horas no Tatuquara, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Tatuquara 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Tatuquara e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A fossa da casa no Tatuquara está cheia. O que informo?', 'Informe o endereço, onde fica a tampa da fossa, se o caminhão consegue chegar perto e quando foi a última limpeza, se lembrar.'],
+    ],
+  },
+  'uberaba': {
+    titulo: 'Desentupidora no Uberaba: casas, condomínios e comércio',
+    paragrafos: [
+      'O Uberaba, na zona leste de Curitiba, mistura casas, condomínios e comércio ao longo de vias movimentadas. Os chamados frequentes aqui são esgoto retornando em casa, caixa de gordura de comércio cheia e coluna predial de condomínio com retorno nos andares baixos.',
+      'Informe se o retorno aparece em um ponto só ou também no ralo do quintal e na área comum: retorno em vários pontos aponta para a rede ou para trecho compartilhado e muda o equipamento, de máquina rotativa a hidrojateamento. Em comércio, diga o horário de funcionamento e onde fica a caixa de gordura.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Uberaba, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Uberaba 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Uberaba e em toda Curitiba e Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O esgoto da casa no Uberaba está retornando. O que informo?', 'Informe o endereço, em quais pontos o retorno aparece e se acontece mesmo sem usar água na casa.'],
+    ],
+  },
 };
 
 const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
@@ -152,6 +176,18 @@ const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
     faq: [
       ['A ADP atende desentupidora em São José dos Pinhais 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em São José dos Pinhais e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
       ['O esgoto da empresa em São José dos Pinhais está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe e se há caixa de inspeção acessível, além de em quais pontos o retorno aparece.'],
+    ],
+  },
+  'araucaria': {
+    titulo: 'Desentupidora em Araucária: casas, condomínios e indústria',
+    paragrafos: [
+      'Araucária, na Região Metropolitana de Curitiba, reúne bairros residenciais, condomínios, comércio e um grande polo industrial. Os chamados frequentes aqui são esgoto retornando em casa e condomínio, fossa cheia, caixa de gordura de comércio e rede de galpão e indústria pedindo hidrojateamento.',
+      'Informe o bairro de Araucária, se o retorno aparece em um ponto só ou em vários e, em empresa ou condomínio, como a equipe acessa a caixa de inspeção ou de gordura. Em casa com fossa, diga onde fica a tampa e se o caminhão auto vácuo consegue chegar perto.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas em Araucária, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora em Araucária 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em Araucária e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A rede da empresa em Araucária está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e em quais pontos o retorno aparece.'],
     ],
   },
 };

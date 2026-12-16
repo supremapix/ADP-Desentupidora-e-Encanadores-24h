@@ -82,6 +82,8 @@ export const HubSection = () => (
         ['/quanto-custa-desentupidora-em-curitiba', 'Quanto custa desentupidora em Curitiba?', 'O que forma o orçamento, sem preço fixo inventado: avaliação no local antes da execução.'],
         ['/desentupidora-de-coluna-predial-em-curitiba', 'Desentupidora de coluna predial em Curitiba', 'Retorno em vários apartamentos, ralo e vaso voltando juntos no prédio.'],
         ['/desentupidora-para-condominio-em-curitiba', 'Desentupidora para condomínio em Curitiba', 'Coluna predial, caixa de gordura compartilhada e esgoto da área comum.'],
+        ['/desentupidora-limpa-fossa-em-curitiba', 'Desentupidora limpa fossa em Curitiba', 'Fossa cheia, mau cheiro e retorno de esgoto com caminhão auto vácuo.'],
+        ['/desentupidora-com-hidrojateamento-em-curitiba', 'Desentupidora com hidrojateamento em Curitiba', 'Obstrução pesada em rede de esgoto, galeria e coluna predial.'],
         ['/servicos/hidrojateamento', 'Hidrojateamento em Curitiba', 'Obstrução pesada em rede, galeria ou coluna predial, com jato de alta pressão.'],
         ['/bairro/cidade-industrial-de-curitiba', 'Desentupidora no CIC', 'Atendimento a partir da sede da ADP, na Rua Luiz Maltaca, 36, no CIC.'],
         ['/mapa-do-site', 'Todos os bairros e cidades atendidos', 'Veja todas as localidades de Curitiba e da Região Metropolitana atendidas.'],

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>https://www.desentopeadp.com.br/</loc><priority>1.0</priority><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://www.desentopeadp.com.br/</loc><priority>1.0</priority><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.desentopeadp.com.br/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -24,6 +24,12 @@
   <url><loc>https://www.desentopeadp.com.br/desentupidora-de-esgoto-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/desentupidora-de-vaso-sanitario-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/desentupidora-de-ralo-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/desentupidora-de-caixa-de-gordura-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/quanto-custa-desentupidora-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/desentupidora-de-coluna-predial-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/desentupidora-para-condominio-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/desentupidora-limpa-fossa-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/desentupidora-com-hidrojateamento-em-curitiba</loc><priority>0.9</priority><lastmod>2026-12-15</lastmod></url>
 
   <!-- Bairros de Curitiba -->
   <url><loc>https://www.desentopeadp.com.br/bairro/vila-parolin</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -50,7 +56,7 @@
   <url><loc>https://www.desentopeadp.com.br/bairro/centro-historico</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/ecoville</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/carmo-abranches</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/agua-verde</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/agua-verde</loc><priority>0.6</priority><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/ahu</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/alto-boqueirao</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/alto-da-gloria</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -60,7 +66,7 @@
   <url><loc>https://www.desentopeadp.com.br/bairro/bacacheri</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/bairro-alto</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/barreirinha</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/batel</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/batel</loc><priority>0.6</priority><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/bigorrilho</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/boa-vista</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/bom-retiro</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -76,9 +82,9 @@
   <url><loc>https://www.desentopeadp.com.br/bairro/capao-raso</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/cascatinha</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/caximba</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/centro</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/centro</loc><priority>0.6</priority><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/centro-civico</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/cidade-industrial-de-curitiba</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/cidade-industrial-de-curitiba</loc><priority>0.6</priority><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/cristo-rei</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/fanny</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/fazendinha</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -105,7 +111,7 @@
   <url><loc>https://www.desentopeadp.com.br/bairro/reboucas</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/riviera</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/santa-candida</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/santa-felicidade</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/santa-felicidade</loc><priority>0.6</priority><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/santa-quiteria</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/santo-inacio</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/sao-braz</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -118,9 +124,9 @@
   <url><loc>https://www.desentopeadp.com.br/bairro/sitio-cercado</loc><priority>0.6</priority><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/taboao</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/taruma</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/tatuquara</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/tatuquara</loc><priority>0.6</priority><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/tingui</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/bairro/uberaba</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/bairro/uberaba</loc><priority>0.6</priority><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/umbara</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/vila-izabel</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/bairro/vista-alegre</loc><priority>0.6</priority><lastmod>2026-12-10</lastmod></url>
@@ -164,7 +170,7 @@
   <url><loc>https://www.desentopeadp.com.br/cidade/adrianopolis</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/agudos-do-sul</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/almirante-tamandare</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/cidade/araucaria</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/cidade/araucaria</loc><priority>0.7</priority><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/balsa-nova</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/bocaiuva-do-sul</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/campina-grande-do-sul</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -186,7 +192,7 @@
   <url><loc>https://www.desentopeadp.com.br/cidade/quitandinha</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/rio-branco-do-sul</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/rio-negro</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.desentopeadp.com.br/cidade/sao-jose-dos-pinhais</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.desentopeadp.com.br/cidade/sao-jose-dos-pinhais</loc><priority>0.7</priority><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/tijucas-do-sul</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/tunas-do-parana</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.desentopeadp.com.br/cidade/curitiba</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>

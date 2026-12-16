@@ -366,6 +366,8 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/quanto-custa-desentupidora-em-curitiba">Quanto custa desentupidora em Curitiba?</a> — o que forma o orçamento, sem preço fixo inventado.</li>
           <li><a class="underline text-red-700" href="/desentupidora-de-coluna-predial-em-curitiba">Desentupidora de coluna predial em Curitiba</a> — retorno em vários apartamentos do prédio.</li>
           <li><a class="underline text-red-700" href="/desentupidora-para-condominio-em-curitiba">Desentupidora para condomínio em Curitiba</a> — área comum, coluna e caixa de gordura compartilhada.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-limpa-fossa-em-curitiba">Desentupidora limpa fossa em Curitiba</a> — fossa cheia e retorno de esgoto com caminhão auto vácuo.</li>
+          <li><a class="underline text-red-700" href="/desentupidora-com-hidrojateamento-em-curitiba">Desentupidora com hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria e coluna predial.</li>
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
@@ -761,6 +763,30 @@ const BAIRRO_GUIA = {
       ['O esgoto do galpão no CIC está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e se o retorno acontece em mais de um ponto.'],
     ],
   },
+  'tatuquara': {
+    titulo: 'Desentupidora no Tatuquara: casas, condomínios e fossa',
+    paragrafos: [
+      'O Tatuquara, na zona sul de Curitiba, reúne muitos condomínios residenciais, casas e comércio de bairro. Os chamados frequentes aqui são coluna predial com retorno em vários apartamentos, fossa cheia em casa e ralo de quintal voltando em dia de chuva forte.',
+      'Em condomínio no Tatuquara, informe quantas unidades foram afetadas e como a equipe acessa a caixa de inspeção. Em casa com fossa, diga onde fica a tampa, se o caminhão auto vácuo chega perto e quando foi a última limpeza, se lembrar — sem abrir a tampa por conta própria.',
+      'Se o retorno aparece em dois ou mais pontos, como ralo e vaso, conte isso no primeiro contato em vez de pedir só a desobstrução de uma peça. A ADP atende 24 horas no Tatuquara, avalia no local e informa o orçamento antes da execução, sem preço fixo publicado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Tatuquara 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Tatuquara e nos demais bairros de Curitiba. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A fossa da casa no Tatuquara está cheia. O que informo?', 'Informe o endereço, onde fica a tampa da fossa, se o caminhão consegue chegar perto e quando foi a última limpeza, se lembrar.'],
+    ],
+  },
+  'uberaba': {
+    titulo: 'Desentupidora no Uberaba: casas, condomínios e comércio',
+    paragrafos: [
+      'O Uberaba, na zona leste de Curitiba, mistura casas, condomínios e comércio ao longo de vias movimentadas. Os chamados frequentes aqui são esgoto retornando em casa, caixa de gordura de comércio cheia e coluna predial de condomínio com retorno nos andares baixos.',
+      'Informe se o retorno aparece em um ponto só ou também no ralo do quintal e na área comum: retorno em vários pontos aponta para a rede ou para trecho compartilhado e muda o equipamento, de máquina rotativa a hidrojateamento. Em comércio, diga o horário de funcionamento e onde fica a caixa de gordura.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas no Uberaba, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora no Uberaba 24 horas?', 'Sim, atendimento 24 horas, todos os dias, no Uberaba e em toda Curitiba e Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['O esgoto da casa no Uberaba está retornando. O que informo?', 'Informe o endereço, em quais pontos o retorno aparece e se acontece mesmo sem usar água na casa.'],
+    ],
+  },
 };
 const CIDADE_GUIA = {
   'sao-jose-dos-pinhais': {
@@ -773,6 +799,18 @@ const CIDADE_GUIA = {
     faq: [
       ['A ADP atende desentupidora em São José dos Pinhais 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em São José dos Pinhais e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
       ['O esgoto da empresa em São José dos Pinhais está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe e se há caixa de inspeção acessível, além de em quais pontos o retorno aparece.'],
+    ],
+  },
+  'araucaria': {
+    titulo: 'Desentupidora em Araucária: casas, condomínios e indústria',
+    paragrafos: [
+      'Araucária, na Região Metropolitana de Curitiba, reúne bairros residenciais, condomínios, comércio e um grande polo industrial. Os chamados frequentes aqui são esgoto retornando em casa e condomínio, fossa cheia, caixa de gordura de comércio e rede de galpão e indústria pedindo hidrojateamento.',
+      'Informe o bairro de Araucária, se o retorno aparece em um ponto só ou em vários e, em empresa ou condomínio, como a equipe acessa a caixa de inspeção ou de gordura. Em casa com fossa, diga onde fica a tampa e se o caminhão auto vácuo consegue chegar perto.',
+      'Evite produto químico forte e não abra tampas pesadas de inspeção por conta própria. A ADP atende 24 horas em Araucária, avalia no local e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['A ADP atende desentupidora em Araucária 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em Araucária e nas demais cidades da Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['A rede da empresa em Araucária está retornando. O que informo?', 'Informe o endereço, o ponto de acesso da equipe, se há caixa de inspeção acessível e em quais pontos o retorno aparece.'],
     ],
   },
 };
@@ -1265,6 +1303,70 @@ const HUBS_DESENTUPIDORA = [
       ['Quanto custa desentupidora para condomínio em Curitiba?', 'Não publicamos preço fixo: depende do ponto entupido, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
     ],
   },
+  {
+    slug: 'desentupidora-limpa-fossa-em-curitiba',
+    title: 'Desentupidora Limpa Fossa em Curitiba | ADP 24h',
+    description: 'Desentupidora limpa fossa em Curitiba: fossa cheia, mau cheiro e retorno de esgoto, caminhão auto vácuo 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora limpa fossa em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · limpa fossa e fossa séptica',
+    intro: [
+      'Fossa cheia costuma avisar antes de transbordar: mau cheiro perto da tampa, vaso e ralo descendo devagar, área úmida no quintal e retorno de esgoto em dias de chuva forte. A ADP Desentupidora atende limpeza de fossa em Curitiba e na Região Metropolitana, 24 horas, todos os dias, com caminhão auto vácuo, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Para o atendimento render, informe o bairro, onde fica a tampa da fossa, se o caminhão consegue chegar perto e quando foi a última limpeza, se lembrar. Não abra a tampa por conta própria nem despeje produto químico na fossa: a equipe avalia no local, informa o orçamento antes da execução e faz o esgotamento técnico com destinação adequada do efluente.',
+    ],
+    image: '/images/adp-local-caminhao-cic.webp',
+    imageAlt: 'Caminhão auto vácuo da ADP Desentupidora limpa fossa em Curitiba para esgotamento de fossa séptica',
+    sinaisTitulo: 'Sinais de fossa cheia pedindo limpa fossa',
+    sinais: [
+      ['Mau cheiro perto da tampa', 'Cheiro forte de esgoto no quintal ou perto da tampa da fossa indica nível alto ou vedação comprometida.'],
+      ['Vaso e ralo lentos juntos', 'Quando vários pontos descem devagar ao mesmo tempo, a fossa pode estar no limite.'],
+      ['Retorno em dia de chuva', 'Esgoto voltando pelo ralo do quintal em chuva forte acompanha fossa cheia ou rede saturada.'],
+      ['Área úmida no quintal', 'Solo encharcado ou grama muito verde sobre a fossa pode indicar transbordamento subterrâneo.'],
+    ],
+    passosTitulo: 'Como chamar desentupidora limpa fossa',
+    passos: [
+      'Observe os sinais sem abrir a tampa: mau cheiro, pontos lentos e retorno contam mais que abrir a fossa.',
+      'Confira se o caminhão auto vácuo consegue estacionar perto da tampa e libere o acesso pelo quintal ou pela garagem.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o tipo de imóvel e quando foi a última limpeza, se lembrar.',
+      'A equipe avalia no local e informa o orçamento antes da execução, sem preço fixo inventado: depende do volume, do acesso e da distância do caminhão.',
+    ],
+    faq: [
+      ['A ADP atende limpa fossa em Curitiba 24 horas?', 'Sim, atendimento 24 horas, todos os dias, em Curitiba e na Região Metropolitana. Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966.'],
+      ['De quanto em quanto tempo limpar a fossa?', 'Depende do tamanho da fossa, do número de pessoas e do uso. Mau cheiro, pontos lentos e retorno são os sinais para chamar a avaliação, sem esperar transbordar.'],
+      ['Quanto custa limpa fossa em Curitiba?', 'Não publicamos preço fixo: depende do volume, do acesso do caminhão e do tipo de imóvel. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
+  {
+    slug: 'desentupidora-com-hidrojateamento-em-curitiba',
+    title: 'Desentupidora com Hidrojateamento em Curitiba | ADP 24h',
+    description: 'Desentupidora com hidrojateamento em Curitiba: obstrução pesada em rede de esgoto, galeria e coluna predial, 24h. Ligue (41) 3345-1194.',
+    h1: 'Desentupidora com hidrojateamento em Curitiba',
+    eyebrow: 'Outras pessoas pesquisaram · hidrojateamento de alta pressão',
+    intro: [
+      'Quando a máquina rotativa não vence a obstrução — gordura solidificada, raízes, areia e entulho na rede, galeria pluvial assoreada ou coluna predial com retorno recorrente — o hidrojateamento com jato de água de alta pressão limpa a tubulação por dentro. A ADP Desentupidora atende com hidrojateamento em Curitiba e na Região Metropolitana, 24 horas, todos os dias, a partir da sede na Rua Luiz Maltaca, 36, no CIC.',
+      'Hidrojateamento não é o primeiro passo para todo entupimento: pia ou vaso isolado costuma se resolver com máquina rotativa. Ele entra quando o retorno atinge vários pontos, quando o problema sempre volta ou quando a rede é longa e pesada, como em condomínio, indústria, galpão e comércio. Informe o bairro, os pontos afetados e como a equipe acessa a caixa de inspeção.',
+    ],
+    image: '/images/adp-local-rede-cic.webp',
+    imageAlt: 'Equipe ADP Desentupidora com hidrojateamento em Curitiba limpando rede de esgoto pela caixa de inspeção',
+    sinaisTitulo: 'Quando o hidrojateamento é o caminho',
+    sinais: [
+      ['Entupimento que sempre volta', 'Desentupimento que resolve por poucos dias indica resíduo aderido na rede, que o jato remove.'],
+      ['Retorno em vários pontos', 'Ralo, vaso e pia voltando juntos apontam para rede ou coluna, não para um ramal só.'],
+      ['Galeria ou rede assoreada', 'Areia, terra e entulho em galeria pluvial ou rede de galpão pedem jato de alta pressão.'],
+      ['Gordura solidificada na rede', 'Rede de restaurante ou condomínio tomada por gordura responde melhor ao hidrojateamento.'],
+    ],
+    passosTitulo: 'Como chamar desentupidora com hidrojateamento',
+    passos: [
+      'Registre quais pontos retornam e se o problema já foi desentupido antes e voltou, para a equipe avaliar a rede.',
+      'Libere o acesso à caixa de inspeção e não abra tampas pesadas por conta própria.',
+      'Ligue (41) 3345-1194 ou chame no WhatsApp (41) 98517-1966 informando o bairro, o tipo de imóvel e o ponto do retorno.',
+      'A equipe avalia no local se o caso pede máquina rotativa, hidrojateamento ou vídeo inspeção e informa o orçamento antes da execução, sem preço fixo inventado.',
+    ],
+    faq: [
+      ['Hidrojateamento danifica a tubulação?', 'Aplicado com a pressão e o bico adequados ao tipo de rede, o hidrojateamento limpa sem quebrar a tubulação. A avaliação no local define o equipamento certo para cada caso.'],
+      ['Todo entupimento precisa de hidrojateamento?', 'Não. Pia, vaso ou ralo isolado costuma se resolver com máquina rotativa. O hidrojateamento entra em rede pesada, retorno recorrente e galeria assoreada.'],
+      ['Quanto custa hidrojateamento em Curitiba?', 'Não publicamos preço fixo: depende do trecho, do acesso e do equipamento. O orçamento é informado no local, antes da execução.'],
+    ],
+  },
 ];
 
 HUBS_DESENTUPIDORA.forEach(hub => {
@@ -1309,7 +1411,10 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/bairro/centro">Desentupidora no Centro</a></li>
           <li><a class="underline text-red-700" href="/bairro/santa-felicidade">Desentupidora no Santa Felicidade</a></li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a></li>
+          <li><a class="underline text-red-700" href="/bairro/tatuquara">Desentupidora no Tatuquara</a></li>
+          <li><a class="underline text-red-700" href="/bairro/uberaba">Desentupidora no Uberaba</a></li>
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
+          <li><a class="underline text-red-700" href="/cidade/araucaria">Desentupidora em Araucária</a></li>
           <li><a class="underline text-red-700" href="/cidade/sao-jose-dos-pinhais">Desentupidora em São José dos Pinhais</a></li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
@@ -1334,7 +1439,7 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
@@ -1349,19 +1454,19 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = ['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11'));
+  const hlm = ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = ['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10')));
+  const lm = ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
 CIDADES_RMC.forEach(c => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10'}</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${slugify(c) === 'araucaria' ? '2026-12-15' : (CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10')}</lastmod></url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;
