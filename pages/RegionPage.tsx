@@ -297,7 +297,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
                 <img
                   src={localImage}
                   alt={`Atendimento ADP em ${name}`}
-                  className="w-full h-[280px] object-cover"
+                  className="w-full h-auto"
                 />
               </div>
             </div>
