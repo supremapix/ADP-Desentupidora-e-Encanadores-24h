@@ -17,6 +17,7 @@ import LegacyDesentupidora from './pages/LegacyDesentupidora';
 import Glossario from './pages/Glossario';
 import SitemapPage from './pages/SitemapPage';
 import HubDesentupidora from './pages/HubDesentupidora';
+import { CAIXA, PLUVIAL } from './data/leva7.js';
 
 const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
@@ -75,6 +76,8 @@ const App: React.FC = () => {
               <Route path="/desentupidora-para-condominio-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/desentupidora-limpa-fossa-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/desentupidora-com-hidrojateamento-em-curitiba" element={<HubDesentupidora />} />
+              <Route path={`/${CAIXA}`} element={<HubDesentupidora />} />
+              <Route path={`/${PLUVIAL}`} element={<HubDesentupidora />} />
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/glossario" element={<Glossario />} />
               <Route path="/mapa-do-site" element={<SitemapPage />} />

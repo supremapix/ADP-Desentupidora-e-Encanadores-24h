@@ -3,10 +3,12 @@ import React, { useEffect } from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import ContactForm from '../components/ContactForm';
 import EnhancedSEO from '../components/EnhancedSEO';
+import { CAIXA, PLUVIAL, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
 
 const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
+  ...LEVA7_BAIRROS,
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -166,6 +168,7 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
 };
 
 const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
+  ...LEVA7_CIDADES,
   'sao-jose-dos-pinhais': {
     titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
     paragrafos: [
@@ -314,6 +317,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
             <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
           </figure>
           <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-urgente-em-curitiba">desentupidora urgente</Link> e <Link className="underline text-red-700" to="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</Link>.</p>
+          {LEVA7_BAIRROS[slug] && <p className="mb-4">Guias: <Link className="underline text-red-700" to={`/${CAIXA}`}>caixa de inspeção</Link> e <Link className="underline text-red-700" to={`/${PLUVIAL}`}>rede pluvial</Link>.</p>}
           <div className="adp-faq">{BAIRRO_GUIA[slug].faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
           ))}</div>
@@ -329,6 +333,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
             <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
           </figure>
           <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</Link> e <Link className="underline text-red-700" to="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</Link>.</p>
+          {LEVA7_CIDADES[slug] && <p className="mb-4">Guias: <Link className="underline text-red-700" to={`/${CAIXA}`}>caixa de inspeção</Link> e <Link className="underline text-red-700" to={`/${PLUVIAL}`}>rede pluvial</Link>.</p>}
           <div className="adp-faq">{CIDADE_GUIA[slug].faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
           ))}</div>

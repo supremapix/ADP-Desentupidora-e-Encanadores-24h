@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { CAIXA, PLUVIAL, LEVA7_DATE, LEVA7_HUBS, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
 
 // Resolve directory paths
 const __filename = fileURLToPath(import.meta.url);
@@ -631,6 +632,7 @@ saveFile('galeria-ia', buildPage('/galeria-ia', { title: 'Galeria ADP | ADP Dese
 
 // Guias únicos por bairro (rotação: Portão, Boqueirão, Sítio Cercado 11/12; Pinheirinho, Cajuru, Campo Comprido 12/12)
 const BAIRRO_GUIA = {
+  ...LEVA7_BAIRROS,
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -789,6 +791,7 @@ const BAIRRO_GUIA = {
   },
 };
 const CIDADE_GUIA = {
+  ...LEVA7_CIDADES,
   'sao-jose-dos-pinhais': {
     titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
     paragrafos: [
@@ -815,10 +818,11 @@ const CIDADE_GUIA = {
   },
 };
 
+const linksLeva7 = `<p class="mb-4">Guias: <a class="underline text-red-700" href="/${CAIXA}">caixa de inspeção</a> e <a class="underline text-red-700" href="/${PLUVIAL}">rede pluvial</a>.</p>`;
 const bairroGuiaHtml = (slug, bairroName, img) => {
   const g = BAIRRO_GUIA[slug];
   if (!g) return '';
-  return `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${g.titulo}</h2>${g.paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${img}" alt="Foto de desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">desentupidora urgente</a> e <a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</a>, <a class="underline text-red-700" href="/desentupidora-de-esgoto-em-curitiba">desentupidora de esgoto</a>, <a class="underline text-red-700" href="/desentupidora-de-vaso-sanitario-em-curitiba">desentupidora de vaso sanitário</a> e <a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">desentupidora de ralo</a>.</p>${g.faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>`;
+  return `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${g.titulo}</h2>${g.paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${img}" alt="Foto de desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-urgente-em-curitiba">desentupidora urgente</a> e <a class="underline text-red-700" href="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</a>, <a class="underline text-red-700" href="/desentupidora-de-esgoto-em-curitiba">desentupidora de esgoto</a>, <a class="underline text-red-700" href="/desentupidora-de-vaso-sanitario-em-curitiba">desentupidora de vaso sanitário</a> e <a class="underline text-red-700" href="/desentupidora-de-ralo-em-curitiba">desentupidora de ralo</a>.</p>${LEVA7_BAIRROS[slug] ? linksLeva7 : ''}${g.faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>`;
 };
 
 // ==================== GENERATE ALL BAIRROS (/bairro/:slug) ====================
@@ -973,7 +977,7 @@ CIDADES_RMC.forEach(cidadeName => {
         </div>
       </section>
 
-      ${CIDADE_GUIA[slug] ? `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${CIDADE_GUIA[slug].titulo}</h2>${CIDADE_GUIA[slug].paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Foto de desentupidora ADP atendendo em ${cidadeName}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</a> e <a class="underline text-red-700" href="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</a>.</p>${CIDADE_GUIA[slug].faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>` : ''}
+      ${CIDADE_GUIA[slug] ? `<section class="py-10 bg-white"><div class="container mx-auto px-4 max-w-5xl"><h2 class="font-bold text-2xl mb-3">${CIDADE_GUIA[slug].titulo}</h2>${CIDADE_GUIA[slug].paragrafos.map(p => `<p class="mb-3 text-gray-700 leading-relaxed">${p}</p>`).join('')}<figure class="my-6"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Foto de desentupidora ADP atendendo em ${cidadeName}" width="1200" height="800" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption class="text-sm text-gray-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure><p class="mb-3">Veja também: <a class="underline text-red-700" href="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</a>, <a class="underline text-red-700" href="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</a> e <a class="underline text-red-700" href="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</a>.</p>${LEVA7_CIDADES[slug] ? linksLeva7 : ''}${CIDADE_GUIA[slug].faq.map(([q, a]) => `<p class="mb-3"><strong>${q}</strong> ${a}</p>`).join('')}</div></section>` : ''}
       ${getContactFormHtml(cidadeName)}
     </main>
     ${getFooterHtml()}
@@ -986,6 +990,7 @@ CIDADES_RMC.forEach(cidadeName => {
 // ==================== GENERATE HUBS DESENTUPIDORA ====================
 console.log(' - Renderizando hubs de desentupidora (24h, urgente, perto de mim, esgoto, vaso sanitário, ralo, caixa de gordura, preço/orçamento, coluna predial, condomínio)...');
 const HUBS_DESENTUPIDORA = [
+  ...LEVA7_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -1419,6 +1424,7 @@ HUBS_DESENTUPIDORA.forEach(hub => {
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a></li>
         </ul>
         <h2 class="font-display text-3xl font-black mt-14 mb-6">Perguntas frequentes</h2>
+        ${hub.source ? `<p class="my-6">Referência: <a class="underline text-red-700" href="${hub.source[1]}">${escapeHtml(hub.source[0])}</a>.</p>` : ""}
         ${hub.faq.map(([q, a]) => `<p class="mb-4"><strong>${q}</strong> ${a}</p>`).join('')}
       </div></section>
       ${getContactFormHtml('Curitiba')}
@@ -1454,19 +1460,19 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
+  const hlm = LEVA7_HUBS.some(hub => hub.slug === h.slug) ? LEVA7_DATE : ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
+  const lm = LEVA7_BAIRROS[slugify(b)] ? LEVA7_DATE : ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
 CIDADES_RMC.forEach(c => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${slugify(c) === 'araucaria' ? '2026-12-15' : (CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10')}</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${LEVA7_CIDADES[slugify(c)] ? LEVA7_DATE : slugify(c) === 'araucaria' ? '2026-12-15' : (CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10')}</lastmod></url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;

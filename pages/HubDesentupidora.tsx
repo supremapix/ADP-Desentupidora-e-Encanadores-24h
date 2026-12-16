@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation } from 'react-router-dom';
 import { ArrowUpRight, Phone } from 'lucide-react';
 import EnhancedSEO from '../components/EnhancedSEO';
 import ContactForm from '../components/ContactForm';
+import { LEVA7_HUBS } from '../data/leva7.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -11,9 +12,11 @@ type Hub = {
   sinaisTitulo: string; sinais: [string, string][];
   passosTitulo: string; passos: string[];
   faq: [string, string][];
+  source?: [string, string];
 };
 
 export const HUBS: Hub[] = [
+  ...LEVA7_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -427,7 +430,7 @@ const BAIRROS_DESTAQUE: [string, string][] = [
 
 const HubDesentupidora: React.FC = () => {
   const { pathname } = useLocation();
-  const hub = HUBS.find(h => `/${h.slug}` === pathname);
+  const hub = HUBS.find(h => `/${h.slug}` === pathname.replace(/\/$/, ""));
   if (!hub) return <Navigate to="/" />;
   const path = `/${hub.slug}`;
   const structuredData = [
@@ -485,6 +488,7 @@ const HubDesentupidora: React.FC = () => {
             ))}
           </div>
           <h2 className="font-display font-extrabold text-3xl mt-14 mb-6" style={{ color: 'var(--adp-ink, #242822)', fontFamily: "'Barlow Condensed', sans-serif" }}>Perguntas frequentes</h2>
+          {hub.source && <p className="mb-6 text-slate-700">Referência: <a className="underline text-red-700" href={hub.source[1]}>{hub.source[0]}</a>.</p>}
           <div className="adp-faq">{hub.faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
           ))}</div>
