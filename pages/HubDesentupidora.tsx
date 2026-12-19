@@ -4,6 +4,7 @@ import { ArrowUpRight, Phone } from 'lucide-react';
 import EnhancedSEO from '../components/EnhancedSEO';
 import ContactForm from '../components/ContactForm';
 import { LEVA7_HUBS } from '../data/leva7.js';
+import { LEVA9_HUBS } from '../data/leva9.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -17,6 +18,7 @@ type Hub = {
 
 export const HUBS: Hub[] = [
   ...LEVA7_HUBS,
+  ...LEVA9_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -246,7 +248,7 @@ export const HUBS: Hub[] = [
     title: 'Quanto Custa Desentupidora em Curitiba? Orçamento ADP 24h',
     description: 'Quanto custa desentupidora em Curitiba: o que forma o orçamento, sem preço fixo inventado, avaliação no local antes da execução. Ligue (41) 3345-1194.',
     h1: 'Quanto custa desentupidora em Curitiba?',
-    eyebrow: 'Outras pessoas pesquisaram · preço e orçamento',
+    eyebrow: 'Outras pessoas pesquisaram · preço e or��amento',
     intro: [
       'Quem pesquisa preço de desentupidora em Curitiba quer uma resposta direta — e a resposta honesta é: não existe preço fixo sério sem ver o problema. A ADP Desentupidora não publica valor tabelado inventado; a equipe avalia no local e informa o orçamento antes da execução, para você aprovar sabendo o que será feito.',
       'O que muda o orçamento é o ponto entupido (pia, vaso, ralo, esgoto ou caixa de gordura), o acesso à tubulação, se o retorno acontece em um ponto só ou em vários, e o equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Informar esses detalhes no primeiro contato, pelo (41) 3345-1194 ou pelo WhatsApp (41) 98517-1966, ajuda a central a orientar o atendimento.',

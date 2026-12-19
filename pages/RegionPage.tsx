@@ -4,6 +4,7 @@ import { useParams, Navigate, Link } from 'react-router-dom';
 import ContactForm from '../components/ContactForm';
 import EnhancedSEO from '../components/EnhancedSEO';
 import { CAIXA, PLUVIAL, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
+import { LEVA9_CIDADES, PIA } from '../data/leva9.js';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
 
@@ -169,6 +170,7 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
 
 const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
   ...LEVA7_CIDADES,
+  ...LEVA9_CIDADES,
   'sao-jose-dos-pinhais': {
     titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
     paragrafos: [
@@ -247,7 +249,10 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
         path={pagePath}
         type="business"
         image={localImage}
-        structuredData={localStructuredData}
+        structuredData={type === 'cidade' && slug && LEVA9_CIDADES[slug] ? [localStructuredData, {
+          '@context': 'https://schema.org', '@type': 'FAQPage',
+          mainEntity: LEVA9_CIDADES[slug].faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+        }] : localStructuredData}
       />
 
       <section className="adp-local-card site-container" aria-label={`Contato ADP em ${name}`}><img src="/images/adp-contato.svg" width={250} height={250} alt="ADP Desentupidora: (41) 3345-1194 e (41) 98517-1966" /><div><h2>Precisa de desentupidora {prep} {name}?</h2><p>Informe o endereço e o tipo de problema para consultar atendimento e orçamento com a equipe ADP.</p><a href={`https://wa.me/${COMPANY_WHATSAPP}?text=${encodeURIComponent(`Olá! Preciso de atendimento em ${name}.`)}`} target="_blank" rel="noopener noreferrer">Consultar atendimento pelo WhatsApp</a></div></section>
@@ -333,6 +338,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
             <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
           </figure>
           <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-de-coluna-predial-em-curitiba">desentupidora de coluna predial</Link> e <Link className="underline text-red-700" to="/desentupidora-para-condominio-em-curitiba">desentupidora para condomínio</Link>.</p>
+          {LEVA9_CIDADES[slug] && <p className="mb-4">Veja também: <Link className="underline text-red-700" to={`/${PIA}`}>guia para pia entupida</Link>.</p>}
           {LEVA7_CIDADES[slug] && <p className="mb-4">Guias: <Link className="underline text-red-700" to={`/${CAIXA}`}>caixa de inspeção</Link> e <Link className="underline text-red-700" to={`/${PLUVIAL}`}>rede pluvial</Link>.</p>}
           <div className="adp-faq">{CIDADE_GUIA[slug].faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>
