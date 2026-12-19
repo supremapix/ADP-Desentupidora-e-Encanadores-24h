@@ -4,6 +4,7 @@ import { ArrowUpRight, Phone } from 'lucide-react';
 import EnhancedSEO from '../components/EnhancedSEO';
 import ContactForm from '../components/ContactForm';
 import { LEVA7_HUBS } from '../data/leva7.js';
+import { LEVA9_HUBS } from '../data/leva9.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -17,6 +18,7 @@ type Hub = {
 
 export const HUBS: Hub[] = [
   ...LEVA7_HUBS,
+  ...LEVA9_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
