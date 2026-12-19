@@ -698,7 +698,7 @@ const BAIRRO_GUIA = {
     titulo: 'Desentupidora no Campo Comprido: condomínios e casas',
     paragrafos: [
       'O Campo Comprido, na zona oeste de Curitiba, próximo ao CIC, reúne condomínios, casas e comércio. Por ficar perto da sede da ADP, na Rua Luiz Maltaca, 36, no CIC, é uma das regiões atendidas a partir da base da empresa — sem que isso signifique promessa de tempo: a central confirma a disponibilidade no primeiro contato.',
-      'Os chamados frequentes no Campo Comprido envolvem esgoto retornando em ��rea comum de condomínio, caixa de gordura compartilhada e ralo de área de serviço transbordando com a máquina de lavar. Informe se o problema é só da sua unidade ou também de vizinhos e como a equipe acessa a caixa de inspeção ou de gordura.',
+      'Os chamados frequentes no Campo Comprido envolvem esgoto retornando em área comum de condomínio, caixa de gordura compartilhada e ralo de área de serviço transbordando com a máquina de lavar. Informe se o problema é só da sua unidade ou também de vizinhos e como a equipe acessa a caixa de inspeção ou de gordura.',
       'Evite produto químico forte e não abra tampas pesadas de inspeção. A ADP atende 24 horas no Campo Comprido, avalia no local e informa o orçamento antes da execução.',
     ],
     faq: [
