@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { LEVA15_HUBS } from '../data/leva15.js';
 import { BAIRROS, CIDADES_RMC, SERVICES_DETAILED, slugify } from '../constants';
 
 const SitemapPage: React.FC = () => {
@@ -77,6 +78,10 @@ const SitemapPage: React.FC = () => {
           </div>
         </section>
 
+        <section className="mb-12" aria-labelledby="guias-leva15">
+          <h2 id="guias-leva15" className="text-2xl font-display font-bold text-primary mb-6">Guias de desentupimento</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{LEVA15_HUBS.map(h => <Link key={h.slug} to={`/${h.slug}`} className="bg-slate-800/30 hover:bg-slate-800/70 p-4 rounded-xl border border-slate-800"><h3 className="font-bold">{h.h1}</h3><p className="text-sm mt-2">{h.description}</p></Link>)}</div>
+        </section>
         {/* 3. Cities RMC */}
         <section className="mb-12">
           <h2 className="text-2xl font-display font-bold uppercase tracking-wide text-primary mb-6 flex items-center gap-2 border-b border-slate-800 pb-2">

@@ -5,11 +5,13 @@ import ContactForm from '../components/ContactForm';
 import EnhancedSEO from '../components/EnhancedSEO';
 import { CAIXA, PLUVIAL, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
 import { LEVA9_CIDADES, PIA } from '../data/leva9.js';
+import { LEVA15_BAIRROS, LEVA15_HUBS } from '../data/leva15.js';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
 
 const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
   ...LEVA7_BAIRROS,
+  ...(LEVA15_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -249,7 +251,10 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
         path={pagePath}
         type="business"
         image={localImage}
-        structuredData={type === 'cidade' && slug && LEVA9_CIDADES[slug] ? [localStructuredData, {
+        structuredData={type === 'bairro' && slug === 'capao-raso' ? [
+          { '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${pagePath}#service`, name: 'Desentupidora no Capão Raso', url: `${COMPANY_SITE}${pagePath}`, provider: { '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: COMPANY_SITE, telephone: COMPANY_PHONE, address: localStructuredData.address }, areaServed: { '@type': 'Place', name: 'Capão Raso, Curitiba' } },
+          { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: LEVA15_BAIRROS['capao-raso'].faq.map(([q,a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+        ] : type === 'cidade' && slug && LEVA9_CIDADES[slug] ? [localStructuredData, {
           '@context': 'https://schema.org', '@type': 'FAQPage',
           mainEntity: LEVA9_CIDADES[slug].faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
         }] : localStructuredData}
@@ -322,6 +327,7 @@ const RegionPage: React.FC<{ type: 'bairro' | 'cidade' }> = ({ type }) => {
             <figcaption className="text-sm text-slate-500 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · Telefone 24h (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption>
           </figure>
           <p className="text-slate-700 leading-relaxed mb-3">Veja também: <Link className="underline text-red-700" to="/desentupidora-24-horas-em-curitiba">desentupidora 24 horas em Curitiba</Link>, <Link className="underline text-red-700" to="/desentupidora-urgente-em-curitiba">desentupidora urgente</Link> e <Link className="underline text-red-700" to="/desentupidora-perto-de-mim-em-curitiba">desentupidora perto de mim</Link>.</p>
+          {slug === 'capao-raso' && <><p>Guias: {LEVA15_HUBS.map(h => <React.Fragment key={h.slug}><Link className="underline text-red-700" to={`/${h.slug}`}>{h.h1}</Link>{' · '}</React.Fragment>)}</p><p>Referências: <a className="underline" href={LEVA15_BAIRROS['capao-raso'].source[1]}>{LEVA15_BAIRROS['capao-raso'].source[0]}</a> · <a className="underline" href={LEVA15_BAIRROS['capao-raso'].terminalSource[1]}>{LEVA15_BAIRROS['capao-raso'].terminalSource[0]}</a>.</p></>}
           {LEVA7_BAIRROS[slug] && <p className="mb-4">Guias: <Link className="underline text-red-700" to={`/${CAIXA}`}>caixa de inspeção</Link> e <Link className="underline text-red-700" to={`/${PLUVIAL}`}>rede pluvial</Link>.</p>}
           <div className="adp-faq">{BAIRRO_GUIA[slug].faq.map(([q, a]) => (
             <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>

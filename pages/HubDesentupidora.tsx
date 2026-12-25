@@ -5,6 +5,7 @@ import EnhancedSEO from '../components/EnhancedSEO';
 import ContactForm from '../components/ContactForm';
 import { LEVA7_HUBS } from '../data/leva7.js';
 import { LEVA9_HUBS } from '../data/leva9.js';
+import { LEVA15_HUBS } from '../data/leva15.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -19,6 +20,7 @@ type Hub = {
 export const HUBS: Hub[] = [
   ...LEVA7_HUBS,
   ...LEVA9_HUBS,
+  ...(LEVA15_HUBS as Hub[]),
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -411,6 +413,7 @@ const SERVICOS: [string, string, string][] = [
   ['/servicos/desentupimento-de-pia', 'Desentupidora de pia', 'Pia lenta, mau cheiro ou água parada por gordura.'],
   ['/servicos/desentupimento-de-ralo', 'Desentupidora de ralo', 'Ralo do banheiro, da área de serviço ou do quintal.'],
   ['/servicos/limpeza-de-caixa-de-gordura', 'Limpeza de caixa de gordura', 'Casa, restaurante ou condomínio em Curitiba e RMC.'],
+  ['/servicos/video-inspecao', 'Vídeo inspeção', 'Avaliação da tubulação por câmera quando indicada.'],
   ['/servicos/hidrojateamento', 'Hidrojateamento', 'Obstrução pesada em rede, galeria ou coluna predial.'],
 ];
 
@@ -435,14 +438,16 @@ const HubDesentupidora: React.FC = () => {
   const hub = HUBS.find(h => `/${h.slug}` === pathname.replace(/\/$/, ""));
   if (!hub) return <Navigate to="/" />;
   const path = `/${hub.slug}`;
+  const isLeva15 = LEVA15_HUBS.some(item => item.slug === hub.slug);
   const structuredData = [
     {
       '@context': 'https://schema.org', '@type': 'LocalBusiness',
       '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora',
-      url: `${COMPANY_SITE}${path}`, telephone: COMPANY_PHONE,
+      url: isLeva15 ? COMPANY_SITE : `${COMPANY_SITE}${path}`, telephone: COMPANY_PHONE,
       address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' },
       openingHours: 'Mo-Su 00:00-23:59',
     },
+    ...(isLeva15 ? [{ '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${path}#service`, name: hub.h1, description: hub.description, url: `${COMPANY_SITE}${path}`, provider: { '@id': `${COMPANY_SITE}/#organization` }, areaServed: { '@type': 'City', name: 'Curitiba' } }] : []),
     {
       '@context': 'https://schema.org', '@type': 'FAQPage',
       mainEntity: hub.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
