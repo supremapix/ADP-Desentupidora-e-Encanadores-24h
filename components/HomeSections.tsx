@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, ArrowRight, Phone, MapPin } from 'lucide-react';
+import { LEVA15_HUBS } from '../data/leva15.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_ADDRESS, SERVICES_DETAILED, BAIRROS, CIDADES_RMC, slugify } from '../constants';
 
 export const HeroSection = () => (
@@ -84,6 +85,7 @@ export const HubSection = () => (
         ['/desentupidora-para-condominio-em-curitiba', 'Desentupidora para condomínio em Curitiba', 'Coluna predial, caixa de gordura compartilhada e esgoto da área comum.'],
         ['/desentupidora-limpa-fossa-em-curitiba', 'Desentupidora limpa fossa em Curitiba', 'Fossa cheia, mau cheiro e retorno de esgoto com caminhão auto vácuo.'],
         ['/desentupidora-com-hidrojateamento-em-curitiba', 'Desentupidora com hidrojateamento em Curitiba', 'Obstrução pesada em rede de esgoto, galeria e coluna predial.'],
+        ...LEVA15_HUBS.map(h => [`/${h.slug}`, h.h1, h.description]),
         ['/servicos/hidrojateamento', 'Hidrojateamento em Curitiba', 'Obstrução pesada em rede, galeria ou coluna predial, com jato de alta pressão.'],
         ['/bairro/cidade-industrial-de-curitiba', 'Desentupidora no CIC', 'Atendimento a partir da sede da ADP, na Rua Luiz Maltaca, 36, no CIC.'],
         ['/mapa-do-site', 'Todos os bairros e cidades atendidos', 'Veja todas as localidades de Curitiba e da Região Metropolitana atendidas.'],

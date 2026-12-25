@@ -80,6 +80,9 @@ const App: React.FC = () => {
               <Route path={`/${CAIXA}`} element={<HubDesentupidora />} />
               <Route path={`/${PLUVIAL}`} element={<HubDesentupidora />} />
               <Route path={`/${PIA}`} element={<HubDesentupidora />} />
+              <Route path="/desentupidora-de-tanque-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-de-mictorio-em-curitiba" element={<HubDesentupidora />} />
+              <Route path="/desentupidora-com-video-inspecao-em-curitiba" element={<HubDesentupidora />} />
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/glossario" element={<Glossario />} />
               <Route path="/mapa-do-site" element={<SitemapPage />} />
