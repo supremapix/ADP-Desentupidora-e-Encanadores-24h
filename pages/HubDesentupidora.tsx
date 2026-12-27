@@ -6,6 +6,7 @@ import ContactForm from '../components/ContactForm';
 import { LEVA7_HUBS } from '../data/leva7.js';
 import { LEVA9_HUBS } from '../data/leva9.js';
 import { LEVA15_HUBS } from '../data/leva15.js';
+import { LEVA18_HUBS } from '../data/leva18.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -21,6 +22,7 @@ export const HUBS: Hub[] = [
   ...LEVA7_HUBS,
   ...LEVA9_HUBS,
   ...(LEVA15_HUBS as Hub[]),
+  ...(LEVA18_HUBS as Hub[]),
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -438,7 +440,7 @@ const HubDesentupidora: React.FC = () => {
   const hub = HUBS.find(h => `/${h.slug}` === pathname.replace(/\/$/, ""));
   if (!hub) return <Navigate to="/" />;
   const path = `/${hub.slug}`;
-  const isLeva15 = LEVA15_HUBS.some(item => item.slug === hub.slug);
+  const isLeva15 = LEVA15_HUBS.some(item => item.slug === hub.slug) || LEVA18_HUBS.some(item => item.slug === hub.slug);
   const structuredData = [
     {
       '@context': 'https://schema.org', '@type': 'LocalBusiness',

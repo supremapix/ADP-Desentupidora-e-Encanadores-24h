@@ -6,12 +6,14 @@ import EnhancedSEO from '../components/EnhancedSEO';
 import { CAIXA, PLUVIAL, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
 import { LEVA9_CIDADES, PIA } from '../data/leva9.js';
 import { LEVA15_BAIRROS, LEVA15_HUBS } from '../data/leva15.js';
+import { LEVA18_BAIRROS } from '../data/leva18.js';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
 
 const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }> = {
   ...LEVA7_BAIRROS,
   ...(LEVA15_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
+  ...(LEVA18_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [

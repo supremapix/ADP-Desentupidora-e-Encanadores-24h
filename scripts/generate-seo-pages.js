@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { CAIXA, PLUVIAL, LEVA7_DATE, LEVA7_HUBS, LEVA7_BAIRROS, LEVA7_CIDADES } from '../data/leva7.js';
 import { PIA, LEVA9_DATE, LEVA9_HUBS, LEVA9_CIDADES } from '../data/leva9.js';
 import { LEVA15_DATE, LEVA15_HUBS, LEVA15_BAIRROS } from '../data/leva15.js';
+import { LEVA18_DATE, LEVA18_HUBS, LEVA18_BAIRROS } from '../data/leva18.js';
 
 // Resolve directory paths
 const __filename = fileURLToPath(import.meta.url);
@@ -372,6 +373,7 @@ const homeBodyHtml = `
           <li><a class="underline text-red-700" href="/desentupidora-limpa-fossa-em-curitiba">Desentupidora limpa fossa em Curitiba</a> — fossa cheia e retorno de esgoto com caminhão auto vácuo.</li>
           <li><a class="underline text-red-700" href="/desentupidora-com-hidrojateamento-em-curitiba">Desentupidora com hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria e coluna predial.</li>
           ${LEVA15_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
+          ${LEVA18_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
@@ -613,7 +615,7 @@ const mapBodyHtml = `
         <p class="text-gray-300">Encontre todas as localidades atendidas em Curitiba e Região Metropolitana</p>
       </div>
     </section>
-    <section class="py-10"><div class="container mx-auto px-4 max-w-5xl"><h2 class="text-2xl font-bold mb-4">Guias de desentupimento</h2><ul class="space-y-3">${LEVA15_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}</ul><a class="underline text-red-700" href="/bairro/capao-raso">Desentupidora no Capão Raso</a></div></section>
+    <section class="py-10"><div class="container mx-auto px-4 max-w-5xl"><h2 class="text-2xl font-bold mb-4">Guias de desentupimento</h2><ul class="space-y-3">${LEVA15_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA18_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}</ul><a class="underline text-red-700" href="/bairro/capao-raso">Desentupidora no Capão Raso</a> · <a class="underline text-red-700" href="/bairro/hauer">Desentupidora no Hauer</a> · <a class="underline text-red-700" href="/bairro/novo-mundo">Desentupidora no Novo Mundo</a></div></section>
   </main>
   ${getFooterHtml()}
 `;
@@ -638,6 +640,7 @@ saveFile('galeria-ia', buildPage('/galeria-ia', { title: 'Galeria ADP | ADP Dese
 const BAIRRO_GUIA = {
   ...LEVA7_BAIRROS,
   ...LEVA15_BAIRROS,
+  ...LEVA18_BAIRROS,
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -870,10 +873,10 @@ BAIRROS.forEach(bairroName => {
           <div>
             <span class="bg-primary/20 text-primary border border-primary/30 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest inline-block mb-4">Saneamento Técnico em Curitiba</span>
             <h1 class="text-4xl md:text-6xl font-display font-black tracking-tighter mb-4 uppercase">Desentupidora no <br/><span class="text-primary">${bairroName}</span> 24h</h1>
-            <p class="text-lg text-gray-300 mb-8 max-w-xl font-light">${slug === "capao-raso" ? `Informe o endereço no <strong>${bairroName}</strong> e os pontos afetados para consultar disponibilidade e orçamento com a ADP.` : `Equipes estratégicas motorizadas equipadas prontas para sanar qualquer entupimento hidráulico em <strong>${bairroName}</strong> imediatamente.`}</p>
+            <p class="text-lg text-gray-300 mb-8 max-w-xl font-light">Informe o endereço no <strong>${bairroName}</strong> e os pontos afetados para consultar disponibilidade e orçamento com a ADP.</p>
             <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
               <a href="tel:${COMPANY_PHONE.replace(/\D/g, '')}" class="bg-red-600 text-white font-black px-8 py-4 rounded-xl text-xs uppercase shadow-lg">Ligar Agora</a>
-              <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">${["cidade-industrial-de-curitiba","capao-raso"].includes(slug) ? "Consultar orçamento" : "Orçamento Grátis"}</a>
+              <a href="#contato" class="bg-white/10 text-white border border-white/20 font-black px-8 py-4 rounded-xl text-xs uppercase hover:bg-white/20 transition-all">Consultar orçamento</a>
             </div>
           </div>
           <figure class="w-full max-w-md"><img src="${['/images/adp-local-caminhao-adp.webp','/images/adp-local-vaso.webp','/images/adp-local-atendimento-regional.webp','/images/adp-local-equipe-sabara.webp','/images/adp-local-ralo-sabara.webp','/images/adp-local-rede-cic.webp'][slug.length % 6]}" alt="Desentupidora ADP atendendo no ${bairroName}, Curitiba" width="1200" height="800" loading="lazy" class="w-full h-auto object-cover rounded-2xl shadow-xl" /><figcaption class="text-xs text-gray-300 mt-2">ADP Desentupidora — Rua Luiz Maltaca, 36, no CIC, Curitiba-PR · (41) 3345-1194 · WhatsApp (41) 98517-1966. Imagem ilustrativa.</figcaption></figure>
@@ -886,15 +889,15 @@ BAIRROS.forEach(bairroName => {
           <div class="grid md:grid-cols-3 gap-8">
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
               <h3 class="font-bold text-xl mb-4">Emergência 24h em ${bairroName}</h3>
-              <p class="text-sm text-gray-500 font-light leading-relaxed">${["cidade-industrial-de-curitiba","capao-raso"].includes(slug) ? "Informe o endereço e a urgência para a central confirmar a disponibilidade e a previsão de atendimento." : `Permanecemos com viaturas posicionadas para deslocamento imediato em ${bairroName}, reduzindo o tempo de atendimento a apenas 30 minutos.`}</p>
+              <p class="text-sm text-gray-500 font-light leading-relaxed">Informe o endereço e a urgência para a central confirmar a disponibilidade e a previsão de atendimento.</p>
             </div>
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
               <h3 class="font-bold text-xl mb-4">Tecnologia Especializada</h3>
               <p class="text-sm text-gray-500 font-light leading-relaxed font-sans">Aplicamos máquinas com cabos rotatitvos de aço flexível e hidrojato de alta pressão, removendo a sujeira sem romper a parede do tubo.</p>
             </div>
             <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100">
-              <h3 class="font-bold text-xl mb-4">${slug === "capao-raso" ? "Condições do serviço" : "Garantia por Escrito"}</h3>
-              <p class="text-sm text-gray-500 font-light leading-relaxed">${["cidade-industrial-de-curitiba","capao-raso"].includes(slug) ? "Antes de autorizar, confirme por escrito o que está incluído no orçamento e as condições do serviço." : `Cada intervenção efetuada da ADP Saneamento no bairro ${bairroName} é emitida com certificado de garantia de 90 dias, proporcionando total apoio.`}</p>
+              <h3 class="font-bold text-xl mb-4">Condições do serviço</h3>
+              <p class="text-sm text-gray-500 font-light leading-relaxed">Antes de autorizar, confirme por escrito o que está incluído no orçamento e as condições do serviço.</p>
             </div>
           </div>
         </div>
@@ -999,6 +1002,7 @@ const HUBS_DESENTUPIDORA = [
   ...LEVA7_HUBS,
   ...LEVA9_HUBS,
   ...LEVA15_HUBS,
+  ...LEVA18_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -1443,8 +1447,8 @@ HUBS_DESENTUPIDORA.forEach(hub => {
   saveFile(hub.slug, buildPage(hubPath, {
     title: hub.title, description: hub.description,
     structuredData: [
-      { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: LEVA15_HUBS.some(h => h.slug === hub.slug) ? COMPANY_SITE : `${COMPANY_SITE}${hubPath}`, telephone: COMPANY_PHONE, address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' }, openingHours: 'Mo-Su 00:00-23:59' },
-      ...(LEVA15_HUBS.some(h => h.slug === hub.slug) ? [{ '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${hubPath}#service`, name: hub.h1, description: hub.description, url: `${COMPANY_SITE}${hubPath}`, provider: { '@id': `${COMPANY_SITE}/#organization` }, areaServed: { '@type': 'City', name: 'Curitiba' } }] : []),
+      { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: (LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug)) ? COMPANY_SITE : `${COMPANY_SITE}${hubPath}`, telephone: COMPANY_PHONE, address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' }, openingHours: 'Mo-Su 00:00-23:59' },
+      ...((LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug)) ? [{ '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${hubPath}#service`, name: hub.h1, description: hub.description, url: `${COMPANY_SITE}${hubPath}`, provider: { '@id': `${COMPANY_SITE}/#organization` }, areaServed: { '@type': 'City', name: 'Curitiba' } }] : []),
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hub.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   }, bodyHtml));
@@ -1455,10 +1459,10 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>${LEVA15_DATE}</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>${LEVA18_DATE}</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>${LEVA15_DATE}</lastmod></url>
+  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>${LEVA18_DATE}</lastmod></url>
   <url><loc>${COMPANY_SITE}/galeria-ia</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
 
   <!-- Paginas de Servicos -->
@@ -1470,13 +1474,13 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = LEVA15_HUBS.some(hub => hub.slug === h.slug) ? LEVA15_DATE : h.slug === PIA ? LEVA9_DATE : LEVA7_HUBS.some(hub => hub.slug === h.slug) ? LEVA7_DATE : ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
+  const hlm = LEVA18_HUBS.some(hub => hub.slug === h.slug) ? LEVA18_DATE : LEVA15_HUBS.some(hub => hub.slug === h.slug) ? LEVA15_DATE : h.slug === PIA ? LEVA9_DATE : LEVA7_HUBS.some(hub => hub.slug === h.slug) ? LEVA7_DATE : ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = LEVA15_BAIRROS[slugify(b)] ? LEVA15_DATE : LEVA7_BAIRROS[slugify(b)] ? LEVA7_DATE : ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
+  const lm = LEVA18_BAIRROS[slugify(b)] ? LEVA18_DATE : LEVA15_BAIRROS[slugify(b)] ? LEVA15_DATE : LEVA7_BAIRROS[slugify(b)] ? LEVA7_DATE : ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
