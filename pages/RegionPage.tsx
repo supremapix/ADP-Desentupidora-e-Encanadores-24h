@@ -10,6 +10,7 @@ import { LEVA18_BAIRROS } from '../data/leva18.js';
 import { LEVA20_BAIRROS, LEVA20_CIDADES } from '../data/leva20.js';
 import { LEVA21_BAIRROS, LEVA21_CIDADES } from '../data/leva21.js';
 import { LEVA23_BAIRROS, LEVA23_CIDADES } from '../data/leva23.js';
+import { LEVA24_BAIRROS, LEVA24_CIDADES } from '../data/leva24.js';
 import { BAIRROS, CIDADES_RMC, COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE, slugify, getADPImage } from '../constants';
 
 
@@ -20,6 +21,7 @@ const BAIRRO_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
   ...(LEVA20_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   ...(LEVA21_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   ...(LEVA23_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
+  ...(LEVA24_BAIRROS as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -184,6 +186,7 @@ const CIDADE_GUIA: Record<string, { titulo: string; paragrafos: string[]; faq: [
   ...(LEVA20_CIDADES as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   ...(LEVA21_CIDADES as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   ...(LEVA23_CIDADES as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
+  ...(LEVA24_CIDADES as unknown as Record<string, { titulo: string; paragrafos: string[]; faq: [string, string][] }>),
   'sao-jose-dos-pinhais': {
     titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
     paragrafos: [

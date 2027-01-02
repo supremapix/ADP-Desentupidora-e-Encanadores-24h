@@ -8,6 +8,7 @@ import { LEVA18_DATE, LEVA18_HUBS, LEVA18_BAIRROS } from '../data/leva18.js';
 import { LEVA20_DATE, LEVA20_HUBS, LEVA20_BAIRROS, LEVA20_CIDADES } from '../data/leva20.js';
 import { LEVA21_DATE, LEVA21_HUBS, LEVA21_BAIRROS, LEVA21_CIDADES } from '../data/leva21.js';
 import { LEVA23_DATE, LEVA23_HUBS, LEVA23_BAIRROS, LEVA23_CIDADES } from '../data/leva23.js';
+import { LEVA24_DATE, LEVA24_HUBS, LEVA24_BAIRROS, LEVA24_CIDADES } from '../data/leva24.js';
 
 // Resolve directory paths
 const __filename = fileURLToPath(import.meta.url);
@@ -380,6 +381,7 @@ const homeBodyHtml = `
           ${LEVA20_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
           ${LEVA21_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
           ${LEVA23_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
+          ${LEVA24_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}
           <li><a class="underline text-red-700" href="/servicos/hidrojateamento">Hidrojateamento em Curitiba</a> — obstrução pesada em rede, galeria ou coluna predial.</li>
           <li><a class="underline text-red-700" href="/bairro/cidade-industrial-de-curitiba">Desentupidora no CIC</a> — a partir da sede, na Rua Luiz Maltaca, 36.</li>
           <li><a class="underline text-red-700" href="/mapa-do-site">Todos os bairros e cidades atendidos</a> — mapa completo de Curitiba e Região Metropolitana.</li>
@@ -621,7 +623,7 @@ const mapBodyHtml = `
         <p class="text-gray-300">Encontre todas as localidades atendidas em Curitiba e Região Metropolitana</p>
       </div>
     </section>
-    <section class="py-10"><div class="container mx-auto px-4 max-w-5xl"><h2 class="text-2xl font-bold mb-4">Guias de desentupimento</h2><ul class="space-y-3">${LEVA15_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA18_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA20_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA21_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA23_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}</ul><a class="underline text-red-700" href="/bairro/capao-raso">Desentupidora no Capão Raso</a> · <a class="underline text-red-700" href="/bairro/hauer">Desentupidora no Hauer</a> · <a class="underline text-red-700" href="/bairro/novo-mundo">Desentupidora no Novo Mundo</a> · <a class="underline text-red-700" href="/bairro/fazendinha">Desentupidora no Fazendinha</a> · <a class="underline text-red-700" href="/cidade/campo-largo">Desentupidora em Campo Largo</a> · <a class="underline text-red-700" href="/bairro/santa-quiteria">Desentupidora no Santa Quitéria</a> · <a class="underline text-red-700" href="/cidade/fazenda-rio-grande">Desentupidora em Fazenda Rio Grande</a> · <a class="underline text-red-700" href="/bairro/orleans">Desentupidora no Orleans</a> · <a class="underline text-red-700" href="/cidade/quatro-barras">Desentupidora em Quatro Barras</a></div></section>
+    <section class="py-10"><div class="container mx-auto px-4 max-w-5xl"><h2 class="text-2xl font-bold mb-4">Guias de desentupimento</h2><ul class="space-y-3">${LEVA15_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA18_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA20_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA21_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA23_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}${LEVA24_HUBS.map(h => `<li><a class="underline text-red-700" href="/${h.slug}">${escapeHtml(h.h1)}</a> — ${escapeHtml(h.description)}</li>`).join('')}</ul><a class="underline text-red-700" href="/bairro/capao-raso">Desentupidora no Capão Raso</a> · <a class="underline text-red-700" href="/bairro/hauer">Desentupidora no Hauer</a> · <a class="underline text-red-700" href="/bairro/novo-mundo">Desentupidora no Novo Mundo</a> · <a class="underline text-red-700" href="/bairro/fazendinha">Desentupidora no Fazendinha</a> · <a class="underline text-red-700" href="/cidade/campo-largo">Desentupidora em Campo Largo</a> · <a class="underline text-red-700" href="/bairro/santa-quiteria">Desentupidora no Santa Quitéria</a> · <a class="underline text-red-700" href="/cidade/fazenda-rio-grande">Desentupidora em Fazenda Rio Grande</a> · <a class="underline text-red-700" href="/bairro/orleans">Desentupidora no Orleans</a> · <a class="underline text-red-700" href="/cidade/quatro-barras">Desentupidora em Quatro Barras</a> · <a class="underline text-red-700" href="/bairro/vista-alegre">Desentupidora no Vista Alegre</a> · <a class="underline text-red-700" href="/cidade/campina-grande-do-sul">Desentupidora em Campina Grande do Sul</a></div></section>
   </main>
   ${getFooterHtml()}
 `;
@@ -650,6 +652,7 @@ const BAIRRO_GUIA = {
   ...LEVA20_BAIRROS,
   ...LEVA21_BAIRROS,
   ...LEVA23_BAIRROS,
+  ...LEVA24_BAIRROS,
   portao: {
     titulo: 'Desentupidora no Portão: comércio, condomínios e casas',
     paragrafos: [
@@ -813,6 +816,7 @@ const CIDADE_GUIA = {
   ...LEVA20_CIDADES,
   ...LEVA21_CIDADES,
   ...LEVA23_CIDADES,
+  ...LEVA24_CIDADES,
   'sao-jose-dos-pinhais': {
     titulo: 'Desentupidora em São José dos Pinhais: casas, condomínios e indústria',
     paragrafos: [
@@ -1018,6 +1022,7 @@ const HUBS_DESENTUPIDORA = [
   ...LEVA20_HUBS,
   ...LEVA21_HUBS,
   ...LEVA23_HUBS,
+  ...LEVA24_HUBS,
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -1462,8 +1467,8 @@ HUBS_DESENTUPIDORA.forEach(hub => {
   saveFile(hub.slug, buildPage(hubPath, {
     title: hub.title, description: hub.description,
     structuredData: [
-      { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: (LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug) || LEVA20_HUBS.some(h => h.slug === hub.slug) || LEVA21_HUBS.some(h => h.slug === hub.slug) || LEVA23_HUBS.some(h => h.slug === hub.slug)) ? COMPANY_SITE : `${COMPANY_SITE}${hubPath}`, telephone: COMPANY_PHONE, address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' }, openingHours: 'Mo-Su 00:00-23:59' },
-      ...((LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug) || LEVA20_HUBS.some(h => h.slug === hub.slug) || LEVA21_HUBS.some(h => h.slug === hub.slug) || LEVA23_HUBS.some(h => h.slug === hub.slug)) ? [{ '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${hubPath}#service`, name: hub.h1, description: hub.description, url: `${COMPANY_SITE}${hubPath}`, provider: { '@id': `${COMPANY_SITE}/#organization` }, areaServed: { '@type': 'City', name: 'Curitiba' } }] : []),
+      { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${COMPANY_SITE}/#organization`, name: 'ADP Desentupidora', url: (LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug) || LEVA20_HUBS.some(h => h.slug === hub.slug) || LEVA21_HUBS.some(h => h.slug === hub.slug) || LEVA23_HUBS.some(h => h.slug === hub.slug) || LEVA24_HUBS.some(h => h.slug === hub.slug)) ? COMPANY_SITE : `${COMPANY_SITE}${hubPath}`, telephone: COMPANY_PHONE, address: { '@type': 'PostalAddress', streetAddress: 'Rua Luiz Maltaca, 36 - CIC', addressLocality: 'Curitiba', addressRegion: 'PR', addressCountry: 'BR' }, openingHours: 'Mo-Su 00:00-23:59' },
+      ...((LEVA15_HUBS.some(h => h.slug === hub.slug) || LEVA18_HUBS.some(h => h.slug === hub.slug) || LEVA20_HUBS.some(h => h.slug === hub.slug) || LEVA21_HUBS.some(h => h.slug === hub.slug) || LEVA23_HUBS.some(h => h.slug === hub.slug) || LEVA24_HUBS.some(h => h.slug === hub.slug)) ? [{ '@context': 'https://schema.org', '@type': 'Service', '@id': `${COMPANY_SITE}${hubPath}#service`, name: hub.h1, description: hub.description, url: `${COMPANY_SITE}${hubPath}`, provider: { '@id': `${COMPANY_SITE}/#organization` }, areaServed: { '@type': 'City', name: 'Curitiba' } }] : []),
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hub.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   }, bodyHtml));
@@ -1474,10 +1479,10 @@ console.log(' - Gerando sitemap.xml automatizado com TODAS as URLs...');
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Paginas Estaticas -->
-  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>${LEVA23_DATE}</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>${COMPANY_SITE}/</loc><priority>1.0</priority><lastmod>${LEVA24_DATE}</lastmod><changefreq>daily</changefreq></url>
   <url><loc>${COMPANY_SITE}/faq</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
   <url><loc>${COMPANY_SITE}/glossario</loc><priority>0.8</priority><lastmod>2026-12-10</lastmod></url>
-  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>${LEVA23_DATE}</lastmod></url>
+  <url><loc>${COMPANY_SITE}/mapa-do-site</loc><priority>0.7</priority><lastmod>${LEVA24_DATE}</lastmod></url>
   <url><loc>${COMPANY_SITE}/galeria-ia</loc><priority>0.7</priority><lastmod>2026-12-10</lastmod></url>
 
   <!-- Paginas de Servicos -->
@@ -1489,19 +1494,19 @@ SERVICES_DETAILED.forEach(s => {
 
 sitemapXml += `\n  <!-- Hubs de desentupidora -->\n`;
 HUBS_DESENTUPIDORA.forEach(h => {
-  const hlm = LEVA23_HUBS.some(hub => hub.slug === h.slug) ? LEVA23_DATE : LEVA21_HUBS.some(hub => hub.slug === h.slug) ? LEVA21_DATE : LEVA20_HUBS.some(hub => hub.slug === h.slug) ? LEVA20_DATE : LEVA18_HUBS.some(hub => hub.slug === h.slug) ? LEVA18_DATE : LEVA15_HUBS.some(hub => hub.slug === h.slug) ? LEVA15_DATE : h.slug === PIA ? LEVA9_DATE : LEVA7_HUBS.some(hub => hub.slug === h.slug) ? LEVA7_DATE : ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
+  const hlm = LEVA24_HUBS.some(hub => hub.slug === h.slug) ? LEVA24_DATE : LEVA23_HUBS.some(hub => hub.slug === h.slug) ? LEVA23_DATE : LEVA21_HUBS.some(hub => hub.slug === h.slug) ? LEVA21_DATE : LEVA20_HUBS.some(hub => hub.slug === h.slug) ? LEVA20_DATE : LEVA18_HUBS.some(hub => hub.slug === h.slug) ? LEVA18_DATE : LEVA15_HUBS.some(hub => hub.slug === h.slug) ? LEVA15_DATE : h.slug === PIA ? LEVA9_DATE : LEVA7_HUBS.some(hub => hub.slug === h.slug) ? LEVA7_DATE : ['desentupidora-limpa-fossa-em-curitiba','desentupidora-com-hidrojateamento-em-curitiba'].includes(h.slug) ? '2026-12-15' : (['desentupidora-de-coluna-predial-em-curitiba','desentupidora-para-condominio-em-curitiba'].includes(h.slug) ? '2026-12-14' : (['desentupidora-de-caixa-de-gordura-em-curitiba','quanto-custa-desentupidora-em-curitiba'].includes(h.slug) ? '2026-12-13' : (['desentupidora-de-esgoto-em-curitiba','desentupidora-de-vaso-sanitario-em-curitiba','desentupidora-de-ralo-em-curitiba'].includes(h.slug) ? '2026-12-12' : '2026-12-11')));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/${h.slug}</loc><priority>0.9</priority><lastmod>${hlm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Bairros de Curitiba -->\n`;
 BAIRROS.forEach(b => {
-  const lm = LEVA23_BAIRROS[slugify(b)] ? LEVA23_DATE : LEVA21_BAIRROS[slugify(b)] ? LEVA21_DATE : LEVA20_BAIRROS[slugify(b)] ? LEVA20_DATE : LEVA18_BAIRROS[slugify(b)] ? LEVA18_DATE : LEVA15_BAIRROS[slugify(b)] ? LEVA15_DATE : LEVA7_BAIRROS[slugify(b)] ? LEVA7_DATE : ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
+  const lm = LEVA24_BAIRROS[slugify(b)] ? LEVA24_DATE : LEVA23_BAIRROS[slugify(b)] ? LEVA23_DATE : LEVA21_BAIRROS[slugify(b)] ? LEVA21_DATE : LEVA20_BAIRROS[slugify(b)] ? LEVA20_DATE : LEVA18_BAIRROS[slugify(b)] ? LEVA18_DATE : LEVA15_BAIRROS[slugify(b)] ? LEVA15_DATE : LEVA7_BAIRROS[slugify(b)] ? LEVA7_DATE : ['tatuquara','uberaba'].includes(slugify(b)) ? '2026-12-15' : (['santa-felicidade','cidade-industrial-de-curitiba'].includes(slugify(b)) ? '2026-12-14' : (['agua-verde','batel','centro'].includes(slugify(b)) ? '2026-12-13' : (['pinheirinho','cajuru','campo-comprido'].includes(slugify(b)) ? '2026-12-12' : (BAIRRO_GUIA[slugify(b)] ? '2026-12-11' : '2026-12-10'))));
   sitemapXml += `  <url><loc>${COMPANY_SITE}/bairro/${slugify(b)}</loc><priority>0.6</priority><lastmod>${lm}</lastmod></url>\n`;
 });
 
 sitemapXml += `\n  <!-- Cidades Regiao Metropolitana -->\n`;
 CIDADES_RMC.forEach(c => {
-  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${LEVA23_CIDADES[slugify(c)] ? LEVA23_DATE : LEVA21_CIDADES[slugify(c)] ? LEVA21_DATE : LEVA20_CIDADES[slugify(c)] ? LEVA20_DATE : LEVA9_CIDADES[slugify(c)] ? LEVA9_DATE : LEVA7_CIDADES[slugify(c)] ? LEVA7_DATE : slugify(c) === 'araucaria' ? '2026-12-15' : (CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10')}</lastmod></url>\n`;
+  sitemapXml += `  <url><loc>${COMPANY_SITE}/cidade/${slugify(c)}</loc><priority>0.7</priority><lastmod>${LEVA24_CIDADES[slugify(c)] ? LEVA24_DATE : LEVA23_CIDADES[slugify(c)] ? LEVA23_DATE : LEVA21_CIDADES[slugify(c)] ? LEVA21_DATE : LEVA20_CIDADES[slugify(c)] ? LEVA20_DATE : LEVA9_CIDADES[slugify(c)] ? LEVA9_DATE : LEVA7_CIDADES[slugify(c)] ? LEVA7_DATE : slugify(c) === 'araucaria' ? '2026-12-15' : (CIDADE_GUIA[slugify(c)] ? '2026-12-14' : '2026-12-10')}</lastmod></url>\n`;
 });
 
 sitemapXml += `</urlset>\n`;

@@ -10,6 +10,7 @@ import { LEVA18_HUBS } from '../data/leva18.js';
 import { LEVA20_HUBS } from '../data/leva20.js';
 import { LEVA21_HUBS } from '../data/leva21.js';
 import { LEVA23_HUBS } from '../data/leva23.js';
+import { LEVA24_HUBS } from '../data/leva24.js';
 import { COMPANY_PHONE, COMPANY_WHATSAPP, COMPANY_SITE } from '../constants';
 
 type Hub = {
@@ -29,6 +30,7 @@ export const HUBS: Hub[] = [
   ...(LEVA20_HUBS as Hub[]),
   ...(LEVA21_HUBS as Hub[]),
   ...(LEVA23_HUBS as Hub[]),
+  ...(LEVA24_HUBS as Hub[]),
   {
     slug: 'desentupidora-24-horas-em-curitiba',
     title: 'Desentupidora 24 Horas em Curitiba | ADP Desentupidora',
@@ -446,7 +448,7 @@ const HubDesentupidora: React.FC = () => {
   const hub = HUBS.find(h => `/${h.slug}` === pathname.replace(/\/$/, ""));
   if (!hub) return <Navigate to="/" />;
   const path = `/${hub.slug}`;
-  const isLeva15 = LEVA15_HUBS.some(item => item.slug === hub.slug) || LEVA18_HUBS.some(item => item.slug === hub.slug) || LEVA20_HUBS.some(item => item.slug === hub.slug) || LEVA21_HUBS.some(item => item.slug === hub.slug) || LEVA23_HUBS.some(item => item.slug === hub.slug);
+  const isLeva15 = LEVA15_HUBS.some(item => item.slug === hub.slug) || LEVA18_HUBS.some(item => item.slug === hub.slug) || LEVA20_HUBS.some(item => item.slug === hub.slug) || LEVA21_HUBS.some(item => item.slug === hub.slug) || LEVA23_HUBS.some(item => item.slug === hub.slug) || LEVA24_HUBS.some(item => item.slug === hub.slug);
   const structuredData = [
     {
       '@context': 'https://schema.org', '@type': 'LocalBusiness',
